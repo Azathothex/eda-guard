@@ -39,3 +39,4 @@ evidence/**/*.webm
 /evidence/dispatch-publication-after-login-*/
 /evidence/github-release-*/
 /evidence/github-release.current.json
+/evidence/git-publication-final-*/
