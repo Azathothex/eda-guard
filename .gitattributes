@@ -1,0 +1,6 @@
+# Evidence hashes refer to exact bytes, including native EDA line endings.
+* -text
+*.png binary
+*.pdf binary
+*.whl binary
+*.zip binary

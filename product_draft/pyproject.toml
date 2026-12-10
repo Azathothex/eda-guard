@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eda-guard"
+version = "0.1.0"
+description = "Explicit ECO and exported-netlist acceptance for a hardware development workflow"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+eda-guard = "eda_guard.cli:main"
+
+[tool.setuptools]
+packages = ["eda_guard"]
+include-package-data = false
