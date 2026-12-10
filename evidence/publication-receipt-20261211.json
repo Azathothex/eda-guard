@@ -33,9 +33,10 @@
     "voltage values are ideal unloaded theoretical calculations; no SPICE or physical measurement",
     "first Git commit was later than implementation; history not fabricated"
   ],
-  "repository_main_head": "0f15f6cf88b732987861fd3bcca01421916ed888",
-  "final_docs_commit": "0f15f6cf88b732987861fd3bcca01421916ed888",
-  "remote_main_matches_local": true,
   "release_target_commit": "0b9fc51feedb738feaa7bd9eb0a872fa91b8221a",
-  "worktree_status": "?? evidence/git-publication-final-20261211-074500/\n"
+  "worktree_status": "?? evidence/git-publication-final-20261211-074500/\n",
+  "repository_main_head_at_verification": "0f15f6cf88b732987861fd3bcca01421916ed888",
+  "final_docs_commit_at_verification": "0f15f6cf88b732987861fd3bcca01421916ed888",
+  "remote_main_matches_local_at_verification": true,
+  "note_after_verification": "Later commits only maintain this public receipt/ignore ledger; release assets and docs verification remain unchanged."
 }
