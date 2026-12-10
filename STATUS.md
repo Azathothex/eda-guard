@@ -2,7 +2,7 @@
 
 更新时间：2026-12-11，Asia/Shanghai。原始命令与机器状态优先于本文。旧版完整状态保存在 `evidence/documentation-refresh-20261211-052729-958653/STATUS.md`。
 
-用户已明确确认立项审核通过，项目在工具生态赛道开发。**正式原生案例、独立安装及搬移复现均通过，ZIP 和演示视频已经完成；公开发布等待 GitHub 登录。**
+用户已明确确认立项审核通过，项目在工具生态赛道开发。**正式原生案例、独立安装及搬移复现均通过；GitHub 公开仓库与 v0.1.0 Release 已完成，官网正式作品提交仍待页面回执。**
 
 | 项目 | 已观察结果 | 证据 |
 | --- | --- | --- |
@@ -48,8 +48,8 @@
 
 ## 后续交付
 
-交付包和视频已完成；公开 GitHub、视频发布与官网正式提交尚未完成。官方便携 GitHub CLI 已下载、核对官方校验和并实际运行，`gh --version` exit 0，`gh auth status` exit 1 且明确未登录。浏览器及 Windows 自动化入口返回 `Transport closed`，没有读取到浏览器登录状态。
+交付包和视频已完成。GitHub 公开仓库、v0.1.0 Release 及两个附件已实际发布，并以匿名 HTTP 200 下载核对 SHA-256。官网正式作品提交尚未取得页面回执；不能用 GitHub 发布替代赛事提交。
 
-`application/GITHUB_LOGIN.cmd` 提供本机登录入口，需由用户在浏览器完成账号验证。登录后重新运行 `scripts/16_publication_preflight.py`，在新的证据目录记录认证结果，再创建公开仓库及发布附件。不得把预检通过当成已发布。提交文案和验收表已经准备，见 `application/WORK_SUBMISSION.zh-CN.md` 和 `application/ACCEPTANCE.zh-CN.md`。
+公开链接与附件哈希已写入 `application/WORK_SUBMISSION.zh-CN.md`；发布操作回执见 `evidence/publication-receipt-20261211.json`。下一步只剩在已通过立项的赛事项目页面完成正式作品提交并保存实际回执。
 
 首个 Git 提交晚于已有实现与验收，未补造历史。这与规则快照所述从启动阶段持续提交 Git 的要求存在差距，不能声称已满足该项。视频采用真实记录回放；本地快照未明确认可此表现形式，最终以主办方评审为准。

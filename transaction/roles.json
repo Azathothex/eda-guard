@@ -14,8 +14,8 @@
   {
     "role": "VERIFICATION.txt",
     "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
-    "bytes": 2990727,
-    "sha256": "4d77792665441f4d5758ce139c15c46a3937d5985c1bba1475d31dcc51f5e0ab"
+    "bytes": 2992069,
+    "sha256": "0e0ba7bf7965c49fdf2029f2033f31eb42d802bf544b04b57c1765b040f373b4"
   },
   {
     "role": "ROLLBACK.sh",

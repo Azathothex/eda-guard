@@ -11455,3 +11455,16 @@ FORMAL REAL PART: R2.Value 10k to 1k; Manufacturer Part 0603WAF1002T5E to 0603WA
 }
 The first broad whitespace check returned 2; literal native export line endings, tab fields and historical output whitespace are retained. Maintained source/current documentation check returned 0. Whole-check stdout is retained in the referenced evidence directory.
 Git commit and post-commit command_execution records extend this ledger through evidence/git-finalization-20261211. They do not change the preserved native role identities or electrical results.
+
+=== PUBLICATION EXTENSION 2026-12-11 (Asia/Shanghai) ===
+Changed state: GitHub public repository and v0.1.0 Release were published from commit 0b9fc51feedb738feaa7bd9eb0a872fa91b8221a.
+Repository: https://github.com/Azathothex/eda-guard (anonymous HTTP 200).
+Release: https://github.com/Azathothex/eda-guard/releases/tag/v0.1.0 (anonymous HTTP 200; isDraft=false).
+ZIP URL: https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-0.1.0.zip
+ZIP observed: HTTP 200, 712372 bytes, SHA-256 f5ef678ff1185e1bc843d4b05d38e7ff15cc68b348c7efba8cff7d71ef169d8d; expected match true.
+Video URL: https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-demo.zh-CN.mp4
+Video observed: HTTP 200, 2212915 bytes, SHA-256 d64221178cdd08e15974c63a829ed0e7cd1447cfb34172a059883dc42f122ab6; expected match true.
+BASELINE (previously observed): PASS, exit 0, ideal unloaded divider 1.65 V.
+MODIFIED (previously observed): REJECT, exit 2, R2.Value-only change yielded 0.300 V and retained old material identity conflict.
+ROLLBACK (previously observed): PASS, exit 0, ideal unloaded divider 1.65 V; original bytes/hash restored.
+Acceptance event: publication receipt recorded in evidence/publication-receipt-20261211.json. Official contest submission is not claimed; GitHub publication does not substitute for it.

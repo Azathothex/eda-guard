@@ -1,10 +1,11 @@
 # 电路护航：改版电气验收工具
 
-状态：**待发布后的最终提交草案**，不是官网提交回执。请取得实际公开地址后替换字段：
+状态：**公开交付已完成，待官网正式作品提交**。以下链接均为已实际访问并核验的公开地址；它们不是赛事官网提交回执。
 
-- GitHub 公开源码：`GITHUB_URL`
-- 可访问的演示视频：`VIDEO_URL`
-- 版本与交付附件：`RELEASE_URL`
+- GitHub 公开源码：[https://github.com/Azathothex/eda-guard](https://github.com/Azathothex/eda-guard)
+- v0.1.0 Release：[https://github.com/Azathothex/eda-guard/releases/tag/v0.1.0](https://github.com/Azathothex/eda-guard/releases/tag/v0.1.0)
+- ZIP 交付包：[下载](https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-0.1.0.zip)
+- 演示视频下载：[下载](https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-demo.zh-CN.mp4)
 
 ## 解决的问题
 
@@ -28,13 +29,13 @@
 
 ## 如何复现
 
-公开后从 Release 下载 `eda-guard-0.1.0.zip`，按包内中文 README 安装 wheel 并运行 `replay.py`。该入口使用固定的真实导出案例，不需要启动 EDA；完整的原生工程、命令、报告与回滚也在包内。解压到新的中文及空格路径后已实际复现五项结果，严格验收通过；源码回归 74 项通过。
+从 Release 下载 `eda-guard-0.1.0.zip`，按包内中文 README 安装 wheel 并运行 `replay.py`。该入口使用固定的真实导出案例，不需要启动 EDA；完整的原生工程、命令、报告与回滚也在包内。解压到新的中文及空格路径后已实际复现五项结果，严格验收通过；源码回归 74 项通过。
 
 开发者也可从仓库安装 `product_draft`。具体命令、五例预期退出码、[目标验收表](ACCEPTANCE.zh-CN.md)和[正式案例报告](../formal_cases/transaction-20261211-approved/REPORT.zh-CN.md)均已提供。
 
 ## 演示与边界
 
-视频长 120 秒，展示真实 CLI 命令记录、原生导出图、字段节选、正常换料、目标变化、误接拒绝与回滚。它是记录的视觉回放，无音轨，非桌面实时录屏；完整 argv、stdout、stderr 与哈希另存。视频已整片解码并抽帧检查。
+视频长 120 秒，展示真实 CLI 命令记录、原生导出图、字段节选、正常换料、目标变化、误接拒绝与回滚。它是记录的视觉回放，无音轨，非桌面实时录屏；完整 argv、stdout、stderr 与哈希另存。视频已整片解码并抽帧检查。公开链接是 GitHub Release 下载附件，不将其描述为在线播放页。
 
 电压属于理想直流源、空载与正线性电阻的理论分析，未做 SPICE 或硬件实测。误接报告中的公式诊断 0.3 V 不能视为误接电路的实际输出。BOM 一致性不代表实物鉴定或厂家全部规格验证。核心运行不调用大模型，不虚构模型适配或实测记录。
 

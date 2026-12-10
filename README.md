@@ -2,13 +2,13 @@
 
 电路护航检查 AI 或人工改版是否遵守明确的 ECO 授权与电气要求。它读取嘉立创 EDA 原生工程导出的网表，比较器件属性、物理引脚与网络端点，再检查限定模型中的阻值、分压输出和容差。核心使用 Python 标准库，不依赖大模型。
 
-截至 **2026-12-11（Asia/Shanghai）**，五项原生工程验收、独立安装和搬移复现均已通过，交付 ZIP 与 120 秒中文演示视频已生成并校验。用户已确认立项审核通过。GitHub CLI 的实际认证检查返回未登录；公开仓库、视频发布和赛事作品正式提交仍待完成。
+截至 **2026-12-11（Asia/Shanghai）**，五项原生工程验收、独立安装和搬移复现均已通过。用户已确认立项审核通过；GitHub 公开仓库与 `v0.1.0` Release 已发布，ZIP/MP4 已通过匿名下载和 SHA-256 核对。赛事官网正式作品提交仍待在已通过立项的项目页面完成并取得页面回执。
 
 `#嘉立创EDA AI生态热身赛`
 
-本地成品为 `releases/eda-guard-0.1.0.zip` 和 `evidence/demo-export-20261211-054438-785948/eda-guard-demo.zh-CN.mp4`。ZIP 已解压到新的中文及空格路径，在隔离环境复现五项结果；源码回归 74 项通过。视频为真实 CLI 命令记录的视觉回放，1920×1080、24 fps、无音轨，完整解码 exit 0。它包含原生导出图和结果字段节选，完整命令与原始输出保存在证据中。成品二进制未放入 Git，公开后应作为 Release 附件提供。
+本地成品现作为 [GitHub Release v0.1.0](https://github.com/Azathothex/eda-guard/releases/tag/v0.1.0) 附件提供： [ZIP](https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-0.1.0.zip) 与 [120 秒演示视频](https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-demo.zh-CN.mp4)。ZIP 已解压到新的中文及空格路径，在隔离环境复现五项结果；源码回归 74 项通过。视频为真实 CLI 命令记录的视觉回放，1920×1080、24 fps、无音轨，完整解码 exit 0。它包含原生导出图和结果字段节选，完整命令与原始输出保存在证据中；GitHub Release 附件已匿名下载并按 SHA-256 核对。
 
-[目标验收表](application/ACCEPTANCE.zh-CN.md)、[作品提交正文草案](application/WORK_SUBMISSION.zh-CN.md)、[发布步骤](application/PUBLISH.md)已准备。公开链接尚未取得，草案中保留明确的待填字段。
+[目标验收表](application/ACCEPTANCE.zh-CN.md)、[作品提交正文草案](application/WORK_SUBMISSION.zh-CN.md)、[发布步骤](application/PUBLISH.md)已准备。公开链接已取得并写入 [作品提交正文](application/WORK_SUBMISSION.zh-CN.md)；赛事官网正式提交仍需实际页面回执。
 
 ## 已验证的行为
 
@@ -87,7 +87,7 @@ BOM 一致性是文件与独立库声明的一致性，不是实物鉴定或厂�
 
 规则来源为 `research/` 中获取于 2026-12-08 的官方赛事页、FAQ 和接口资料快照，本轮没有重新核实赛制变化。原计划见 [acceptance-plan.md](application/acceptance-plan.md)，当前状态和下一步见 [STATUS.md](STATUS.md)及 `checkpoint.json`。
 
-后续还需公开 GitHub 源码、发布演示视频，并在赛事页面完成正式作品提交。各步骤需要自己的成功记录。本项目在已有实现和验收后才创建首个 Git 提交；此前过程依原始命令证据留存，未补造过去的 Commit 或日期。这与规则快照要求从启动阶段连续记录 Git 的做法存在差距，最终是否符合参赛要求由主办方认定。
+GitHub 源码与 v0.1.0 Release（含 ZIP/MP4）已公开并保留匿名下载核验记录；下一步仅剩赛事页面正式作品提交。各步骤仍有独立成功记录，不能用 GitHub 发布替代官网提交。本项目在已有实现和验收后才创建首个 Git 提交；此前过程依原始命令证据留存，未补造过去的 Commit 或日期。这与规则快照要求从启动阶段连续记录 Git 的做法存在差距，最终是否符合参赛要求由主办方认定。
 
 代码采用 [MIT](product_draft/LICENSE)。原生库器件数据、官方网页及厂家资料的来源和权利独立于代码许可证，见 `research/source-register.json` 及正式事务中 `primary-sources/sources.json`。交付包不附厂家 PDF。
 

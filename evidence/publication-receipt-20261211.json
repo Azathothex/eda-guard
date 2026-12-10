@@ -1,0 +1,36 @@
+{
+  "recorded_at_local": "2026-12-11T07:39:08+08:00",
+  "repository": "https://github.com/Azathothex/eda-guard",
+  "repository_public": true,
+  "release": "https://github.com/Azathothex/eda-guard/releases/tag/v0.1.0",
+  "tag": "v0.1.0",
+  "target_commit": "0b9fc51feedb738feaa7bd9eb0a872fa91b8221a",
+  "assets": [
+    {
+      "name": "eda-guard-0.1.0.zip",
+      "url": "https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-0.1.0.zip",
+      "bytes": 712372,
+      "sha256": "f5ef678ff1185e1bc843d4b05d38e7ff15cc68b348c7efba8cff7d71ef169d8d",
+      "anonymous_http_status": 200,
+      "anonymous_sha256_match": true
+    },
+    {
+      "name": "eda-guard-demo.zh-CN.mp4",
+      "url": "https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-demo.zh-CN.mp4",
+      "bytes": 2212915,
+      "sha256": "d64221178cdd08e15974c63a829ed0e7cd1447cfb34172a059883dc42f122ab6",
+      "anonymous_http_status": 200,
+      "anonymous_sha256_match": true
+    }
+  ],
+  "contest_submission": {
+    "status": "NOT_VERIFIED",
+    "note": "GitHub publication does not substitute for the official contest submission page."
+  },
+  "disclosures": [
+    "#嘉立创EDA AI生态热身赛",
+    "video is a CLI-recording visual replay, not a desktop screencast",
+    "voltage values are ideal unloaded theoretical calculations; no SPICE or physical measurement",
+    "first Git commit was later than implementation; history not fabricated"
+  ]
+}

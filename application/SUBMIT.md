@@ -4,8 +4,17 @@
 
 本地已完成正式原生三案例、干净对照、回滚以及独立安装复现。准确结果见 [当前状态](../STATUS.md) 与 [正式报告](../formal_cases/transaction-20261211-approved/REPORT.zh-CN.md)。[报名草案](registration.md) 保留为历史方案，不代表官网回执，勿重复提交立项。
 
-可搬移 ZIP 与 120 秒中文演示视频已完成并验证，源码和交付证据保留真实 Git 记录。GitHub CLI 认证检查明确未登录；公开源码、发布视频和官网正式提交仍待完成。作品提交成功需要实际页面记录。
+## 公开交付已完成
 
-最终正文草案为 [WORK_SUBMISSION.zh-CN.md](WORK_SUBMISSION.zh-CN.md)，当前目标与证据见 [ACCEPTANCE.zh-CN.md](ACCEPTANCE.zh-CN.md)，发布与登录步骤见 [PUBLISH.md](PUBLISH.md)。待填的公开链接取得后再提交，不以本地文件路径替代。
+- [GitHub 公开仓库](https://github.com/Azathothex/eda-guard)
+- [v0.1.0 Release](https://github.com/Azathothex/eda-guard/releases/tag/v0.1.0)
+- [ZIP 交付包](https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-0.1.0.zip)
+- [中文演示视频下载](https://github.com/Azathothex/eda-guard/releases/download/v0.1.0/eda-guard-demo.zh-CN.mp4)
 
-统一话题：`#嘉立创EDA AI生态热身赛`。规则快照获取于2026-12-08，赛事窗口按该快照为2026-12-03至2027-02-12；提交前应核实官方最新公告。
+ZIP 与 MP4 已匿名下载并按 SHA-256 核对；发布回执见 `../evidence/publication-receipt-20261211.json`。
+
+## 官网提交仍待回执
+
+GitHub 开源和 Release 不等于赛事正式提交。最终正文见 [WORK_SUBMISSION.zh-CN.md](WORK_SUBMISSION.zh-CN.md)，目标与证据见 [ACCEPTANCE.zh-CN.md](ACCEPTANCE.zh-CN.md)，发布说明见 [PUBLISH.md](PUBLISH.md)。当前文件不伪称官网已提交；完成后应补入实际页面 URL、提交时间和回执截图/记录。
+
+统一话题：`#嘉立创EDA AI生态热身赛`。规则快照获取于 2026-12-08，赛事窗口按该快照为 2026-12-03 至 2027-02-12；提交时应核实官方最新公告。

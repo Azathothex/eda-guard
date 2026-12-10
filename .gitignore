@@ -34,3 +34,8 @@ evidence/**/*.webm
 /evidence/browser-access-*.json
 /evidence/**/browser-tool-errors.json
 /evidence/local-delivery-finalization-*/before/checkpoint.json
+/evidence/github-publication-*/
+/evidence/github-publication.current.json
+/evidence/dispatch-publication-after-login-*/
+/evidence/github-release-*/
+/evidence/github-release.current.json
