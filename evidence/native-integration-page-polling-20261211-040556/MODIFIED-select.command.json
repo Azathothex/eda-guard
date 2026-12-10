@@ -1,0 +1,27 @@
+{
+  "event": "command_execution",
+  "label": "MODIFIED-select",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "e3e0c1fa-7a40-44e6-b26c-2bdd74ad0a13",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "\nawait new Promise(resolve => setTimeout(resolve, 5000));\nconst expected = __CLI__.args;\nconst opened = await eda.dmt_Project.openProject(expected.projectUuid);\nlet project = null;\nlet ready = false;\nlet polls = 0;\nfor (; polls < 100; polls++) {\n  project = await eda.dmt_Project.getCurrentProjectInfo();\n  ready = project?.uuid === expected.projectUuid &&\n    (project?.data || []).some(board =>\n      (board.schematic?.page || []).some(page => page.uuid === expected.pageUuid));\n  if (ready) break;\n  await new Promise(resolve => setTimeout(resolve, 500));\n}\nreturn {opened, ready, polls, project};\n",
+    "--timeout",
+    "70000",
+    "--args",
+    "{\"projectUuid\": \"80c4b54d235c4e7f468922f76f2a96061bddd2a114eaf1aa1b8a3aff27fa32b4\", \"pageUuid\": \"43429c2caed79260\"}"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:07:03.976163+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"opened\":false,\"ready\":false,\"polls\":100},\"logs\":[],\"durationMs\":63287}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "fab4cd63f7878d4efceea48af10a8fbf33e883d36dae25f30dd566762e784cea",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

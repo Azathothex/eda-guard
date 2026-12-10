@@ -1,0 +1,17 @@
+{
+  "event": "command_execution",
+  "label": "stop-owned-idle-server",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "stop"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T19:55:17.191548+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":\"stopping\",\"logs\":[],\"durationMs\":0}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "14b56eea1cedb1264874f8e1f062670cd54ad40e35e25db42a5b9f82fb9f0289",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

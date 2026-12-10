@@ -1,0 +1,25 @@
+{
+  "event": "command_execution",
+  "label": "extracted-portable-replay",
+  "argv": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 nzuz_2rv\\eda-guard-0.1.0\\replay.py",
+    "--output",
+    "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 nzuz_2rv\\独立回放 output"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z",
+  "started_at": "2026-12-10T21:37:40.034497+00:00",
+  "exit_status": 0,
+  "wall_seconds": 13.663042399995902,
+  "stdout": "{\"event\": \"command_finished\", \"label\": \"probe-installed-package\", \"exit_status\": 0}\r\n{\"event\": \"command_finished\", \"label\": \"CG-001\", \"exit_status\": 0}\r\n{\"event\": \"command_finished\", \"label\": \"CG-002\", \"exit_status\": 2}\r\n{\"event\": \"command_finished\", \"label\": \"CG-003-CLEAN\", \"exit_status\": 0}\r\n{\"event\": \"command_finished\", \"label\": \"CG-003-MISWIRE\", \"exit_status\": 2}\r\n{\"event\": \"command_finished\", \"label\": \"ROLLBACK\", \"exit_status\": 0}\r\n{\"event\": \"command_finished\", \"label\": \"installed-strict-bom-fingerprint\", \"exit_status\": 0}\r\n{\"status\": \"PASS\", \"summary\": \"C:\\\\Users\\\\Lenovo\\\\AppData\\\\Local\\\\Temp\\\\eda-guard portable \\u4e2d\\u6587 nzuz_2rv\\\\\\u72ec\\u7acb\\u56de\\u653e output\\\\summary.json\"}\r\n",
+  "stdout_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stdout_sha256": "fff036f287354f2fb4cbe42eb88b30250537fed3a374f18552271d340c525d1f",
+  "stdout_raw": "commands/01-extracted-portable-replay.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands/01-extracted-portable-replay.stderr.bin"
+}

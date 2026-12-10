@@ -1,0 +1,22 @@
+{
+  "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\AUTHORIZED_ECO\\EdaProof-CLI-Exercise-20261208.eprj3",
+  "project_uuid": "4386269a084fbbb7a157fff96cd6f4c929cc63408db52bf0b2e7327331494289",
+  "page_uuid": "43429c2caed79260",
+  "project_identity_verified": true,
+  "source_schematic_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+  "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider.net",
+  "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+  "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider-bom.csv",
+  "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+  "bom_designators": [
+    "J1",
+    "R1",
+    "R2"
+  ],
+  "native_drc": {
+    "passed": true,
+    "violationCount": 0,
+    "violations": []
+  },
+  "schematic_sha256_after_close": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c"
+}

@@ -1,0 +1,318 @@
+{
+  "schema": "eda_guard.formal-extension/v1",
+  "observed_at": "2026-12-10T21:33:00.692806+00:00",
+  "project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "formal_status": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\status.json",
+  "formal_status_sha256": "019add16c9496cdbc0e5b296e24fa82f003df0ff0b2e709adfe3d9a3e3718ca1",
+  "changed_component": "R2",
+  "changed_fields": [
+    {
+      "component": "R2",
+      "field": "DESCRIPTION",
+      "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+      "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+    },
+    {
+      "component": "R2",
+      "field": "Datasheet",
+      "from_value": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+      "to_value": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html"
+    },
+    {
+      "component": "R2",
+      "field": "Description",
+      "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+      "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+    },
+    {
+      "component": "R2",
+      "field": "Device",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "LCSC Part Name",
+      "from_value": "厚膜电阻 10kΩ ±1% 100mW",
+      "to_value": "1kΩ ±1% 100mW 厚膜电阻"
+    },
+    {
+      "component": "R2",
+      "field": "Manufacturer Part",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "Name",
+      "from_value": "10kΩ",
+      "to_value": "1kΩ"
+    },
+    {
+      "component": "R2",
+      "field": "PARTTYPE",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "Supplier Part",
+      "from_value": "C25804",
+      "to_value": "C21190"
+    },
+    {
+      "component": "R2",
+      "field": "Symbol",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "Value",
+      "from_value": "10kΩ",
+      "to_value": "1kΩ"
+    }
+  ],
+  "pin_changes_authorized": false,
+  "cases": {
+    "CG-001": {
+      "status": "PASS",
+      "exit_status": 0,
+      "candidate_rules": {
+        "findings": [],
+        "nominal_output_v": "1.65",
+        "observed_topology": {
+          "$1N1": [
+            "R1-2",
+            "R2-1"
+          ],
+          "GND": [
+            "R2-2",
+            "J1-2"
+          ],
+          "VIN_3V3": [
+            "J1-1",
+            "R1-1"
+          ]
+        },
+        "r1_ohm": "1.0E+4",
+        "r2_ohm": "1.0E+4",
+        "status": "PASS",
+        "worst_case_max_v": "1.6665",
+        "worst_case_min_v": "1.6335"
+      },
+      "findings": [],
+      "unauthorized_changes": [],
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\CG-001.report.json",
+      "report_sha256": "29af3a722f3bc0467f4254a9f207908d99091cc7130026e5291bc099416e466e"
+    },
+    "CG-002": {
+      "status": "REJECT",
+      "exit_status": 2,
+      "candidate_rules": {
+        "findings": [
+          {
+            "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+            "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+          },
+          {
+            "code": "WORST_CASE_OUT_OF_RANGE",
+            "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+          }
+        ],
+        "nominal_output_v": "0.3",
+        "observed_topology": {
+          "$1N1": [
+            "R2-1",
+            "R1-2"
+          ],
+          "GND": [
+            "R2-2",
+            "J1-2"
+          ],
+          "VIN_3V3": [
+            "R1-1",
+            "J1-1"
+          ]
+        },
+        "r1_ohm": "1.0E+4",
+        "r2_ohm": "1E+3",
+        "status": "REJECT",
+        "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+        "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+      },
+      "findings": [
+        {
+          "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+          "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+        },
+        {
+          "code": "WORST_CASE_OUT_OF_RANGE",
+          "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+        }
+      ],
+      "unauthorized_changes": [],
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-002.report.json",
+      "report_sha256": "d8ef34afbd4fccc46bdc02aa638bd9249d403f3044f3d092ed6641270ddfe85b"
+    },
+    "CG-003-CLEAN": {
+      "status": "PASS",
+      "exit_status": 0,
+      "candidate_rules": {
+        "findings": [],
+        "nominal_output_v": "0.3",
+        "observed_topology": {
+          "$1N1": [
+            "R2-1",
+            "R1-2"
+          ],
+          "GND": [
+            "R2-2",
+            "J1-2"
+          ],
+          "VIN_3V3": [
+            "J1-1",
+            "R1-1"
+          ]
+        },
+        "r1_ohm": "1.0E+4",
+        "r2_ohm": "1E+3",
+        "status": "PASS",
+        "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+        "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+      },
+      "findings": [],
+      "unauthorized_changes": [],
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-003-CLEAN.report.json",
+      "report_sha256": "157d73588a604f9ebe05b25dae566b1afe3226c14823cd39b37a44f138863755"
+    },
+    "CG-003-MISWIRE": {
+      "status": "REJECT",
+      "exit_status": 2,
+      "candidate_rules": {
+        "findings": [
+          {
+            "code": "TOPOLOGY_MISMATCH",
+            "message": "Observed endpoint partition differs from contract; observed=[['J1-1', 'R1-1'], ['J1-2', 'R1-2', 'R2-1', 'R2-2']]; expected=[['J1-1', 'R1-1'], ['J1-2', 'R2-2'], ['R1-2', 'R2-1']]. Network labels are intentionally ignored."
+          }
+        ],
+        "nominal_output_v": "0.3",
+        "observed_topology": {
+          "GND": [
+            "R2-2",
+            "J1-2",
+            "R1-2",
+            "R2-1"
+          ],
+          "VIN_3V3": [
+            "R1-1",
+            "J1-1"
+          ]
+        },
+        "r1_ohm": "1.0E+4",
+        "r2_ohm": "1E+3",
+        "status": "REJECT",
+        "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+        "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+      },
+      "findings": [
+        {
+          "code": "UNAUTHORIZED_CHANGE",
+          "message": "No exact authorization for ('R1', 'pin.2.net', '$1N1', 'GND')."
+        },
+        {
+          "code": "UNAUTHORIZED_CHANGE",
+          "message": "No exact authorization for ('R2', 'pin.1.net', '$1N1', 'GND')."
+        },
+        {
+          "code": "TOPOLOGY_MISMATCH",
+          "message": "Observed endpoint partition differs from contract; observed=[['J1-1', 'R1-1'], ['J1-2', 'R1-2', 'R2-1', 'R2-2']]; expected=[['J1-1', 'R1-1'], ['J1-2', 'R2-2'], ['R1-2', 'R2-1']]. Network labels are intentionally ignored."
+        }
+      ],
+      "unauthorized_changes": [
+        {
+          "candidate_component": "R1",
+          "component": "R1",
+          "field": "pin.2.net",
+          "from_net_members": [
+            "R1-2",
+            "R2-1"
+          ],
+          "from_value": "$1N1",
+          "kind": "pin_net_change",
+          "to_net_members": [
+            "J1-2",
+            "R1-2",
+            "R2-1",
+            "R2-2"
+          ],
+          "to_value": "GND"
+        },
+        {
+          "candidate_component": "R2",
+          "component": "R2",
+          "field": "pin.1.net",
+          "from_net_members": [
+            "R1-2",
+            "R2-1"
+          ],
+          "from_value": "$1N1",
+          "kind": "pin_net_change",
+          "to_net_members": [
+            "J1-2",
+            "R1-2",
+            "R2-1",
+            "R2-2"
+          ],
+          "to_value": "GND"
+        }
+      ],
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\CG-003-MISWIRE.report.json",
+      "report_sha256": "2a43ad51806b659dd99b9263a91683f7e8951941e3f9e94b3d7236397950048e"
+    },
+    "ROLLBACK": {
+      "status": "PASS",
+      "exit_status": 0,
+      "candidate_rules": {
+        "findings": [],
+        "nominal_output_v": "1.65",
+        "observed_topology": {
+          "$1N1": [
+            "R2-1",
+            "R1-2"
+          ],
+          "GND": [
+            "J1-2",
+            "R2-2"
+          ],
+          "VIN_3V3": [
+            "J1-1",
+            "R1-1"
+          ]
+        },
+        "r1_ohm": "1.0E+4",
+        "r2_ohm": "1.0E+4",
+        "status": "PASS",
+        "worst_case_max_v": "1.6665",
+        "worst_case_min_v": "1.6335"
+      },
+      "findings": [],
+      "unauthorized_changes": [],
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK.report.json",
+      "report_sha256": "8aeb957824e7a0a4aa3220b5dc21e7a9d1564d4e218fa6f8ee59b7553fd6272d"
+    }
+  },
+  "original_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "rollback_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "clean_candidate_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+  "patch": {
+    "patch": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\AUTHORIZED_ECO.patch",
+    "patch_sha256": "c86643781ca5e05f7e42bb902e7e1b281c37fb2dacdfdbe29346591fde87b3b5",
+    "rebuilt_file": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\patch-rebuild\\sch\\Schematic1\\P1.esch2",
+    "rebuilt_file_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c"
+  },
+  "clean_install_summary": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\summary.json",
+  "clean_install_summary_sha256": "f121bad92345d5452348bf73407fc4ad54b7af4cab897968253dd6791d59f7f5",
+  "full_suite_evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\full-suite-formal-20261211-051643-723362\\tests.command.json",
+  "scope": "Native EDA source and netlists; exact ideal 3.3 V unloaded divider theory. No SPICE or physical measurement. Legacy fixed role identities retained."
+}

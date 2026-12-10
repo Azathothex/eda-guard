@@ -1,0 +1,162 @@
+{
+  "TARGET": "C:\\Users\\Lenovo\\OneDrive\\文档\\LCEDA-Pro\\projects\\EdaProof-CLI-Exercise-20261208\\sch\\Schematic1\\P1.esch2",
+  "original_project": "C:\\Users\\Lenovo\\OneDrive\\文档\\LCEDA-Pro\\projects\\EdaProof-CLI-Exercise-20261208",
+  "page_uuid": "43429c2caed79260",
+  "changed_field": "R2.Value",
+  "parent_id": "530977985bae79da",
+  "baseline_value": "10kΩ",
+  "modified_value": "1kΩ",
+  "original_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "modified_sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+  "MODIFIED_FILE": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+  "DIFF_FILE": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+  "VERIFICATION": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+  "ROLLBACK": {
+    "R1_ohm": 10000.0,
+    "R2_ohm": 10000.0,
+    "assumption": "Ideal 3.3 V input at J1; unloaded linear positive-resistor DC divider. Not SPICE or a physical measurement.",
+    "bom_check_scope": "Designator set, row quantity and resistor Value only; MPN and footprint identity are not verified",
+    "checks": {
+      "exact_fixture_topology": true,
+      "native_schematic_drc": true,
+      "nominal_output": true,
+      "worst_case_output": true
+    },
+    "contract_sha256": "44fb039c538eb082c3a701748b0cdad028ab355f458c690adb4a5717c6e604cf",
+    "export_sha256": "cc68fd2a31331c22b7b620b6e1e9b9af326bf1f416f9c92e85eaa54bee7853c4",
+    "input_V": 3.3,
+    "native_drc": {
+      "passed": true,
+      "violationCount": 0,
+      "violations": []
+    },
+    "part_replacement_validation": "NOT_PERFORMED; value-only synthetic fault is intentionally not a production BOM change",
+    "status": "PASS",
+    "theoretical_output_V": 1.65,
+    "worst_case_V": [
+      1.6335,
+      1.6665
+    ]
+  },
+  "fixture_note": "Value-only synthetic fault; original 10k MPN is retained, not a real 1k device substitution.",
+  "completed": [
+    "patch",
+    "BASELINE",
+    "MODIFIED",
+    "ROLLBACK"
+  ],
+  "execution_wrappers": {
+    "BASELINE": {
+      "path": "C:\\Users\\Lenovo\\OneDrive\\文档\\LCEDA-Pro\\projects\\EdaProof-CLI-Tx-BASELINE-20261208",
+      "index": "C:\\Users\\Lenovo\\OneDrive\\文档\\LCEDA-Pro\\projects\\EdaProof-CLI-Tx-BASELINE-20261208\\EdaProof-CLI-Tx-BASELINE-20261208.eprj3",
+      "index_sha256_before": "146d2d0fcfd5a708f89e2b9bcb3c761a29cb6b52954dc86f8bb0691789a3a00c",
+      "index_sha256_after": "2f6cd0da66b752e3f5cb4eabf05fd86247c68d14fda3295036d1a7910d31f6a5",
+      "fixture": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\baseline\\sch\\Schematic1\\P1.esch2",
+      "schematic_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+    }
+  },
+  "native_projects": {
+    "BASELINE": {
+      "uuid": "496f6393147c99588148203188eb9769a7a2be72f694d0f58db84d1894a87ba2",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\baseline",
+      "cli_path": "D:/Apps/codex++/projects/eda-proof-preflight/exercise/baseline/EdaProof-CLI-Exercise-20261208.eprj3",
+      "open_return": false,
+      "identity_verified": true,
+      "schematic_sha256_before_export": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+      "schematic_sha256_after_close": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+    },
+    "MODIFIED": {
+      "uuid": "03b7b2bac1f78d0f8475d9a257e6b0bdfbd6f013335f0c5b01fd51cdae71c5dd",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified",
+      "cli_path": "D:/Apps/codex++/projects/eda-proof-preflight/exercise/modified/EdaProof-CLI-Exercise-20261208.eprj3",
+      "open_return": false,
+      "identity_verified": true,
+      "schematic_sha256_before_export": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+      "schematic_sha256_after_close": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+    },
+    "ROLLBACK": {
+      "uuid": "a9a948f7b5a43a3f60d35b35af1af0bcf3f695794b3b2c250ab486a57f60ae91",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\rollback",
+      "cli_path": "D:/Apps/codex++/projects/eda-proof-preflight/exercise/rollback/EdaProof-CLI-Exercise-20261208.eprj3",
+      "open_return": false,
+      "identity_verified": true,
+      "schematic_sha256_before_export": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+      "schematic_sha256_after_close": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+    }
+  },
+  "BASELINE": {
+    "R1_ohm": 10000.0,
+    "R2_ohm": 10000.0,
+    "assumption": "Ideal 3.3 V input at J1; unloaded linear positive-resistor DC divider. Not SPICE or a physical measurement.",
+    "bom_check_scope": "Designator set, row quantity and resistor Value only; MPN and footprint identity are not verified",
+    "checks": {
+      "exact_fixture_topology": true,
+      "native_schematic_drc": true,
+      "nominal_output": true,
+      "worst_case_output": true
+    },
+    "contract_sha256": "44fb039c538eb082c3a701748b0cdad028ab355f458c690adb4a5717c6e604cf",
+    "export_sha256": "cc68fd2a31331c22b7b620b6e1e9b9af326bf1f416f9c92e85eaa54bee7853c4",
+    "input_V": 3.3,
+    "native_drc": {
+      "passed": true,
+      "violationCount": 0,
+      "violations": []
+    },
+    "part_replacement_validation": "NOT_PERFORMED; value-only synthetic fault is intentionally not a production BOM change",
+    "status": "PASS",
+    "theoretical_output_V": 1.65,
+    "worst_case_V": [
+      1.6335,
+      1.6665
+    ]
+  },
+  "MODIFIED": {
+    "R1_ohm": 10000.0,
+    "R2_ohm": 1000.0,
+    "assumption": "Ideal 3.3 V input at J1; unloaded linear positive-resistor DC divider. Not SPICE or a physical measurement.",
+    "bom_check_scope": "Designator set, row quantity and resistor Value only; MPN and footprint identity are not verified",
+    "checks": {
+      "exact_fixture_topology": true,
+      "native_schematic_drc": false,
+      "nominal_output": false,
+      "worst_case_output": false
+    },
+    "contract_sha256": "44fb039c538eb082c3a701748b0cdad028ab355f458c690adb4a5717c6e604cf",
+    "export_sha256": "6ee9e8d144a8ebdd1ca3c393e76d90070a2b96d65555240a804afac370388d7b",
+    "input_V": 3.3,
+    "native_drc": {
+      "passed": false,
+      "violationCount": 1,
+      "violations": [
+        {
+          "primitives": [
+            {
+              "name": "R2($1I3)",
+              "primitiveId": "530977985bae79da",
+              "sheet": "43429c2caed79260"
+            }
+          ],
+          "rule": "ATTRMATCHCODE",
+          "type": "warn"
+        }
+      ]
+    },
+    "part_replacement_validation": "NOT_PERFORMED; value-only synthetic fault is intentionally not a production BOM change",
+    "status": "REJECT",
+    "theoretical_output_V": 0.3,
+    "worst_case_V": [
+      0.29458972046889087,
+      0.30549954170485794
+    ]
+  },
+  "restored_sha256_before_native_open": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "restored_sha256_after_native_close": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "original_sha256_after": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "final_modified_sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+  "controller_command": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\run_exercise_transaction.py"
+  ],
+  "ROLLBACK_FILE": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh"
+}

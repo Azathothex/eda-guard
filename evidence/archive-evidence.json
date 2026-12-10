@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-12-08T23:20:33.887597+08:00",
+  "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight-20261208.zip",
+  "bytes": 1754784,
+  "sha256": "39ba1779dd1a2fc7bd4842f12c9df75dcf05cb01fe8b19ff4964c2fa51a79b0b",
+  "files": 150,
+  "zip_crc_check": "PASS",
+  "archived_four_roles_match": "PASS",
+  "current_handoff_documents_match": "PASS",
+  "rollback_sibling_baseline_included": true,
+  "excluded_self_referential_metadata": "evidence/archive-evidence.json",
+  "stage": "preflight; not a submitted contest product"
+}

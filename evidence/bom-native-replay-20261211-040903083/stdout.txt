@@ -1,0 +1,55 @@
+{
+  "BASELINE": {
+    "status": "PASS",
+    "findings": [],
+    "checked_designators": [
+      "J1",
+      "R1",
+      "R2"
+    ],
+    "bom_sha256": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "netlist_sha256": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "material_constraint_source_sha256": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "basis": "基线声明约束",
+    "manufacturer_spec_verified": false,
+    "physical_part_verified": false
+  },
+  "MODIFIED": {
+    "status": "REJECT",
+    "findings": [
+      {
+        "code": "MATERIAL_VALUE_CONFLICT",
+        "message": "Value conflicts with 基线声明约束 10000 ohm for ('UNI-ROYAL(厚声)', '0603WAF1002T5E', 'LCSC', 'C25804')",
+        "status": "REJECT",
+        "designator": "R2",
+        "source_line": 4
+      }
+    ],
+    "checked_designators": [
+      "J1",
+      "R1",
+      "R2"
+    ],
+    "bom_sha256": "d3dbd30ae4a6521dcfbef32dd9758511fff6707691c87f1800f129117d5eb1f4",
+    "netlist_sha256": "d351b05c45b07dea897151470c1a7d14513937d4bb2196accc008b24ae86d1d8",
+    "material_constraint_source_sha256": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "basis": "基线声明约束",
+    "manufacturer_spec_verified": false,
+    "physical_part_verified": false
+  },
+  "ROLLBACK": {
+    "status": "PASS",
+    "findings": [],
+    "checked_designators": [
+      "J1",
+      "R1",
+      "R2"
+    ],
+    "bom_sha256": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "netlist_sha256": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "material_constraint_source_sha256": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "basis": "基线声明约束",
+    "manufacturer_spec_verified": false,
+    "physical_part_verified": false
+  }
+}

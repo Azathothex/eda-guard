@@ -1,0 +1,15 @@
+**/__pycache__/
+*.py[cod]
+.venv/
+**/venv/
+**/.venv/
+**/*.egg-info/
+**/build/
+**/dist/
+releases/
+formal_cases/**/primary-sources/*.pdf
+formal_cases/**/primary-sources/*.html
+evidence/**/source/
+evidence/**/wheels/
+evidence/**/commands/*.started.json
+evidence/**/patch-rebuild/

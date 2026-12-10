@@ -1,0 +1,37 @@
+{
+  "event": "command_execution",
+  "label": "CG-003-authorized-pin-miswire",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-m",
+    "eda_guard",
+    "--baseline",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\baseline-final\\divider.net",
+    "--contract",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\divider_contract.json",
+    "--identity",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\identity-baseline.json",
+    "--pretty",
+    "--candidate",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\synthetic-cases\\synthetic-r2-pin-move.net",
+    "--authorization",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\synthetic-cases\\authorize-r2-pin-move.json",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\CG-003-authorized-pin-miswire.report.json"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-09T15:37:48.6269996Z",
+  "input_sha256": {
+    "baseline": "bbbe969957f2d2d30b79a996bec60b10f3368c6f9f6815a81471acf6fe889b2f",
+    "authorization": "08c19821e273efc9c7c884dfb04e9e4b94c1d1b141308835210b3740cb4e1cbb",
+    "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+    "candidate": "f9a3a580f9a1b5d9462eb4f99b36bf464f0e83b08ca2c7da2a21568c6a48dc29",
+    "contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+  },
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\CG-003-authorized-pin-miswire.stdout.txt",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\CG-003-authorized-pin-miswire.stderr.txt",
+  "report_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\CG-003-authorized-pin-miswire.report.json",
+  "exit_status": 2,
+  "report_sha256": "737b2d1d816b1c7a1e51cc8dd86cda045ab924b42185b5c5d5e91b080d242ba5",
+  "report_status": "REJECT"
+}

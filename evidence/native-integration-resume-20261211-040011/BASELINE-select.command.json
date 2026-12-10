@@ -1,0 +1,27 @@
+{
+  "event": "command_execution",
+  "label": "BASELINE-select",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "b5ef6722-3b23-4783-87c7-caebe04eed58",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "\nawait new Promise(resolve=>setTimeout(resolve,5000));\nconst opened=await eda.dmt_Project.openProject(__CLI__.args.projectUuid);\nlet project;\nfor(let i=0;i<40;i++) {\n  project=await eda.dmt_Project.getCurrentProjectInfo();\n  if(project?.uuid===__CLI__.args.projectUuid && project?.data?.length) break;\n  await new Promise(resolve=>setTimeout(resolve,500));\n}\nif(project?.uuid!==__CLI__.args.projectUuid || !project?.data?.length)\n  throw new Error('Requested CLI path did not produce the expected project identity');\nreturn {opened,project};\n",
+    "--timeout",
+    "70000",
+    "--args",
+    "{\"projectUuid\": \"13af7b2a4e2fc8b635f6f1dc052ad3edbbc64d88e1bf4650d9dbeab189abaa91\"}"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:00:35.078401+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"opened\":false,\"project\":{\"itemType\":\"Project\",\"uuid\":\"13af7b2a4e2fc8b635f6f1dc052ad3edbbc64d88e1bf4650d9dbeab189abaa91\",\"friendlyName\":\"EdaProof-CLI-Exercise-20261208\",\"name\":\"/EdaProof-CLI-Exercise-20261208\",\"teamUuid\":\"724540dd12d54fc39e536079e7a6d0ac\",\"description\":\"Disposable CLI feasibility exercise: two-resistor divider; no physical measurements.\",\"data\":[{\"itemType\":\"Board\",\"name\":\"Board1\",\"schematic\":null,\"pcb\":null,\"parentProjectUuid\":\"13af7b2a4e2fc8b635f6f1dc052ad3edbbc64d88e1bf4650d9dbeab189abaa91\"}]}},\"logs\":[],\"durationMs\":11205}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "7ff306c2113904d19bc342c240258b727f8f5dc2ce37e992d1202f956d279ba4",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

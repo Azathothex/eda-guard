@@ -1,0 +1,30 @@
+{
+  "event": "command_execution",
+  "phase": "completed",
+  "bound_fields": {
+    "ACTIVE_OBJECT": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+    "LAST_CONFIRMED_RESULT": "User confirmed application approval on 2026-12-11. Fresh native exports accepted on bound disposable copies: BASELINE PASS 1.65 V/exit0, MODIFIED REJECT 0.300 V/exit2, ROLLBACK PASS 1.65 V/exit0; restored source hash equals pristine. Name={Value} source unchanged; native Name difference remains unauthorized and both numerical range failures required. BOM acceptance PASS/REJECT/PASS against baseline declarations; 46 tests passed exit0. All owned sessions closed, own idle server stopped. Real 1k part replacement and formal clean ECO/miswire case remain unfinished.",
+    "NEXT_EXECUTABLE_ACTION": "Create the pending formal candidate transaction using pending_controller_command; it copies pristine native sources into BASELINE/AUTHORIZED_ECO/MISWIRE and records hashes without claiming any case passed. Then select an actual library-backed 1k resistor and perform explicit authorized material replacement and formal CG-003 clean/miswire validation. Do not rerun completed legacy transaction or mutate fixed roles.",
+    "INPUT_PATHS": [
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\baseline",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\application\\acceptance-plan.md",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\status.json",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\bom-acceptance\\status.json",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\observed-summary.json"
+    ],
+    "ACCEPTANCE_EVENT": "Next executable event is candidate_transaction_created with pristine hashes. Subsequent formal completion requires real 1k library identity and consistent BOM, original-contract value-fault rejection, and same-new-contract authorized clean PASS versus actual miswire REJECT with topology reasons. Legacy integration PASS is already observed and must be retained."
+  },
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-c",
+    "import sys,json,pathlib,shutil,hashlib,datetime\nroot=pathlib.Path(sys.argv[1]); target=pathlib.Path(sys.argv[2])\ntarget.mkdir(parents=True,exist_ok=False)\nsource=root/'exercise/baseline'\nfor label in ('BASELINE','AUTHORIZED_ECO','MISWIRE'):\n    shutil.copytree(source,target/label)\npage=pathlib.Path('sch/Schematic1/P1.esch2')\ndigests={label:hashlib.sha256((target/label/page).read_bytes()).hexdigest() for label in ('BASELINE','AUTHORIZED_ECO','MISWIRE')}\nrecord={'schema':'eda_guard.formal-candidate-transaction/v1','status':'PENDING_REAL_DEVICE_SELECTION','source':str(source),'candidate_directory':str(target),'source_schematic_sha256':hashlib.sha256((source/page).read_bytes()).hexdigest(),'candidate_initial_hashes':digests,'next_required':'Select a real library-backed 1k resistor with consistent MPN/Value; authorize exact required fields; native clean/miswire exports and acceptance are unfinished','formal_cases_passed':False}\n(target/'status.json').write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps({'event':'candidate_transaction_created',**record},ensure_ascii=False))\n",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "exit_status": 0,
+  "stdout": "{\"event\": \"candidate_transaction_created\", \"schema\": \"eda_guard.formal-candidate-transaction/v1\", \"status\": \"PENDING_REAL_DEVICE_SELECTION\", \"source\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\exercise\\\\baseline\", \"candidate_directory\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\formal_cases\\\\transaction-20261211-approved\", \"source_schematic_sha256\": \"b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0\", \"candidate_initial_hashes\": {\"BASELINE\": \"b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0\", \"AUTHORIZED_ECO\": \"b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0\", \"MISWIRE\": \"b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0\"}, \"next_required\": \"Select a real library-backed 1k resistor with consistent MPN/Value; authorize exact required fields; native clean/miswire exports and acceptance are unfinished\", \"formal_cases_passed\": false}\r\n",
+  "stdout_sha256": "25960e9669ea48e30d3a9af9f02afc95951ab7514d1a1ec818c9a4588e677197",
+  "stderr": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

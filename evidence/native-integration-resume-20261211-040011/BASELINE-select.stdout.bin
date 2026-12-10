@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"opened":false,"project":{"itemType":"Project","uuid":"13af7b2a4e2fc8b635f6f1dc052ad3edbbc64d88e1bf4650d9dbeab189abaa91","friendlyName":"EdaProof-CLI-Exercise-20261208","name":"/EdaProof-CLI-Exercise-20261208","teamUuid":"724540dd12d54fc39e536079e7a6d0ac","description":"Disposable CLI feasibility exercise: two-resistor divider; no physical measurements.","data":[{"itemType":"Board","name":"Board1","schematic":null,"pcb":null,"parentProjectUuid":"13af7b2a4e2fc8b635f6f1dc052ad3edbbc64d88e1bf4650d9dbeab189abaa91"}]}},"logs":[],"durationMs":11205}

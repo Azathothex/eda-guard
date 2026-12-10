@@ -1,0 +1,10 @@
+{
+  "authorizations": [
+    {
+      "component": "R2",
+      "field": "pin.1.net",
+      "from_value": "$1N2",
+      "to_value": "GND"
+    }
+  ]
+}

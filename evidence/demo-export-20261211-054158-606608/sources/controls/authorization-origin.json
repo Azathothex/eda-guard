@@ -1,0 +1,10 @@
+{
+  "basis": "Explicit selected native-library material; independent reference before candidates",
+  "baseline_netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+  "reference_netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+  "selected_device_detail_sha256": "a08e1d5d03b6445f36d21b9b69d86eecbab52f0f9ac6c109f016e976542e516c",
+  "allowed_component": "R2",
+  "pin_changes_authorized": false,
+  "manufacturer_spec_verified_by_bom_checker": false,
+  "physical_part_verified": false
+}

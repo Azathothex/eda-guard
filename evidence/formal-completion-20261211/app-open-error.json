@@ -1,0 +1,7 @@
+{
+  "tool": "codex_app.open_in_codex",
+  "exit_status": null,
+  "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\REPORT.zh-CN.md",
+  "error": "Transport closed",
+  "observed_result": "No successful app tab opening; the document remains verified on disk."
+}

@@ -1,0 +1,28 @@
+{
+  "event": "command_execution",
+  "label": "patch-rebuild",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\git.exe",
+    "--no-optional-locks",
+    "-C",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\patch-rebuild",
+    "apply",
+    "--no-index",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\DIFF_FILE.patch"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\patch-rebuild",
+  "started_at": "2026-12-10T21:48:27.802800+00:00",
+  "shell": false,
+  "launch_succeeded": true,
+  "exit_status": 1,
+  "wall_seconds": 0.27945639999961713,
+  "ended_at": "2026-12-10T21:48:28.086598+00:00",
+  "stdout": "",
+  "stdout_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_raw": "commands/05-patch-rebuild.stdout.bin",
+  "stderr": "error: patch failed: evidence/publication-preflight-runner-check-20261210T214527076814Z/correction/patch-rebuild/runner.py:21\nerror: evidence/publication-preflight-runner-check-20261210T214527076814Z/correction/patch-rebuild/runner.py: patch does not apply\n",
+  "stderr_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stderr_sha256": "fa1687de169db0d754e55da68cf80294fcc0ce614d05b3ef1696091d641321e1",
+  "stderr_raw": "commands/05-patch-rebuild.stderr.bin"
+}

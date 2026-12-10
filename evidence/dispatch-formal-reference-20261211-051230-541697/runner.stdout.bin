@@ -1,0 +1,7 @@
+{"label": "doctor", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051231-505246\\doctor.command.json"}
+{"event": "reused_native_export", "label": "BASELINE"}
+{"label": "REFERENCE-REPLACE-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051231-505246\\REFERENCE-REPLACE-open.command.json"}
+{"label": "REFERENCE-REPLACE-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051231-505246\\REFERENCE-REPLACE-select.command.json"}
+{"label": "REFERENCE-REPLACE-mutate", "exit_status": 1, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051231-505246\\REFERENCE-REPLACE-mutate.command.json"}
+{"label": "REFERENCE-REPLACE-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051231-505246\\REFERENCE-REPLACE-close.command.json"}
+{"event": "formal_stage_result", "stage": "reference", "status": "INCOMPLETE", "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051231-505246"}

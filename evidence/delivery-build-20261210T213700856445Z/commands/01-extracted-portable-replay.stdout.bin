@@ -1,0 +1,8 @@
+{"event": "command_finished", "label": "probe-installed-package", "exit_status": 0}
+{"event": "command_finished", "label": "CG-001", "exit_status": 0}
+{"event": "command_finished", "label": "CG-002", "exit_status": 2}
+{"event": "command_finished", "label": "CG-003-CLEAN", "exit_status": 0}
+{"event": "command_finished", "label": "CG-003-MISWIRE", "exit_status": 2}
+{"event": "command_finished", "label": "ROLLBACK", "exit_status": 0}
+{"event": "command_finished", "label": "installed-strict-bom-fingerprint", "exit_status": 0}
+{"status": "PASS", "summary": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable \u4e2d\u6587 nzuz_2rv\\\u72ec\u7acb\u56de\u653e output\\summary.json"}

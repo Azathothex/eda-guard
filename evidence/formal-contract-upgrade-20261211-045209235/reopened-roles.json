@@ -1,0 +1,22 @@
+{
+  "MODIFIED_FILE": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\modified\\eda_guard\\gate.py",
+    "bytes": 5427,
+    "sha256": "23cfe224275d65bd1ba19496ea0f48ad5198418b2f24e6ea69d05c48510e0ae6"
+  },
+  "DIFF_FILE": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\DIFF_FILE.patch",
+    "bytes": 15263,
+    "sha256": "7d6466b492c952a03f32346f3e43f7c016191d441f03fe262569f6d8938e18ae"
+  },
+  "VERIFICATION": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\VERIFICATION.txt",
+    "bytes": 53281,
+    "sha256": "745b657a88ab875cf0fcb5147873ce2c5960315443d466fbf10db16c7d9c0eaf"
+  },
+  "ROLLBACK": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\ROLLBACK.sh",
+    "bytes": 49059,
+    "sha256": "2c5d069a24bb977690b8065462b1984d598660238aa4a2174d252a67f031731b"
+  }
+}

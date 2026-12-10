@@ -1,0 +1,15 @@
+--- rules.original.py
++++ rules.py
+@@ -97,10 +97,9 @@
+     match = _RESISTOR.fullmatch(value)
+     if not match:
+         raise ValueError(f"Unsupported resistor value: {value!r}")
++    # Captures retain the original case even with IGNORECASE. Re-searching the
++    # suffix would mistake the last letter of bare "ohm" for a milli prefix.
+     unit = match.group(2) or ""
+-    # Regex is case-insensitive; preserve the user's suffix case for milli vs mega.
+-    original = re.search(r"(m|k|K|M)\s*(?:Ω|ohm)?\s*$", value)
+-    unit = original.group(1) if original else ""
+     ohms = Decimal(match.group(1)) * _SCALE[unit]
+     if not ohms.is_finite() or ohms <= 0:
+         raise ValueError("Resistance must be finite and positive")

@@ -1,0 +1,33 @@
+{
+  "event": "command_execution",
+  "label": "build-wheel-after-tools",
+  "argv": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "-m",
+    "pip",
+    "--isolated",
+    "--disable-pip-version-check",
+    "wheel",
+    "--no-index",
+    "--no-build-isolation",
+    "--no-deps",
+    "--wheel-dir",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\wheels",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\source"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "started_at": "2026-12-10T21:25:51.248450+00:00",
+  "exit_status": 0,
+  "wall_seconds": 12.63711239999975,
+  "stdout": "Processing d:\\apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\source\r\n  Preparing metadata (pyproject.toml): started\r\n  Preparing metadata (pyproject.toml): finished with status 'done'\r\nBuilding wheels for collected packages: eda-guard\r\n  Building wheel for eda-guard (pyproject.toml): started\r\n  Building wheel for eda-guard (pyproject.toml): finished with status 'done'\r\n  Created wheel for eda-guard: filename=eda_guard-0.1.0-py3-none-any.whl size=31490 sha256=edaacd517a75fd714115063b0622f7b1ec31412e8f3b225723cb85e6229a5ccb\r\n  Stored in directory: C:\\Users\\Lenovo\\AppData\\Local\\Temp\\pip-ephem-wheel-cache-4enxenuf\\wheels\\67\\e9\\0c\\706546815df8e2482f70f6c45ebde9adf2857a86f04373ff5b\r\nSuccessfully built eda-guard\r\n",
+  "stdout_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stdout_sha256": "c7fdce1465ee3e350ffec4b94adde25c200d3163f6a7f70baf96b1401c05e739",
+  "stdout_raw": "commands\\04-build-wheel-after-tools.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands\\04-build-wheel-after-tools.stderr.bin"
+}

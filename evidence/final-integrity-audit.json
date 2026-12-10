@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-12-08 Asia/Shanghai",
+  "original_unchanged": true,
+  "rollback_hash_matches_original": true,
+  "patch_reconstructs_candidate": true,
+  "changed_field": "R2.Value",
+  "changed_source_line": 308,
+  "literal_stdout_present": true,
+  "reopened_roles": [
+    {
+      "role": "MODIFIED_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+      "bytes": 165896,
+      "sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+    },
+    {
+      "role": "DIFF_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+      "bytes": 2952,
+      "sha256": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280"
+    },
+    {
+      "role": "VERIFICATION.txt",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+      "bytes": 73394,
+      "sha256": "4098a2c0cef7a1c23af929779179c583e0bef3d154a5ff9e13f4ebe33a6cf0e5"
+    },
+    {
+      "role": "ROLLBACK.sh",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh",
+      "bytes": 395,
+      "sha256": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+    }
+  ],
+  "observed": [
+    {
+      "phase": "BASELINE",
+      "status": "PASS",
+      "exit_status": 0,
+      "theoretical_output_V": 1.65,
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      }
+    },
+    {
+      "phase": "MODIFIED",
+      "status": "REJECT",
+      "exit_status": 2,
+      "theoretical_output_V": 0.3,
+      "native_drc": {
+        "passed": false,
+        "violationCount": 1,
+        "violations": [
+          {
+            "primitives": [
+              {
+                "name": "R2($1I3)",
+                "primitiveId": "530977985bae79da",
+                "sheet": "43429c2caed79260"
+              }
+            ],
+            "rule": "ATTRMATCHCODE",
+            "type": "warn"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "ROLLBACK",
+      "status": "PASS",
+      "exit_status": 0,
+      "theoretical_output_V": 1.65,
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      }
+    }
+  ]
+}

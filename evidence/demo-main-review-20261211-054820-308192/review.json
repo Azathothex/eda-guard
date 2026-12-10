@@ -1,0 +1,19 @@
+{
+  "video": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\eda-guard-demo.zh-CN.mp4",
+  "video_sha256": "d64221178cdd08e15974c63a829ed0e7cd1447cfb34172a059883dc42f122ab6",
+  "full_video_decode_exit": 0,
+  "full_video_decode_stderr_empty": true,
+  "main_agent_viewed_times_seconds": [
+    4,
+    30,
+    43,
+    58,
+    72,
+    88,
+    115
+  ],
+  "visual_findings": "Chinese readable, no visible crop or overflow in the seven inspected frames; record-playback and theoretical-model labels visible. Cropped native schematic and miswire bridge match claims.",
+  "contact_sheet_viewed": true,
+  "is_desktop_recording": false,
+  "hardware_measurement": false
+}

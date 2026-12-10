@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "6ddeaae7-ba5e-45ce-8333-a8bc305c09d4",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "\nconst opened=await eda.dmt_Project.openProject(__CLI__.args.projectUuid);\nif (!opened) throw new Error('Explicit project open failed');\nconst ready=await eda.dmt_Project.waitForReady(25000);\nif (!ready) throw new Error('Project readiness timed out');\nreturn {opened,ready,project:await eda.dmt_Project.getCurrentProjectInfo()};\n",
+    "--timeout",
+    "65000",
+    "--args",
+    "{\"projectUuid\": \"1866b6327c0f31407ae9b56d2de766bf7d8aedde5e8e895e9fcfcdec53c0f630\"}"
+  ],
+  "started_at": "2026-12-08T14:58:04.477438+00:00",
+  "exit_status": 1,
+  "stdout": "\n{\"ok\":false,\"error\":{\"code\":\"EXECUTION_ERROR\",\"message\":\"Explicit project open failed\"}}\n",
+  "stderr": "EXECUTION_ERROR: Explicit project open failed\n"
+}

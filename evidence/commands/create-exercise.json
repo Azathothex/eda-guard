@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "3c0376ea-0ff7-4b1a-8595-fdff6b5ff92e",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "// Disposable CLI tutorial exercise, not a submitted competition project.\nif (!eda.sys_Environment.isHalfOfflineMode()) {\n  throw new Error('Exercise requires local semi-offline mode; refusing cloud project creation.');\n}\nconst uuid = await eda.dmt_Project.createProject(\n  'EdaProof-CLI-Exercise-20261208',\n  'eda-proof-cli-exercise-20261208',\n  undefined,\n  undefined,\n  'Disposable CLI feasibility exercise: two-resistor divider; no physical measurements.',\n  undefined,\n  EDMT_ProjectFileFormat.EPRJ3\n);\nif (!uuid) throw new Error('Local createProject returned no UUID; project storage/login may need initialization.');\nawait eda.dmt_Project.openProject(uuid);\nawait new Promise(resolve => setTimeout(resolve, 3000));\nconst project = await eda.dmt_Project.getCurrentProjectInfo();\nif (!project?.data?.[0]?.schematic?.page?.[0]?.uuid) {\n  throw new Error('Project created but no schematic page was returned.');\n}\nreturn {project, projectsPaths: await eda.sys_FileSystem.getProjectsPaths()};\n",
+    "--timeout",
+    "85000",
+    "--args",
+    "{}"
+  ],
+  "started_at": "2026-12-08T14:32:31.658409+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"project\":{\"itemType\":\"Project\",\"uuid\":\"d8b48e8fd438a6b161b7adf84c006e7fe0a72fbd39f395b683bbc47b816e3ec5\",\"friendlyName\":\"EdaProof-CLI-Exercise-20261208\",\"name\":\"/EdaProof-CLI-Exercise-20261208\",\"teamUuid\":\"C:\\\\Users\\\\Lenovo\\\\OneDrive\\\\文档\\\\LCEDA-Pro\\\\projects\",\"description\":\"Disposable CLI feasibility exercise: two-resistor divider; no physical measurements.\",\"data\":[{\"itemType\":\"Board\",\"name\":\"Board1\",\"schematic\":{\"itemType\":\"Schematic\",\"uuid\":\"ca5225d6567bb706\",\"name\":\"Schematic1\",\"page\":[{\"itemType\":\"Schematic Page\",\"uuid\":\"43429c2caed79260\",\"name\":\"P1\",\"parentSchematicUuid\":\"ca5225d6567bb706\",\"showTitleBlock\":true,\"titleBlockData\":{}}],\"parentProjectUuid\":\"d8b48e8fd438a6b161b7adf84c006e7fe0a72fbd39f395b683bbc47b816e3ec5\",\"parentBoardName\":\"Board1\"},\"pcb\":{\"itemType\":\"PCB\",\"name\":\"PCB1\",\"uuid\":\"033ba45594fb5d11\",\"parentBoardName\":\"Board1\",\"parentProjectUuid\":\"d8b48e8fd438a6b161b7adf84c006e7fe0a72fbd39f395b683bbc47b816e3ec5\"},\"parentProjectUuid\":\"d8b48e8fd438a6b161b7adf84c006e7fe0a72fbd39f395b683bbc47b816e3ec5\"}]},\"projectsPaths\":[]},\"logs\":[],\"durationMs\":12882}\n",
+  "stderr": ""
+}

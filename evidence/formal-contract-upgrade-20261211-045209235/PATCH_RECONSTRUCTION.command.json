@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "PATCH_RECONSTRUCTION",
+  "argv": [
+    "E:\\Gitee\\Git\\cmd\\git.EXE",
+    "-c",
+    "core.autocrlf=false",
+    "apply",
+    "--whitespace=nowarn",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\DIFF_FILE.patch"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\patch-reconstruction",
+  "started_utc": "2026-12-10T20:58:49.310110+00:00",
+  "exit_status": 0,
+  "stdout": "",
+  "stderr": "",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\PATCH_RECONSTRUCTION.stdout.txt",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\PATCH_RECONSTRUCTION.stderr.txt",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

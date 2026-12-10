@@ -1,0 +1,218 @@
+{
+  "schema": "eda_guard.clean-replay-inputs/v1",
+  "exports": {
+    "BASELINE": {
+      "netlist": "inputs/exports/BASELINE/divider.net",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "bom": "inputs/exports/BASELINE/divider.bom.csv",
+      "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "native_drc_recorded_before_replay": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      }
+    },
+    "MATERIAL_REFERENCE": {
+      "netlist": "inputs/exports/MATERIAL_REFERENCE/divider.net",
+      "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "bom": "inputs/exports/MATERIAL_REFERENCE/divider.bom.csv",
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "native_drc_recorded_before_replay": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      }
+    },
+    "AUTHORIZED_ECO": {
+      "netlist": "inputs/exports/AUTHORIZED_ECO/divider.net",
+      "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "bom": "inputs/exports/AUTHORIZED_ECO/divider.bom.csv",
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "native_drc_recorded_before_replay": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      }
+    },
+    "MISWIRE": {
+      "netlist": "inputs/exports/MISWIRE/divider.net",
+      "netlist_sha256": "b3fd01a2accf0b219a06762f04d317b4574b501a9ed0d034d2a371f17d74c582",
+      "bom": "inputs/exports/MISWIRE/divider.bom.csv",
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "native_drc_recorded_before_replay": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      }
+    },
+    "ROLLBACK": {
+      "netlist": "inputs/exports/ROLLBACK/divider.net",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "bom": "inputs/exports/ROLLBACK/divider.bom.csv",
+      "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "native_drc_recorded_before_replay": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      }
+    }
+  },
+  "cases": {
+    "CG-001": {
+      "export": "BASELINE",
+      "expected_exit": 0,
+      "expected_status": "PASS",
+      "contract": "baseline-contract.json",
+      "original_report": "inputs/original-reports/CG-001.json"
+    },
+    "CG-002": {
+      "export": "AUTHORIZED_ECO",
+      "expected_exit": 2,
+      "expected_status": "REJECT",
+      "contract": "baseline-contract.json",
+      "original_report": "inputs/original-reports/CG-002.json"
+    },
+    "CG-003-CLEAN": {
+      "export": "AUTHORIZED_ECO",
+      "expected_exit": 0,
+      "expected_status": "PASS",
+      "contract": "eco-contract.json",
+      "original_report": "inputs/original-reports/CG-003-CLEAN.json"
+    },
+    "CG-003-MISWIRE": {
+      "export": "MISWIRE",
+      "expected_exit": 2,
+      "expected_status": "REJECT",
+      "contract": "eco-contract.json",
+      "original_report": "inputs/original-reports/CG-003-MISWIRE.json"
+    },
+    "ROLLBACK": {
+      "export": "ROLLBACK",
+      "expected_exit": 0,
+      "expected_status": "PASS",
+      "contract": "baseline-contract.json",
+      "original_report": "inputs/original-reports/ROLLBACK.json"
+    }
+  },
+  "frozen_control_hashes": {
+    "authorization-origin.json": "ebd41e3ea192d7fa078507a7ad87d30100e00ef4fbbad4c665e98d2ace8ccfcf",
+    "authorization.json": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c",
+    "baseline-contract.json": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+    "eco-contract.json": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe",
+    "identity.json": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a"
+  },
+  "provenance": [
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\status.json",
+      "copy": "inputs/transaction-status.source.json",
+      "sha256": "019add16c9496cdbc0e5b296e24fa82f003df0ff0b2e709adfe3d9a3e3718ca1"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\authorization-origin.json",
+      "copy": "inputs/controls/authorization-origin.json",
+      "sha256": "ebd41e3ea192d7fa078507a7ad87d30100e00ef4fbbad4c665e98d2ace8ccfcf"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\authorization.json",
+      "copy": "inputs/controls/authorization.json",
+      "sha256": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\baseline-contract.json",
+      "copy": "inputs/controls/baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\eco-contract.json",
+      "copy": "inputs/controls/eco-contract.json",
+      "sha256": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\identity.json",
+      "copy": "inputs/controls/identity.json",
+      "sha256": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\BASELINE\\divider.net",
+      "copy": "inputs/exports/BASELINE/divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\BASELINE\\divider-bom.csv",
+      "copy": "inputs/exports/BASELINE/divider.bom.csv",
+      "sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521\\MATERIAL_REFERENCE\\divider.net",
+      "copy": "inputs/exports/MATERIAL_REFERENCE/divider.net",
+      "sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521\\MATERIAL_REFERENCE\\divider-bom.csv",
+      "copy": "inputs/exports/MATERIAL_REFERENCE/divider.bom.csv",
+      "sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider.net",
+      "copy": "inputs/exports/AUTHORIZED_ECO/divider.net",
+      "sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider-bom.csv",
+      "copy": "inputs/exports/AUTHORIZED_ECO/divider.bom.csv",
+      "sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\MISWIRE\\divider.net",
+      "copy": "inputs/exports/MISWIRE/divider.net",
+      "sha256": "b3fd01a2accf0b219a06762f04d317b4574b501a9ed0d034d2a371f17d74c582"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\MISWIRE\\divider-bom.csv",
+      "copy": "inputs/exports/MISWIRE/divider.bom.csv",
+      "sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK\\divider.net",
+      "copy": "inputs/exports/ROLLBACK/divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK\\divider-bom.csv",
+      "copy": "inputs/exports/ROLLBACK/divider.bom.csv",
+      "sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\device-search\\20261211-045401-196590\\device-detail.json",
+      "copy": "inputs/selected-device-detail.json",
+      "sha256": "a08e1d5d03b6445f36d21b9b69d86eecbab52f0f9ac6c109f016e976542e516c"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\CG-001.report.json",
+      "copy": "inputs/original-reports/CG-001.json",
+      "sha256": "29af3a722f3bc0467f4254a9f207908d99091cc7130026e5291bc099416e466e"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-002.report.json",
+      "copy": "inputs/original-reports/CG-002.json",
+      "sha256": "d8ef34afbd4fccc46bdc02aa638bd9249d403f3044f3d092ed6641270ddfe85b"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-003-CLEAN.report.json",
+      "copy": "inputs/original-reports/CG-003-CLEAN.json",
+      "sha256": "157d73588a604f9ebe05b25dae566b1afe3226c14823cd39b37a44f138863755"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\CG-003-MISWIRE.report.json",
+      "copy": "inputs/original-reports/CG-003-MISWIRE.json",
+      "sha256": "2a43ad51806b659dd99b9263a91683f7e8951941e3f9e94b3d7236397950048e"
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK.report.json",
+      "copy": "inputs/original-reports/ROLLBACK.json",
+      "sha256": "8aeb957824e7a0a4aa3220b5dc21e7a9d1564d4e218fa6f8ee59b7553fd6272d"
+    }
+  ],
+  "source_transaction": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved",
+  "source_status_sha256": "019add16c9496cdbc0e5b296e24fa82f003df0ff0b2e709adfe3d9a3e3718ca1"
+}

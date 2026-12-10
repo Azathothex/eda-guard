@@ -1,0 +1,16 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "DMT_Project",
+    "--method-name",
+    "copyProject"
+  ],
+  "started_at": "2026-12-08T14:56:12.775108+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"复制工程\",\"params\":[{\"name\":\"sourceProjectUuid\",\"type\":\"string\",\"description\":\"源工程 UUID\",\"required\":true},{\"name\":\"targetTeamUuid\",\"type\":\"string\",\"description\":\"目标团队 UUID，如若不指定，则默认为个人，在私有化部署等不存在个人工程的情况下不存在默认值\",\"required\":false},{\"name\":\"targetFolderUuid\",\"type\":\"string\",\"description\":\"目标文件夹 UUID，如若不指定，则默认为根文件夹\",\"required\":false},{\"name\":\"newProjectFriendlyName\",\"type\":\"string\",\"description\":\"新工程的友好名称，如若不指定，则根据源工程名称自动生成\",\"required\":false},{\"name\":\"newProjectName\",\"type\":\"string\",\"description\":\"新工程名称，仅支持字母 `a-zA-Z`、数字 `0-9`、中划线 `-`，如若不指定，则根据工程友好名称自动生成\",\"required\":false}],\"returns\":{\"type\":\"string | undefined\",\"description\":\"新工程 UUID，如若为 `undefined` 则复制失败\"},\"isAsync\":false},\"logs\":[],\"durationMs\":627}\n",
+  "stderr": ""
+}

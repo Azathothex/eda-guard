@@ -1,0 +1,17 @@
+{
+  "event": "command_execution",
+  "label": "bom-doc",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "SCH_ManufactureData",
+    "--method-name",
+    "getBomFile"
+  ],
+  "started_at": "2026-12-10T19:41:17.056820+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"获取 BOM 文件\",\"remarks\":\"可以使用 {@link SYS_FileSystem.saveFile} 接口将文件导出到本地文件系统\",\"visibility\":\"beta\",\"params\":[{\"name\":\"fileName\",\"type\":\"string\",\"description\":\"文件名\",\"required\":false},{\"name\":\"fileType\",\"type\":\"\\\"xlsx\\\" | \\\"csv\\\"\",\"description\":\"文件类型\",\"required\":false},{\"name\":\"template\",\"type\":\"string\",\"description\":\"模板名称\",\"required\":false},{\"name\":\"filterOptions\",\"type\":\"Array<{ property: string; includeValue: string | false | true }>\",\"description\":\"过滤规则，仅应包含需要启用的规则，`property` 为规则名称，`includeValue` 为匹配的值\",\"required\":false},{\"name\":\"statistics\",\"type\":\"Array<string>\",\"description\":\"统计，包含所有需要启用的统计项的名称\",\"required\":false},{\"name\":\"property\",\"type\":\"Array<string>\",\"description\":\"属性，包含所有需要启用的属性的名称\",\"required\":false},{\"name\":\"columns\",\"type\":\"Array<IPCB_BomPropertiesTableColumns>\",\"description\":\"列的属性及排序，`title`、`sort`、`group`、`orderWeight` 不传入则取默认值，`null` 代表 **无** 或 **空**\",\"required\":false},{\"name\":\"assemblyVariantsConfig\",\"type\":\"{ text: string; value: string }\",\"description\":\"装配体变量配置\",\"required\":false}],\"returns\":{\"type\":\"File | undefined\",\"description\":\"BOM 文件数据\"},\"example\":\"```javascript\\n// 1. 导出 xlsx 格式 BOM，只包含标记了加入 BOM 的元件\\nconst bomFile = await eda.sch_ManufactureData.getBomFile(\\n    '嘉立创示例_BOM',\\n    'xlsx',\\n    undefined,\\n    [{ property: 'Add into BOM', includeValue: 'yes' }]\\n);\\n\\n// 2. 查看导出结果\\nconsole.log('导出文件名：', bomFile?.name);\\nconsole.log('文件大小：', bomFile?.size);\\n```\",\"isAsync\":true},\"logs\":[],\"durationMs\":840}\n",
+  "stderr": ""
+}

@@ -1,0 +1,17 @@
+{
+  "event": "command_execution",
+  "label": "netlist-doc",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "SCH_ManufactureData",
+    "--method-name",
+    "getNetlistFile"
+  ],
+  "started_at": "2026-12-10T19:41:10.048712+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"获取网表文件（Netlist）\",\"remarks\":\"可以使用 {@link SYS_FileSystem.saveFile} 接口将文件导出到本地文件系统\",\"visibility\":\"beta\",\"params\":[{\"name\":\"fileName\",\"type\":\"string\",\"description\":\"文件名\",\"required\":false},{\"name\":\"netlistType\",\"type\":\"ESYS_NetlistType\",\"description\":\"网表类型\",\"required\":false}],\"returns\":{\"type\":\"File | undefined\",\"description\":\"网表文件数据\"},\"example\":\"```javascript\\n// 1. 导出 Altium Designer 格式的网表（'Protel2' 对应 ESYS_NetlistType.ALTIUM_DESIGNER）\\ntry {\\n    const netlistFile = await eda.sch_ManufactureData.getNetlistFile('嘉立创示例_网表', 'Protel2');\\n    console.log('导出文件名：', netlistFile?.name);\\n    console.log('文件大小：', netlistFile?.size);\\n} catch (e) {\\n    // 原理图数据不满足网表校验（如引脚编号重复）时会抛错\\n    console.log('当前原理图数据不满足网表导出要求，导出未完成');\\n}\\n```\",\"isAsync\":true},\"logs\":[],\"durationMs\":1355}\n",
+  "stderr": ""
+}

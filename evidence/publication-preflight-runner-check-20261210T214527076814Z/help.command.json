@@ -1,0 +1,20 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\16_publication_preflight.py",
+    "--help"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:45:27.077812+00:00",
+  "exit_status": 0,
+  "stdout": "usage: 16_publication_preflight.py [-h] --bundle BUNDLE --video VIDEO --output\r\n                                   OUTPUT [--gh GH]\r\n\r\nRecord the actual local artifacts, Git state and GitHub CLI authentication.\r\nThis is a read-only publication preflight. It never creates a remote\r\nrepository, changes Git configuration/remotes, uploads a file, or submits a\r\ncontest entry. The only writes are inside the new --output evidence directory.\r\n\r\noptions:\r\n  -h, --help       show this help message and exit\r\n  --bundle BUNDLE  actual final ZIP\r\n  --video VIDEO    actual nonempty MP4\r\n  --output OUTPUT  new evidence directory; never overwritten\r\n  --gh GH          optional GitHub CLI executable path, passed as a single\r\n                   argv element\r\n",
+  "stderr": "",
+  "stdout_sha256": "6bd5a4c6ee3b8f49b43157162e31f90700107b05f7342ae4ca8b85e0366b0bf0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_raw": "help.stdout.bin",
+  "stderr_raw": "help.stderr.bin"
+}

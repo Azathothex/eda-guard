@@ -1,0 +1,22 @@
+{
+  "event": "command_execution",
+  "label": "baseline-png-electrical-content",
+  "argv": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "-c",
+    "\nimport hashlib,json,re,sys\nfrom pathlib import Path\nfrom eda_guard import parse_netlist\ndef normalized(path):\n p=parse_netlist(Path(path).read_bytes())\n return {\"format_version\":p.format_version,\n         \"components\":{ref:{key:item.value for key,item in component.attributes.items()}\n                       for ref,component in p.components.items()},\n         \"nets\":sorted((\"<generated-net>\" if re.fullmatch(r\"\\$[0-9]+N[0-9]+\",net.name) else net.name,\n                        sorted((pin.designator,pin.physical_pin,pin.pin_type)\n                                        for pin in net.connections)) for net in p.nets)}\na,b=normalized(sys.argv[1]),normalized(sys.argv[2])\nassert a==b,\"Native PNG-event electrical content differs from formal baseline\"\nraw=json.dumps(a,sort_keys=True,ensure_ascii=False,separators=(\",\",\":\")).encode(\"utf-8\")\nprint(json.dumps({\"status\":\"PASS\",\"normalization\":\"Complete component attribute maps and physical-pin/pin-type nets; explicit net names preserved; generated $1N2/$1N1 aliases, attribute order and line endings normalized\", \"normalized_sha256\":hashlib.sha256(raw).hexdigest()}))\n",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\sources\\images\\BASELINE-image-event.net",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\BASELINE\\divider.net"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948",
+  "started_at": "2026-12-10T21:44:39.699276+00:00",
+  "exit_status": 0,
+  "wall_seconds": 0.5816578999947524,
+  "stdout": "{\"status\": \"PASS\", \"normalization\": \"Complete component attribute maps and physical-pin/pin-type nets; explicit net names preserved; generated $1N2/$1N1 aliases, attribute order and line endings normalized\", \"normalized_sha256\": \"5406d293ede0a9abeb81570ce273fb9836a8d8ab86e1cf3c9ca64141696c3c44\"}\r\n",
+  "stdout_sha256": "cbe7a1ffe04f4b267ff45c6dbf6010bcbe628b4a57adb5edb2a4d128c8d30e6f",
+  "stderr": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

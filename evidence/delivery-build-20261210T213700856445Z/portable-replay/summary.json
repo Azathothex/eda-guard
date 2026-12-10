@@ -1,0 +1,102 @@
+{
+  "schema": "eda_guard.portable-replay/v1",
+  "status": "PASS",
+  "bundle": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 nzuz_2rv\\eda-guard-0.1.0",
+  "output": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 nzuz_2rv\\独立回放 output",
+  "started_at": "2026-12-10T21:37:45.270127+00:00",
+  "bundle_integrity": {
+    "file_count": 388,
+    "manifest_sha256": "50158172fab9d6bf98635b932d2c6e74ba61986d052405b3d66c5bc6a247195d"
+  },
+  "runner_sha256": "d5a44d6b8f5c563036e2c7ca81cfc80e40a72b034b79e71d24255faa7f55d5e7",
+  "scope": {
+    "installed_package_only": true,
+    "native_eda_rerun": false,
+    "network": false,
+    "spice": false,
+    "physical_measurement": false,
+    "release_signoff": false
+  },
+  "replay": {
+    "cases": {
+      "CG-001": {
+        "exit_status": 0,
+        "expected_exit": 0,
+        "matches_expected": true,
+        "report_sha256": "a055f566e34683a7dd1421de48815557092729a2b8fb6d794a3daec94d2f03a0"
+      },
+      "CG-002": {
+        "exit_status": 2,
+        "expected_exit": 2,
+        "matches_expected": true,
+        "report_sha256": "40f95600dd957b657b6abfb0524bab397334f3b6a174035b88dd492c597f7b61"
+      },
+      "CG-003-CLEAN": {
+        "exit_status": 0,
+        "expected_exit": 0,
+        "matches_expected": true,
+        "report_sha256": "d50b66ec75e7c653333fab6fdb30732dcfeb607643298b21041629b2ae536684"
+      },
+      "CG-003-MISWIRE": {
+        "exit_status": 2,
+        "expected_exit": 2,
+        "matches_expected": true,
+        "report_sha256": "03451b914fee7b0fd9435db67a1af2963ee50c65d9438429532f3dfb3c252b14"
+      },
+      "ROLLBACK": {
+        "exit_status": 0,
+        "expected_exit": 0,
+        "matches_expected": true,
+        "report_sha256": "64b22c26f2c6b9b20667a5758fa76295a8412f2b3d3e2574bb3c36cb5ba9f503"
+      }
+    },
+    "installed_acceptance_exit": 0,
+    "worker_sha256": "2cc5027e0ede5135b97ee44f8bc8c0001ea800365ac9862324c1e1f950ee6eb2"
+  },
+  "commands": [
+    {
+      "path": "commands/01-probe-installed-package.command.json",
+      "sha256": "c29e13a28f6ad57c6598ecd65e6aa7219e38bdfde37689462dcbf04dce6c8a9c",
+      "label": "probe-installed-package",
+      "exit_status": 0
+    },
+    {
+      "path": "commands/02-CG-001.command.json",
+      "sha256": "2fc87b605bd7c83d7a328e3ec1cdc5464fbf6c6055f3febdc55d48bb0962b71c",
+      "label": "CG-001",
+      "exit_status": 0
+    },
+    {
+      "path": "commands/03-CG-002.command.json",
+      "sha256": "dde9ef407193c8e8cd837aa471e059abb5e542d8decee6239d9aa885aa1f94b3",
+      "label": "CG-002",
+      "exit_status": 2
+    },
+    {
+      "path": "commands/04-CG-003-CLEAN.command.json",
+      "sha256": "06893b60c29a420e4534113ffb6011cb7d975b2fe34e2464639e9416ebf04d09",
+      "label": "CG-003-CLEAN",
+      "exit_status": 0
+    },
+    {
+      "path": "commands/05-CG-003-MISWIRE.command.json",
+      "sha256": "d3b5287239572d3f27501b6af9c7b09240ef828fb82c3fc786b2d670b8f09e09",
+      "label": "CG-003-MISWIRE",
+      "exit_status": 2
+    },
+    {
+      "path": "commands/06-ROLLBACK.command.json",
+      "sha256": "8ed9f87da57aa0434e335b08862aa95ab0f7acf4cc075d443d7d59694f9dee09",
+      "label": "ROLLBACK",
+      "exit_status": 0
+    },
+    {
+      "path": "commands/07-installed-strict-bom-fingerprint.command.json",
+      "sha256": "bc0e92be63b08a1d683a5fe36bf10bcb1d7620bc4b97f49511516e59c0b5a78a",
+      "label": "installed-strict-bom-fingerprint",
+      "exit_status": 0
+    }
+  ],
+  "wall_seconds": 8.401663700002246,
+  "ended_at": "2026-12-10T21:37:53.671704+00:00"
+}

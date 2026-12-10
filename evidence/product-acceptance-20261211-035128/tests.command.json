@@ -1,0 +1,24 @@
+{
+  "event": "command_execution",
+  "label": "tests",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests",
+    "-v"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-10T19:51:28.937175+00:00",
+  "exit_status": null,
+  "timeout_seconds": 60,
+  "stdout": "",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "test_bad_input_returns_distinct_input_error_without_fallback (test_cli.ReplayCliTests.test_bad_input_returns_distinct_input_error_without_fallback) ... ok\r\ntest_malformed_contract_is_an_input_error_not_a_pass (test_cli.ReplayCliTests.test_malformed_contract_is_an_input_error_not_a_pass) ... ok\r\ntest_real_baseline_replay_writes_hash_bound_pass_report (test_cli.ReplayCliTests.test_real_baseline_replay_writes_hash_bound_pass_report) ... ",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "1c08a508c2cddec7cb286a9e6afad4a75debe9cc2c1156d88207575e7af3d333"
+}

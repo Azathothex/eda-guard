@@ -1,0 +1,16 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "SCH_PrimitiveComponent",
+    "--method-name",
+    "create"
+  ],
+  "started_at": "2026-12-08T14:31:31.738202+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"创建器件\",\"visibility\":\"beta\",\"params\":[{\"name\":\"component\",\"type\":\"{ libraryType?: \\\"3\\\"; libraryUuid: string; uuid: string } | ILIB_DeviceItem | ILIB_DeviceSearchItem | { libraryType: \\\"2\\\"; libraryUuid: string; uuid: string } | ILIB_SymbolItem | ILIB_SymbolSearchItem\",\"description\":\"关联库器件\",\"required\":true},{\"name\":\"x\",\"type\":\"number\",\"description\":\"坐标 X\",\"required\":true},{\"name\":\"y\",\"type\":\"number\",\"description\":\"坐标 Y\",\"required\":true},{\"name\":\"subPartName\",\"type\":\"string\",\"description\":\"子部件名称\",\"required\":false},{\"name\":\"rotation\",\"type\":\"number\",\"description\":\"旋转角度\",\"required\":false},{\"name\":\"mirror\",\"type\":\"boolean\",\"description\":\"是否镜像\",\"required\":false},{\"name\":\"addIntoBom\",\"type\":\"boolean\",\"description\":\"是否加入 BOM\",\"required\":false},{\"name\":\"addIntoPcb\",\"type\":\"boolean\",\"description\":\"是否转到 PCB\",\"required\":false}],\"returns\":{\"type\":\"ISCH_PrimitiveComponent\",\"description\":\"器件图元对象\"},\"example\":\"```javascript\\n// 1. 从系统库搜索器件，随机坐标避免与画布已有器件重合（SCH 坐标单位 10mil）\\nconst devices = await eda.lib_Device.search('');\\nconst x = 2000 + Math.floor(Math.random() * 8000);\\nconst y = 2000 + Math.floor(Math.random() * 8000);\\n\\n// 2. 创建器件：搜索结果直接作为关联库器件传入，加入 BOM 并转到 PCB\\nconst comp = await eda.sch_PrimitiveComponent.create(\\n  devices[0],  // 关联库器件\\n  x,           // 坐标 X\\n  y,           // 坐标 Y\\n  undefined,   // 子部件名称（多子部件器件才需要指定）\\n  0,           // 旋转角度\\n  false,       // 是否镜像\\n  true,        // 是否加入 BOM\\n  true         // 是否转到 PCB\\n);\\n\\n// 3. 创建类保留现场，供在画布上观察摆放结果\\nconsole.log('primitiveId:', comp.getState_PrimitiveId());\\nconsole.log('designator:', comp.getState_Designator());\\nconsole.log('position:', comp.getState_X(), ',', comp.getState_Y());\\nconsole.log('addIntoBom:', comp.getState_AddIntoBom());\\n```\",\"isAsync\":true},\"logs\":[],\"durationMs\":1615}\n",
+  "stderr": ""
+}

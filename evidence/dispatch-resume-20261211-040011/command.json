@@ -1,0 +1,16 @@
+{
+  "event": "command_execution",
+  "phase": "completed",
+  "command": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\05_native_export_integration.py",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "corrects_event": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-035934\\dispatch.command.json",
+  "correction": "Leave runner output path nonexistent; store dispatch metadata in sibling directory.",
+  "exit_status": 3,
+  "stdout": "{\"label\": \"doctor\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-resume-20261211-040011\\\\doctor.command.json\"}\r\n{\"label\": \"rollback-bytes\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-resume-20261211-040011\\\\rollback-bytes.command.json\"}\r\n{\"label\": \"BASELINE-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-resume-20261211-040011\\\\BASELINE-open.command.json\"}\r\n{\"label\": \"BASELINE-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-resume-20261211-040011\\\\BASELINE-select.command.json\"}\r\n{\"label\": \"BASELINE-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-resume-20261211-040011\\\\BASELINE-close.command.json\"}\r\n{\"status\": \"BLOCKED\", \"output\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-resume-20261211-040011\"}\r\n",
+  "stderr": "'NoneType' object has no attribute 'get'\r\n"
+}

@@ -1,0 +1,277 @@
+{
+  "schema": "eda_guard.demo-source-manifest/v1",
+  "files": [
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\status.json",
+      "copy": "sources\\transaction-status.json",
+      "sha256": "019add16c9496cdbc0e5b296e24fa82f003df0ff0b2e709adfe3d9a3e3718ca1",
+      "bytes": 48844
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\summary.json",
+      "copy": "sources\\clean-summary.json",
+      "sha256": "f121bad92345d5452348bf73407fc4ad54b7af4cab897968253dd6791d59f7f5",
+      "bytes": 4406
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\installed-acceptance.json",
+      "copy": "sources\\installed-acceptance.json",
+      "sha256": "b6b2056f98f9397c5dd1c0005c6377c31ef60d701fdfecb37f13b874eb85473a",
+      "bytes": 6773
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\installation.json",
+      "copy": "sources\\installation.json",
+      "sha256": "c27de6348aac58d82102fec8fb582d74e1877a575cff3cd83ab1e33235398c97",
+      "bytes": 7204
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\replay-inputs.json",
+      "copy": "sources\\replay-inputs.json",
+      "sha256": "f715c6e8b795c0a766a0c74f96b9def67dfa9415823dbb34fb15aa1cdb5c0e25",
+      "bytes": 11361
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\CG-001.report.json",
+      "copy": "sources\\reports\\CG-001.json",
+      "sha256": "29af3a722f3bc0467f4254a9f207908d99091cc7130026e5291bc099416e466e",
+      "bytes": 2535
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\CG-001-gate.command.json",
+      "copy": "sources\\commands\\native-CG-001.json",
+      "sha256": "1e569c1d991dd03fbbe86b88a945dcb08b1829a2682f2c3af94d2fbc257cef0b",
+      "bytes": 1625
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\commands\\09-CG-001.command.json",
+      "copy": "sources\\commands\\installed-CG-001.json",
+      "sha256": "7df8ca4baa26e138ae050622515751bb532d89985d07ac02bfd7cc9e9dc17072",
+      "bytes": 1941
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-002.report.json",
+      "copy": "sources\\reports\\CG-002.json",
+      "sha256": "d8ef34afbd4fccc46bdc02aa638bd9249d403f3044f3d092ed6641270ddfe85b",
+      "bytes": 10386
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-002-gate.command.json",
+      "copy": "sources\\commands\\native-CG-002.json",
+      "sha256": "8ce4ef756ffa548af27b817e49404392514d704795ba936bc0b3ed186bc0ac13",
+      "bytes": 1787
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\commands\\10-CG-002.command.json",
+      "copy": "sources\\commands\\installed-CG-002.json",
+      "sha256": "1c6d6c89f6dd09bb474054375802da2a15122f47aaaf3d0e78eb46044f5b0b7a",
+      "bytes": 2113
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-003-CLEAN.report.json",
+      "copy": "sources\\reports\\CG-003-CLEAN.json",
+      "sha256": "157d73588a604f9ebe05b25dae566b1afe3226c14823cd39b37a44f138863755",
+      "bytes": 9629
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-003-CLEAN-gate.command.json",
+      "copy": "sources\\commands\\native-CG-003-CLEAN.json",
+      "sha256": "7b9dec58a885afd5a1869096f61753c9cef44090e5f2b8d6e0092d9bb25b1b93",
+      "bytes": 1794
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\commands\\11-CG-003-CLEAN.command.json",
+      "copy": "sources\\commands\\installed-CG-003-CLEAN.json",
+      "sha256": "317a7dc204d8b44073d3d580130a06cf824d587a028aa99a54258d7eb95e89dc",
+      "bytes": 2132
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\CG-003-MISWIRE.report.json",
+      "copy": "sources\\reports\\CG-003-MISWIRE.json",
+      "sha256": "2a43ad51806b659dd99b9263a91683f7e8951941e3f9e94b3d7236397950048e",
+      "bytes": 12023
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\CG-003-MISWIRE-gate.command.json",
+      "copy": "sources\\commands\\native-CG-003-MISWIRE.json",
+      "sha256": "2a8f16caf0b0fc3503a998a26dba1158ffb268ea4b34746638d7aea2dc0d632c",
+      "bytes": 1791
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\commands\\12-CG-003-MISWIRE.command.json",
+      "copy": "sources\\commands\\installed-CG-003-MISWIRE.json",
+      "sha256": "58a6079cc5f0b63f334ec37dd6c27d720965f02167ede044f830ce0493591c87",
+      "bytes": 2133
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK.report.json",
+      "copy": "sources\\reports\\ROLLBACK.json",
+      "sha256": "8aeb957824e7a0a4aa3220b5dc21e7a9d1564d4e218fa6f8ee59b7553fd6272d",
+      "bytes": 4573
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK-gate.command.json",
+      "copy": "sources\\commands\\native-ROLLBACK.json",
+      "sha256": "4186ca2d98a7492b374ab12b2d10ad583f7be07e6adc63f26a16151cc6dbda5e",
+      "bytes": 1785
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\commands\\13-ROLLBACK.command.json",
+      "copy": "sources\\commands\\installed-ROLLBACK.json",
+      "sha256": "81ebe97c8377f1c803ad91279f89bcac7624d216d842dd21aa1db882bd986762",
+      "bytes": 2115
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\authorization-origin.json",
+      "copy": "sources\\controls\\authorization-origin.json",
+      "sha256": "ebd41e3ea192d7fa078507a7ad87d30100e00ef4fbbad4c665e98d2ace8ccfcf",
+      "bytes": 561
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\authorization.json",
+      "copy": "sources\\controls\\authorization.json",
+      "sha256": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c",
+      "bytes": 2068
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\baseline-contract.json",
+      "copy": "sources\\controls\\baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+      "bytes": 701
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\eco-contract.json",
+      "copy": "sources\\controls\\eco-contract.json",
+      "sha256": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe",
+      "bytes": 788
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\controls\\identity.json",
+      "copy": "sources\\controls\\identity.json",
+      "sha256": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+      "bytes": 173
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\protected-topology-fingerprints.json",
+      "copy": "sources\\topology.json",
+      "sha256": "98a63b3c940e134cead364c0ef27c2847b028c9004b6fefc0ef1d497b6190d64",
+      "bytes": 1834
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\bom-checks.json",
+      "copy": "sources\\bom-checks.json",
+      "sha256": "6e43472fcb3e33db132dbf73efab1c8b1601f8a53041b8f434c7144546b98ff7",
+      "bytes": 2194
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\FORMAL-rollback-bytes.command.json",
+      "copy": "sources\\commands\\rollback-bytes.json",
+      "sha256": "0ed6b0ab34d5fc28ab844652ec9cd3be7e7c13e7eb96b06d856a15fbef972eb2",
+      "bytes": 792
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\BASELINE\\divider.net",
+      "copy": "sources\\exports\\BASELINE.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "bytes": 3948
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\BASELINE\\divider-bom.csv",
+      "copy": "sources\\exports\\BASELINE-bom.csv",
+      "sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "bytes": 267
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider.net",
+      "copy": "sources\\exports\\AUTHORIZED_ECO.net",
+      "sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "bytes": 3943
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider-bom.csv",
+      "copy": "sources\\exports\\AUTHORIZED_ECO-bom.csv",
+      "sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "bytes": 332
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\MISWIRE\\divider.net",
+      "copy": "sources\\exports\\MISWIRE.net",
+      "sha256": "b3fd01a2accf0b219a06762f04d317b4574b501a9ed0d034d2a371f17d74c582",
+      "bytes": 3930
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\MISWIRE\\divider-bom.csv",
+      "copy": "sources\\exports\\MISWIRE-bom.csv",
+      "sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "bytes": 332
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK\\divider.net",
+      "copy": "sources\\exports\\ROLLBACK.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "bytes": 3948
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK\\divider-bom.csv",
+      "copy": "sources\\exports\\ROLLBACK-bom.csv",
+      "sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "bytes": 267
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\device-search\\20261211-045401-196590\\device-detail.json",
+      "copy": "sources\\selected-device-detail.json",
+      "sha256": "a08e1d5d03b6445f36d21b9b69d86eecbab52f0f9ac6c109f016e976542e516c",
+      "bytes": 2409
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\commands\\baseline-final-export.json",
+      "copy": "sources\\commands\\baseline-png-export.json",
+      "sha256": "a74d6ed3f45eba3fdce0247daf8a0b131e5c89cd9c75d1c81577c52ae51a40b6",
+      "bytes": 368388
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\commands\\baseline-final-export.json",
+      "extraction": "json.loads(stdout)['value']['netlist']['text'].encode('utf-8')",
+      "copy": "sources\\images\\BASELINE-image-event.net",
+      "sha256": "c9f24089fadc20d4422babeb2854f44113d7f68b48849975e474a5251d7e4dd9",
+      "bytes": 3948
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\baseline-final\\divider.png",
+      "copy": "sources\\images\\BASELINE.png",
+      "sha256": "1bf1782d110abbfb8c4efeb39900ddd5ee97d26b222673ba79d9003ebfda9c96",
+      "bytes": 269477
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\summary.json",
+      "copy": "sources\\native-assets-summary.json",
+      "sha256": "d9253b4483a8dfd28ecf7a3746dd1c6ac72b7273a41b61535f6535bdfef2935f",
+      "bytes": 1494
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO.png",
+      "copy": "sources\\images\\AUTHORIZED_ECO.png",
+      "sha256": "bb88b8bd57af24c4125df2e53a9e5275b9d3a891a069456575e5ae1d09b838f6",
+      "bytes": 268386
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-png.command.json",
+      "copy": "sources\\commands\\AUTHORIZED_ECO-png-export.json",
+      "sha256": "474d27738e271951d2297765b4ed42f44259ca02d0b7197d0f4cc362e6cd31ae",
+      "bytes": 359676
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE.png",
+      "copy": "sources\\images\\MISWIRE.png",
+      "sha256": "fac74c8a2a6826ca1f7ab07127233e42475d5d68dfdfa4879d50866cdfefacd3",
+      "bytes": 269364
+    },
+    {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-png.command.json",
+      "copy": "sources\\commands\\MISWIRE-png-export.json",
+      "sha256": "2ebcb9f938a590be43fc51a6932e845ec8efe4479bf03e18d67545f66bc8a614",
+      "bytes": 360973
+    }
+  ],
+  "display_policy": "Real CLI record playback; fields are excerpts, not complete stdout; image crops are documented; no desktop recording, synthetic typing, audio or physical measurement."
+}

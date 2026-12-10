@@ -1,0 +1,32 @@
+{
+  "event": "command_execution",
+  "label": "patch-rebuild-corrected-LF",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\git.exe",
+    "--no-optional-locks",
+    "-c",
+    "core.autocrlf=false",
+    "-c",
+    "core.eol=lf",
+    "-C",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\patch-rebuild",
+    "apply",
+    "--no-index",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\DIFF_FILE.patch"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\patch-rebuild",
+  "started_at": "2026-12-10T21:49:39.400230+00:00",
+  "shell": false,
+  "launch_succeeded": true,
+  "exit_status": 0,
+  "wall_seconds": 0.23817820000112988,
+  "ended_at": "2026-12-10T21:49:39.642416+00:00",
+  "stdout": "",
+  "stdout_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_raw": "commands/07-patch-rebuild-corrected-LF.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands/07-patch-rebuild-corrected-LF.stderr.bin"
+}

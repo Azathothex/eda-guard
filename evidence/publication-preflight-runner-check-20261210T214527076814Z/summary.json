@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "script": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\16_publication_preflight.py",
+  "script_sha256": "2925490fc3a928ec6202795e34dd1293ec47f70e7615533208d32079d4f558ae",
+  "python310_static_syntax": "PASS",
+  "argparse_help_exit": 0,
+  "actual_git_or_gh_command_run_here": false,
+  "publication_attempted": false,
+  "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z"
+}

@@ -1,0 +1,23 @@
+{
+  "event": "command_execution",
+  "label": "module-help",
+  "argv": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "-I",
+    "-m",
+    "eda_guard",
+    "--help"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "started_at": "2026-12-10T21:26:12.416737+00:00",
+  "exit_status": 0,
+  "wall_seconds": 0.5094892000051914,
+  "stdout": "usage: __main__.py [-h] --baseline BASELINE --candidate CANDIDATE --contract\r\n                   CONTRACT [--baseline-contract BASELINE_CONTRACT] --identity\r\n                   IDENTITY [--authorization AUTHORIZATION] [--output OUTPUT]\r\n                   [--pretty]\r\n\r\nReplay the eda_guard exported-netlist preflight gate\r\n\r\noptions:\r\n  -h, --help            show this help message and exit\r\n  --baseline BASELINE   baseline Protel netlist\r\n  --candidate CANDIDATE\r\n                        candidate Protel netlist\r\n  --contract CONTRACT   DividerContract JSON\r\n  --baseline-contract BASELINE_CONTRACT\r\n                        prior baseline DividerContract JSON; defaults to\r\n                        --contract\r\n  --identity IDENTITY   explicit identity-pair JSON\r\n  --authorization AUTHORIZATION\r\n                        exact ECO authorization JSON\r\n  --output OUTPUT       write report JSON here; otherwise print it\r\n  --pretty              indent report JSON\r\n",
+  "stdout_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stdout_sha256": "26c9709ae4d6ed3124baf3efc6f8c652ee511381c91302a7e061c2881c3316ac",
+  "stdout_raw": "commands\\07-module-help.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands\\07-module-help.stderr.bin"
+}

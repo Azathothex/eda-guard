@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "native-bom",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\07_check_native_bom.py",
+    "--run",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\bom-acceptance"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:24:21.279738+00:00",
+  "exit_status": 0,
+  "stdout": "{\"case\": \"BASELINE\", \"bom_status\": \"PASS\", \"finding_codes\": []}\r\n{\"case\": \"MODIFIED\", \"bom_status\": \"REJECT\", \"finding_codes\": [\"MATERIAL_VALUE_CONFLICT\"]}\r\n{\"case\": \"ROLLBACK\", \"bom_status\": \"PASS\", \"finding_codes\": []}\r\n{\"acceptance_status\": \"PASS\", \"output\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-finalize-20261211-042420\\\\bom-acceptance\"}\r\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "cb80de0cb5d35161c99dc66c83a769a2300fa54cbd55d115036a30a75311d98d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

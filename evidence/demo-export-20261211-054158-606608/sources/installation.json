@@ -1,0 +1,137 @@
+{
+  "python": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+  "venv_cfg_sha256": "0419d82e14b607b47241a7492df6057b195b4df1d81e59641d07fd1d2df49a27",
+  "wheel": "wheels\\eda_guard-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "edaacd517a75fd714115063b0622f7b1ec31412e8f3b225723cb85e6229a5ccb",
+  "isolation": {
+    "python": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "version": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+    "prefix": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv",
+    "base_prefix": "E:\\Python",
+    "module": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\__init__.py",
+    "sys_path": [
+      "E:\\Python\\python312.zip",
+      "E:\\Python\\DLLs",
+      "E:\\Python\\Lib",
+      "E:\\Python",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages"
+    ],
+    "user_site_enabled": false,
+    "version_installed": "0.1.0",
+    "requires_dist": [],
+    "console_entry": "eda_guard.cli:main",
+    "pyvenv_cfg": "home = e:\\python\ninclude-system-site-packages = false\nversion = 3.12.9\nexecutable = c:\\users\\lenovo\\.codex\\tools\\ic-student\\python\\scripts\\python.exe\ncommand = c:\\users\\lenovo\\.codex\\tools\\ic-student\\python\\scripts\\python.exe -m venv d:\\apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\n"
+  },
+  "installed_source_hashes": [
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\__init__.py",
+      "sha256": "c173b1f3017a71dbd165248f7822c591ca7e6f2e45883fdb4d8878208f87ebba"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\__main__.py",
+      "sha256": "bbe7fb5769fbce0678053fee43cdcd6f342981c581ad12d2aea0b5ec61162be4"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\bom.py",
+      "sha256": "145de4502af73656a33c6345f89358c004afaff0d18a23a0bce81ff0635a8ea4"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\cli.py",
+      "sha256": "a94e8775157835975ae3121696a63be1e7d1cfe82750cc5360308c2ea3b9c664"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\eco.py",
+      "sha256": "f2e78edba8643be0c050c41efa599d5b88f884734d4b5683f0cae4da54732c31"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\formal_acceptance.py",
+      "sha256": "6c570ec7c7c456aa0790dc576a1807b73d1411975c6cb085831270bc2d65ffcf"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\gate.py",
+      "sha256": "23cfe224275d65bd1ba19496ea0f48ad5198418b2f24e6ea69d05c48510e0ae6"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\graph.py",
+      "sha256": "44d4052c3d6b5312ac88127d1915b6cfc3eb5ce3cdc2d8bb7a11437885aa8414"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\identity.py",
+      "sha256": "148ca4fdb683095f68ccd84890f8d9e05ca239fd671d5e48e27dad0bba9f2abd"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\native_acceptance.py",
+      "sha256": "33c701aa0bb39f40d0ee82e4a64f1bbd01855c2be7e684a75030d5e01f64d3e1"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\protel.py",
+      "sha256": "b84cfd3c4b68c90208bac8be1fcabbfbe432bbf4715f46b5e47fd8fb569ed492"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\rules.py",
+      "sha256": "eaa092954e6745e51cfc9bfc69cbf9ee89797fc49dc483b1d52d3c59a3aa430b"
+    }
+  ],
+  "source": {
+    "original_source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+    "files": [
+      {
+        "path": "pyproject.toml",
+        "sha256": "648382af2139c6559a93234bf87489b580e08566526a72dc5b2a4a96ab8b441c"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "c41704bf8e9735bb79dea201f14da83193ae538f4f9137961106d5a80913d86a"
+      },
+      {
+        "path": "eda_guard/__init__.py",
+        "sha256": "c173b1f3017a71dbd165248f7822c591ca7e6f2e45883fdb4d8878208f87ebba"
+      },
+      {
+        "path": "eda_guard/__main__.py",
+        "sha256": "bbe7fb5769fbce0678053fee43cdcd6f342981c581ad12d2aea0b5ec61162be4"
+      },
+      {
+        "path": "eda_guard/bom.py",
+        "sha256": "145de4502af73656a33c6345f89358c004afaff0d18a23a0bce81ff0635a8ea4"
+      },
+      {
+        "path": "eda_guard/cli.py",
+        "sha256": "a94e8775157835975ae3121696a63be1e7d1cfe82750cc5360308c2ea3b9c664"
+      },
+      {
+        "path": "eda_guard/eco.py",
+        "sha256": "f2e78edba8643be0c050c41efa599d5b88f884734d4b5683f0cae4da54732c31"
+      },
+      {
+        "path": "eda_guard/formal_acceptance.py",
+        "sha256": "6c570ec7c7c456aa0790dc576a1807b73d1411975c6cb085831270bc2d65ffcf"
+      },
+      {
+        "path": "eda_guard/gate.py",
+        "sha256": "23cfe224275d65bd1ba19496ea0f48ad5198418b2f24e6ea69d05c48510e0ae6"
+      },
+      {
+        "path": "eda_guard/graph.py",
+        "sha256": "44d4052c3d6b5312ac88127d1915b6cfc3eb5ce3cdc2d8bb7a11437885aa8414"
+      },
+      {
+        "path": "eda_guard/identity.py",
+        "sha256": "148ca4fdb683095f68ccd84890f8d9e05ca239fd671d5e48e27dad0bba9f2abd"
+      },
+      {
+        "path": "eda_guard/native_acceptance.py",
+        "sha256": "33c701aa0bb39f40d0ee82e4a64f1bbd01855c2be7e684a75030d5e01f64d3e1"
+      },
+      {
+        "path": "eda_guard/protel.py",
+        "sha256": "b84cfd3c4b68c90208bac8be1fcabbfbe432bbf4715f46b5e47fd8fb569ed492"
+      },
+      {
+        "path": "eda_guard/rules.py",
+        "sha256": "eaa092954e6745e51cfc9bfc69cbf9ee89797fc49dc483b1d52d3c59a3aa430b"
+      }
+    ]
+  }
+}

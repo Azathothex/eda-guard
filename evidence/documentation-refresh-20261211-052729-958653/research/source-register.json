@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "project_title": "电路护航：改版电气验收工具",
+  "research_stage": "CLI预研与立项准备；未开始正式产品开发",
+  "retrieval_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "source_level_definitions": {
+    "P1_OFFICIAL_RULE": "主办方赛事规则或FAQ，适用于参赛要求",
+    "P2_OFFICIAL_TECHNICAL": "工具厂商官方文档、教程或官方仓库；技术行为仍需本机实测",
+    "P3_PROJECT_PRIMARY": "社区项目维护者自己的仓库/文档，属于作者自述，不代表本项目独立验证",
+    "D1_SEARCH_DISCOVERY": "搜索结果摘要，仅用于线索发现，不足以证明完整实现或名称可用性"
+  },
+  "sources": [
+    {
+      "id": "contest-main",
+      "title": "AI驱动硬件开发工具生态热身赛活动页",
+      "url": "https://oshwhub.com/activities/ai-hardware-tool-ecosystem",
+      "owner": "嘉立创EDA / 立创开源硬件平台",
+      "source_level": "P1_OFFICIAL_RULE",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "主代理已获取的官方网页纯文本快照，本代理重新读取",
+      "retrieval_status": "retrieved",
+      "local_evidence": "D:/Apps/codex++/projects/eda-proof-preflight/research/contest.txt",
+      "supports": [
+        "工具生态赛道接受CLI、SDK、MCP及CI工具",
+        "正式提交须提供GitHub开源源码、中文README、目标验收表和至少三个可运行案例",
+        "演示视频须展示真实输入、操作、结果与异常情况",
+        "统一话题为#嘉立创EDA AI生态热身赛"
+      ],
+      "limitations": "具体评审权重尚未由本次资料确认；报名或提交不因读取页面而完成"
+    },
+    {
+      "id": "contest-faq",
+      "title": "EDA AI工具开发生态热身赛FAQ",
+      "url": "https://oshwhub.com/article/article_lmhssouw",
+      "owner": "嘉立创EDA / 立创开源硬件平台",
+      "source_level": "P1_OFFICIAL_RULE",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "主代理已获取的官方网页纯文本快照，本代理重新读取",
+      "retrieval_status": "retrieved",
+      "local_evidence": "D:/Apps/codex++/projects/eda-proof-preflight/research/faq.txt",
+      "supports": [
+        "等待审核期间可以测试CLI，立项通过后正式开发",
+        "工具赛道核心在不接入大模型时也应可用",
+        "可聚焦工程检查、设计修改或结果验证等单一环节",
+        "开发期间可用私有仓库，提交时须在GitHub公开交付"
+      ],
+      "limitations": "审核一般两天不等于本项目已获审核；赛道提交后不可修改"
+    },
+    {
+      "id": "contest-inspiration",
+      "title": "灵感库：AI驱动硬件开发工具生态热身赛",
+      "url": "https://oshwhub.com/article/article_lmecuseu",
+      "owner": "嘉立创EDA / 立创开源硬件平台",
+      "source_level": "P1_OFFICIAL_RULE",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "agent-reach网页路由的Jina Reader；另读取主代理保存的官方网页快照",
+      "retrieval_status": "retrieved",
+      "local_evidence": "D:/Apps/codex++/projects/eda-proof-preflight/research/inspiration.txt",
+      "supports": [
+        "自选题与推荐题一视同仁",
+        "须实质接入嘉立创EDA CLI或.eprj3并形成可复现闭环",
+        "简单包装、预设结果、与已有作品高度雷同存在不予立项风险",
+        "语义图与事务护栏属于官方列出的参考方向"
+      ],
+      "limitations": "推荐方向不是本项目已经实现的功能，也不证明本项目原创性"
+    },
+    {
+      "id": "official-four-layer-tutorial",
+      "title": "教程：用AI调用嘉立创EDA专业版CLI设计PCB",
+      "url": "https://oshwhub.com/article/article_lbarnkya",
+      "owner": "嘉立创EDA / 立创开源硬件平台",
+      "source_level": "P2_OFFICIAL_TECHNICAL",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "agent-reach网页路由的Jina Reader；另读取主代理保存的官方网页快照",
+      "retrieval_status": "retrieved",
+      "local_evidence": "D:/Apps/codex++/projects/eda-proof-preflight/research/tutorial.txt",
+      "supports": [
+        "AI生成的网表仍需检查，DRC清零不足以单独证明电路满足设计意图",
+        "CLI当前不直接执行SPICE仿真",
+        "必须检查CLI返回值与真实磁盘产物"
+      ],
+      "limitations": "文章硬件结果为作者示例，不是本项目实测；模型宣传与器件参数不能替代原厂手册"
+    },
+    {
+      "id": "cli-for-ai-guide",
+      "title": "For AI: EasyEDA Pro Command-Line Client",
+      "url": "https://prodocs.lceda.cn/storage/texts/api/guide/cli-for-ai.md",
+      "owner": "嘉立创EDA / EasyEDA",
+      "source_level": "P2_OFFICIAL_TECHNICAL",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "HTTPS只读获取，检查CLI能力、响应与同步注意事项",
+      "retrieval_status": "retrieved",
+      "local_evidence": null,
+      "supports": [
+        "本机--help与doc api输出优先于可能滞后的在线指南",
+        "invoke返回ok仍需检查业务返回值",
+        ".eprj3与编辑器双向同步，直接磁盘改动可能发生竞争",
+        "Source持久化与画布一致性属于不同等待屏障"
+      ],
+      "limitations": "本次工具输出曾因长度截断，未宣称完整逐行复核指南；实际API签名须由主代理在本机查询"
+    },
+    {
+      "id": "official-review-skill",
+      "title": "easyeda/easyeda-schematic-review-skill",
+      "url": "https://github.com/easyeda/easyeda-schematic-review-skill",
+      "owner": "easyeda官方GitHub组织",
+      "source_level": "P2_OFFICIAL_TECHNICAL",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "原生网页搜索后打开第一方仓库README，并经raw.githubusercontent.com/main/README.md成功获取原文",
+      "retrieval_status": "retrieved",
+      "local_evidence": null,
+      "supports": [
+        "已有从.enet或CLI采集网表进行只读原理图审查的官方Skill",
+        "已有结合网表索引、资料和工具生成证据HTML报告的流程",
+        "自动审查和HTML报告本身不能作为本项目独有功能"
+      ],
+      "limitations": "只核实仓库文档，未安装运行、未全面逐文件审计或进行性能对比；不复制其实现"
+    },
+    {
+      "id": "schematic-lens",
+      "title": "UIMicro/schematic-lens",
+      "url": "https://github.com/UIMicro/schematic-lens",
+      "owner": "UIMicro社区项目维护者",
+      "source_level": "P3_PROJECT_PRIMARY",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "原生网页搜索后打开第一方仓库README，并经raw.githubusercontent.com/main/README.md成功获取原文",
+      "retrieval_status": "retrieved",
+      "local_evidence": null,
+      "supports": [
+        "README列出网表分析、规范化数据与check-contract接口",
+        "已有面向固件接口的合约检查，contract概念并非本项目首创"
+      ],
+      "limitations": "能力来自维护者自述，未本机运行；不据此认定其完整覆盖本项目ECO门禁或数值规则"
+    },
+    {
+      "id": "semantic-erc-discovery",
+      "title": "HalfSweetStudio/easyeda-mcp-pro相关语义ERC检索线索",
+      "url": "https://github.com/HalfSweetStudio/easyeda-mcp-pro",
+      "owner": "搜索结果所示社区维护者，当前可访问状态未确认",
+      "source_level": "D1_SEARCH_DISCOVERY",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "原生网页搜索；随后分别尝试raw.githubusercontent.com的main/master README",
+      "retrieval_status": "search_snippet_only_raw_readme_404",
+      "local_evidence": null,
+      "supports": [
+        "检索摘要出现语义ERC、源声明和I/O电压域约束等高度相关关键词，应作为同类重叠风险继续核实"
+      ],
+      "limitations": "两次README获取均返回HTTP404，不能证明当前仓库存在、可安装、完整能力或实际效果"
+    },
+    {
+      "id": "kicad-erc-background",
+      "title": "KiCad 10 Schematic Editor官方文档",
+      "url": "https://docs.kicad.org/10.0/en/eeschema/eeschema.html",
+      "owner": "KiCad项目",
+      "source_level": "P2_OFFICIAL_TECHNICAL",
+      "retrieval_date": "2026-12-08",
+      "retrieval_method": "原生网页搜索可见官方文档摘要",
+      "retrieval_status": "search_excerpt_only",
+      "local_evidence": null,
+      "supports": [
+        "常规ERC已有针对引脚类型与电源连接的检查，不能把所有电气审查都表述为本项目发明"
+      ],
+      "limitations": "非嘉立创网表格式依据；本次未完成全文核读，不用于具体API或器件电气参数"
+    }
+  ],
+  "name_conflict_check": {
+    "date": "2026-12-08",
+    "method": "原生公开网页搜索；未登录平台、未注册商标查询服务",
+    "queries": [
+      "\"电路护航\" \"改版\"",
+      "\"电路护航\" EDA",
+      "EasyEDA netlist semantic electrical contract ECO verification"
+    ],
+    "observed_result": "本次返回结果未出现与完整中文项目名相同的可确认项目；发现多个高度相关审查与合约工具",
+    "conclusion_limit": "不证明全球无同名，不构成名称、商标、包名或知识产权可用性保证",
+    "claims_not_made": [
+      "全球首创",
+      "首个语义ERC工具",
+      "首个电气合约工具",
+      "所有同类均不支持ECO门禁"
+    ]
+  },
+  "case_evidence_policy": {
+    "baseline_assumptions": "外部理想3.3V源、R1=R2=10kΩ、空载；不是实测供电",
+    "baseline_nominal_v": 1.65,
+    "baseline_resistor_tolerance_fraction": 0.01,
+    "baseline_worst_case_interval_v": [1.6335, 1.6665],
+    "modified_r2_ohm": 1000,
+    "modified_nominal_v": 0.3,
+    "analysis_type": "网表拓扑与理想电阻模型理论分析",
+    "not_spice_not_measurement": true,
+    "product_case_status": "验收设计；待立项后实现并实跑",
+    "preflight_observations_authority": "evidence目录内实际CLI响应与主代理VERIFICATION记录"
+  }
+}

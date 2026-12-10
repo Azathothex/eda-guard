@@ -1,0 +1,24 @@
+{
+  "event": "command_execution",
+  "label": "probe-installed-package",
+  "argv": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "-c",
+    "\nimport importlib.metadata as metadata\nimport json\nfrom pathlib import Path\nimport site\nimport sys\nimport eda_guard\nimport eda_guard.formal_acceptance\ndistribution = metadata.distribution(\"eda-guard\")\nprefix = Path(sys.prefix).resolve()\nmodule = Path(eda_guard.__file__).resolve()\nassert sys.version_info >= (3, 10)\nassert sys.prefix != sys.base_prefix\nassert site.ENABLE_USER_SITE is False\nassert module.is_relative_to(prefix), (str(module), str(prefix))\nassert not distribution.requires, distribution.requires\nentry = [item for item in distribution.entry_points if item.group == \"console_scripts\" and item.name == \"eda-guard\"]\nassert len(entry) == 1 and entry[0].value == \"eda_guard.cli:main\"\ncfg = (prefix / \"pyvenv.cfg\").read_text(encoding=\"utf-8\").lower()\nassert \"include-system-site-packages = false\" in cfg\nprint(json.dumps({\"python\": sys.executable, \"version\": sys.version, \"prefix\": sys.prefix,\n                  \"base_prefix\": sys.base_prefix, \"module\": str(module), \"sys_path\": sys.path,\n                  \"user_site_enabled\": site.ENABLE_USER_SITE, \"version_installed\": distribution.version,\n                  \"requires_dist\": distribution.requires or [], \"console_entry\": entry[0].value,\n                  \"pyvenv_cfg\": cfg}, ensure_ascii=True, indent=2))\n"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "started_at": "2026-12-10T21:26:11.680919+00:00",
+  "exit_status": 0,
+  "wall_seconds": 0.7099767000036081,
+  "stdout": "{\r\n  \"python\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\clean-replay-20261211-052507-095728\\\\venv\\\\Scripts\\\\python.exe\",\r\n  \"version\": \"3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]\",\r\n  \"prefix\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\clean-replay-20261211-052507-095728\\\\venv\",\r\n  \"base_prefix\": \"E:\\\\Python\",\r\n  \"module\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\clean-replay-20261211-052507-095728\\\\venv\\\\Lib\\\\site-packages\\\\eda_guard\\\\__init__.py\",\r\n  \"sys_path\": [\r\n    \"E:\\\\Python\\\\python312.zip\",\r\n    \"E:\\\\Python\\\\DLLs\",\r\n    \"E:\\\\Python\\\\Lib\",\r\n    \"E:\\\\Python\",\r\n    \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\clean-replay-20261211-052507-095728\\\\venv\",\r\n    \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\clean-replay-20261211-052507-095728\\\\venv\\\\Lib\\\\site-packages\"\r\n  ],\r\n  \"user_site_enabled\": false,\r\n  \"version_installed\": \"0.1.0\",\r\n  \"requires_dist\": [],\r\n  \"console_entry\": \"eda_guard.cli:main\",\r\n  \"pyvenv_cfg\": \"home = e:\\\\python\\ninclude-system-site-packages = false\\nversion = 3.12.9\\nexecutable = c:\\\\users\\\\lenovo\\\\.codex\\\\tools\\\\ic-student\\\\python\\\\scripts\\\\python.exe\\ncommand = c:\\\\users\\\\lenovo\\\\.codex\\\\tools\\\\ic-student\\\\python\\\\scripts\\\\python.exe -m venv d:\\\\apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\clean-replay-20261211-052507-095728\\\\venv\\n\"\r\n}\r\n",
+  "stdout_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stdout_sha256": "0f1d5340b646748ac1a1fdf3242c207d04a927c138b7fc8bf4bb62463e5d5e27",
+  "stdout_raw": "commands\\06-probe-installed-package.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands\\06-probe-installed-package.stderr.bin"
+}

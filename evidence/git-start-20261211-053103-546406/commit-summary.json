@@ -1,0 +1,7 @@
+{
+  "event": "first_actual_git_commit",
+  "commit": "bab822b4a65fb82cf1379edc69c4a9e3c2c21687",
+  "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\git-start-20261211-053103-546406",
+  "history_boundary": "First Git snapshot created now; prior implementation times remain in actual command evidence and are not backdated.",
+  "whitespace_policy": "Native CRLF fixture bytes retained; command check recognizes cr-at-eol. Earlier exit2 retained."
+}

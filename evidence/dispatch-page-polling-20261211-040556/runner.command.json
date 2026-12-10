@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "label": "runner",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\05_native_export_integration.py",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:05:57.213378+00:00",
+  "exit_status": 3,
+  "stdout": "{\"label\": \"doctor\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\doctor.command.json\"}\r\n{\"label\": \"rollback-bytes\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\rollback-bytes.command.json\"}\r\n{\"label\": \"BASELINE-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\BASELINE-open.command.json\"}\r\n{\"label\": \"BASELINE-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\BASELINE-select.command.json\"}\r\n{\"label\": \"BASELINE-export\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\BASELINE-export.command.json\"}\r\n{\"label\": \"BASELINE-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\BASELINE-close.command.json\"}\r\n{\"label\": \"BASELINE-gate\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\BASELINE-gate.command.json\"}\r\n{\"case\": \"BASELINE\", \"gate_status\": \"PASS\", \"nominal_output_v\": \"1.65\"}\r\n{\"label\": \"MODIFIED-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\MODIFIED-open.command.json\"}\r\n{\"label\": \"MODIFIED-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\MODIFIED-select.command.json\"}\r\n{\"label\": \"MODIFIED-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\MODIFIED-close.command.json\"}\r\n{\"status\": \"BLOCKED\", \"output\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\"}\r\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "MODIFIED: requested copied project/page was not ready after page polling; observed project=None, pages=[]; see saved page-readiness evidence\r\n",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "667a7f5c8c02967e5602ddc53d322bdbea5f6f204bd42110d8269edd79176550",
+  "stderr_sha256": "4d1092d03fa148a67848b3a5a57b596685d130b6c1f617a85639784cf8f11eaf"
+}

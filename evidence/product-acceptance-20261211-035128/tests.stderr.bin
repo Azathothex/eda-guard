@@ -1,0 +1,3 @@
+test_bad_input_returns_distinct_input_error_without_fallback (test_cli.ReplayCliTests.test_bad_input_returns_distinct_input_error_without_fallback) ... ok
+test_malformed_contract_is_an_input_error_not_a_pass (test_cli.ReplayCliTests.test_malformed_contract_is_an_input_error_not_a_pass) ... ok
+test_real_baseline_replay_writes_hash_bound_pass_report (test_cli.ReplayCliTests.test_real_baseline_replay_writes_hash_bound_pass_report) ... 

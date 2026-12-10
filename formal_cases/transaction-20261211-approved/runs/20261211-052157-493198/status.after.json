@@ -1,0 +1,1222 @@
+{
+  "schema": "eda_guard.formal-candidate-transaction/v1",
+  "status": "PASS",
+  "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\baseline",
+  "candidate_directory": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved",
+  "source_schematic_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "candidate_initial_hashes": {
+    "BASELINE": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "AUTHORIZED_ECO": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "MISWIRE": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+  },
+  "next_required": "Reproduce the formal exported cases in a clean environment; prepare installable open-source delivery and demonstration.",
+  "formal_cases_passed": true,
+  "selection_error": "search: expected exit 0, observed 1; see evidence",
+  "selection_evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\device-search\\20261211-045401-196590",
+  "selection_candidate_schematics_unchanged": true,
+  "selected_device": {
+    "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "classification": [
+      "电阻",
+      "贴片电阻"
+    ],
+    "ordinal": 0,
+    "name": "0603WAF1001T5E",
+    "symbolName": "0603WAF1001T5E",
+    "symbolUuid": "25bf754adc304483add0d0d9357319e3",
+    "footprintName": "R0603",
+    "footprintUuid": "50b4943912284dab97752312e589e9e2",
+    "model3DName": "R0603",
+    "model3DUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20221228/6165AACA9F1A557BC3C736378F140C8D.jpg",
+    "description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "manufacturerId": "0603WAF1001T5E",
+    "supplier": "LCSC",
+    "supplierId": "C21190",
+    "otherProperty": {
+      "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+      "Supplier Part": "C21190",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Manufacturer Part": "0603WAF1001T5E",
+      "Supplier Footprint": "0603",
+      "JLCPCB Part Class": "Basic Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "25bf754adc304483add0d0d9357319e3",
+      "Designator": "R?",
+      "Footprint": "50b4943912284dab97752312e589e9e2",
+      "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+      "3D Model Title": "R0603",
+      "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+      "Type": "厚膜电阻",
+      "Value": "1kΩ",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Voltage-Supply(Max)": "75V",
+      "Temperature Coefficient": "±100ppm/℃",
+      "Operating Temperature": "-55℃~+155℃",
+      "Name": "={Value}",
+      "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+    }
+  },
+  "selected_device_record": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\device-search\\20261211-045401-196590\\selected-device.json",
+  "selected_device_record_sha256": "d194f9d2c87477661df28c7e11cb7698916a6afb067db6903f909008b2ccd46a",
+  "selected_device_detail": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\device-search\\20261211-045401-196590\\device-detail.json",
+  "selected_device_detail_sha256": "a08e1d5d03b6445f36d21b9b69d86eecbab52f0f9ac6c109f016e976542e516c",
+  "attempts": [
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050024-720389",
+      "runner_sha256": "552b5cde6157202068cffd3a1909ddcb9609c2ca7ad3f2fdfbb9e81695e4f4a9"
+    },
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844",
+      "runner_sha256": "552b5cde6157202068cffd3a1909ddcb9609c2ca7ad3f2fdfbb9e81695e4f4a9"
+    },
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050700-609436",
+      "runner_sha256": "552b5cde6157202068cffd3a1909ddcb9609c2ca7ad3f2fdfbb9e81695e4f4a9"
+    },
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050931-254581",
+      "runner_sha256": "e095411907eaa8b1246e66c8dd2d6533e26ed3f3a50700569d9429352976ddf6"
+    },
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051231-505246",
+      "runner_sha256": "e095411907eaa8b1246e66c8dd2d6533e26ed3f3a50700569d9429352976ddf6"
+    },
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521",
+      "runner_sha256": "e095411907eaa8b1246e66c8dd2d6533e26ed3f3a50700569d9429352976ddf6"
+    },
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332",
+      "runner_sha256": "722826b1d92be1024643b4f6fadef153d948fe772c6557257d3bb77f11ded03d"
+    },
+    {
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198",
+      "runner_sha256": "722826b1d92be1024643b4f6fadef153d948fe772c6557257d3bb77f11ded03d"
+    }
+  ],
+  "exports": {
+    "BASELINE": {
+      "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\BASELINE\\EdaProof-CLI-Exercise-20261208.eprj3",
+      "project_uuid": "43d845c54215bbc21815208804dafa5395e9783569c68c683189eb10627f568b",
+      "page_uuid": "43429c2caed79260",
+      "project_identity_verified": true,
+      "source_schematic_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+      "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\BASELINE\\divider.net",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\BASELINE\\divider-bom.csv",
+      "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "bom_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      },
+      "schematic_sha256_after_close": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+    },
+    "MATERIAL_REFERENCE": {
+      "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\MATERIAL_REFERENCE\\EdaProof-CLI-Exercise-20261208.eprj3",
+      "project_uuid": "42e7c24ff055bdc863942c4c13071eca9b5dc8dc7bf7c60cb4f5bb351bbe3be4",
+      "page_uuid": "43429c2caed79260",
+      "project_identity_verified": true,
+      "source_schematic_sha256": "fe6eb893abda80fb2479ae80063279372059e739192cd6b03b70137a2e98e7fe",
+      "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521\\MATERIAL_REFERENCE\\divider.net",
+      "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521\\MATERIAL_REFERENCE\\divider-bom.csv",
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "bom_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      },
+      "schematic_sha256_after_close": "fe6eb893abda80fb2479ae80063279372059e739192cd6b03b70137a2e98e7fe"
+    },
+    "AUTHORIZED_ECO": {
+      "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\AUTHORIZED_ECO\\EdaProof-CLI-Exercise-20261208.eprj3",
+      "project_uuid": "4386269a084fbbb7a157fff96cd6f4c929cc63408db52bf0b2e7327331494289",
+      "page_uuid": "43429c2caed79260",
+      "project_identity_verified": true,
+      "source_schematic_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+      "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider.net",
+      "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO\\divider-bom.csv",
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "bom_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      },
+      "schematic_sha256_after_close": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c"
+    },
+    "MISWIRE": {
+      "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\MISWIRE\\EdaProof-CLI-Exercise-20261208.eprj3",
+      "project_uuid": "1f8f9cf09d2534472ad5909b387505a3e70f04a9675ec99725cedf9c83ecfc85",
+      "page_uuid": "43429c2caed79260",
+      "project_identity_verified": true,
+      "source_schematic_sha256": "bdf44eebd2bf8523707480e687214f721f847a66657dd2b4c8dadbada2e34e6c",
+      "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\MISWIRE\\divider.net",
+      "netlist_sha256": "b3fd01a2accf0b219a06762f04d317b4574b501a9ed0d034d2a371f17d74c582",
+      "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\MISWIRE\\divider-bom.csv",
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "bom_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      },
+      "schematic_sha256_after_close": "bdf44eebd2bf8523707480e687214f721f847a66657dd2b4c8dadbada2e34e6c"
+    },
+    "ROLLBACK": {
+      "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\ROLLBACK\\EdaProof-CLI-Exercise-20261208.eprj3",
+      "project_uuid": "6c2da0b19d3c4c84d01b69c6ef6ad8b5c6a2842e182bc2d759dc0b3d61490ba6",
+      "page_uuid": "43429c2caed79260",
+      "project_identity_verified": true,
+      "source_schematic_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+      "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK\\divider.net",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK\\divider-bom.csv",
+      "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "bom_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      },
+      "schematic_sha256_after_close": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+    }
+  },
+  "original_schematic_unchanged": true,
+  "fixed_roles_unchanged_during_run": true,
+  "cases": {
+    "CG-001": {
+      "status": "PASS",
+      "exit_status": 0,
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\CG-001.report.json",
+      "report_sha256": "29af3a722f3bc0467f4254a9f207908d99091cc7130026e5291bc099416e466e",
+      "control_hashes": {
+        "baseline_contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a"
+      },
+      "nominal_output_v": "1.65",
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050254-501844\\CG-001-gate.command.json",
+      "strict_acceptance_passed": true
+    },
+    "CG-002": {
+      "status": "REJECT",
+      "exit_status": 2,
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-002.report.json",
+      "report_sha256": "d8ef34afbd4fccc46bdc02aa638bd9249d403f3044f3d092ed6641270ddfe85b",
+      "control_hashes": {
+        "baseline_contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+        "authorization": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c"
+      },
+      "nominal_output_v": "0.3",
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-002-gate.command.json",
+      "strict_acceptance_passed": true
+    },
+    "CG-003-CLEAN": {
+      "status": "PASS",
+      "exit_status": 0,
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-003-CLEAN.report.json",
+      "report_sha256": "157d73588a604f9ebe05b25dae566b1afe3226c14823cd39b37a44f138863755",
+      "control_hashes": {
+        "baseline_contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "contract": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe",
+        "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+        "authorization": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c"
+      },
+      "nominal_output_v": "0.3",
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-003-CLEAN-gate.command.json",
+      "strict_acceptance_passed": true
+    },
+    "CG-003-MISWIRE": {
+      "status": "REJECT",
+      "exit_status": 2,
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\CG-003-MISWIRE.report.json",
+      "report_sha256": "2a43ad51806b659dd99b9263a91683f7e8951941e3f9e94b3d7236397950048e",
+      "control_hashes": {
+        "baseline_contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "contract": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe",
+        "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+        "authorization": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c"
+      },
+      "nominal_output_v": "0.3",
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\CG-003-MISWIRE-gate.command.json",
+      "strict_acceptance_passed": true
+    },
+    "ROLLBACK": {
+      "status": "PASS",
+      "exit_status": 0,
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK.report.json",
+      "report_sha256": "8aeb957824e7a0a4aa3220b5dc21e7a9d1564d4e218fa6f8ee59b7553fd6272d",
+      "control_hashes": {
+        "baseline_contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+        "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+        "authorization": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c"
+      },
+      "nominal_output_v": "1.65",
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\ROLLBACK-gate.command.json",
+      "strict_acceptance_passed": true
+    }
+  },
+  "reference_initial_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "mutations": {
+    "REFERENCE-REPLACE": {
+      "sha256_before": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+      "sha256_after": "fe6eb893abda80fb2479ae80063279372059e739192cd6b03b70137a2e98e7fe",
+      "script": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\09_replace_r2.js",
+      "script_sha256": "3fbc1d4e74fc281d8a2951f31f167fae0c4fb53c725db33bda54c61eb8e3e4c5",
+      "result": {
+        "status": "replaced",
+        "operation": "real_device_create_pin_check_delete_modify",
+        "pageUuid": "43429c2caed79260",
+        "target": {
+          "libraryType": "3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+          "name": "0603WAF1001T5E",
+          "supplierId": "C21190",
+          "resistanceOhms": 1000
+        },
+        "device": {
+          "libraryType": "3",
+          "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1001T5E",
+          "classification": [
+            "电阻",
+            "贴片电阻"
+          ],
+          "association": {
+            "symbolType": 2,
+            "symbolUuid": "25bf754adc304483add0d0d9357319e3",
+            "symbol": {
+              "type": 2,
+              "uuid": "25bf754adc304483add0d0d9357319e3",
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+            },
+            "footprintUuid": "50b4943912284dab97752312e589e9e2",
+            "footprint": {
+              "uuid": "50b4943912284dab97752312e589e9e2",
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+            },
+            "images": [
+              "https://alimg.szlcsc.com/upload/public/product/middle/20221228/6165AACA9F1A557BC3C736378F140C8D.jpg"
+            ]
+          },
+          "description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "property": {
+            "name": "0603WAF1001T5E",
+            "designator": "R?",
+            "addIntoBom": true,
+            "addIntoPcb": true,
+            "manufacturer": "UNI-ROYAL(厚声)",
+            "manufacturerId": "0603WAF1001T5E",
+            "supplier": "LCSC",
+            "supplierId": "C21190",
+            "otherProperty": {
+              "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+              "Supplier Part": "C21190",
+              "Manufacturer": "UNI-ROYAL(厚声)",
+              "Manufacturer Part": "0603WAF1001T5E",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "25bf754adc304483add0d0d9357319e3",
+              "Designator": "R?",
+              "Footprint": "50b4943912284dab97752312e589e9e2",
+              "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+              "3D Model Title": "R0603",
+              "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+              "Type": "厚膜电阻",
+              "Value": "1kΩ",
+              "Tolerance": "±1%",
+              "Power(Watts)": "100mW",
+              "Voltage-Supply(Max)": "75V",
+              "Temperature Coefficient": "±100ppm/℃",
+              "Operating Temperature": "-55℃~+155℃",
+              "Name": "={Value}",
+              "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+            }
+          },
+          "subPartNames": [
+            "0603WAF1001T5E.1"
+          ]
+        },
+        "before": {
+          "id": "530977985bae79da",
+          "type": "part",
+          "ref": "R2",
+          "component": {
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "uuid": "9fe9de1b46bb726e",
+            "name": "0603WAF1002T5E"
+          },
+          "symbol": {
+            "uuid": "2bebc4808532565f",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "0603WAF1002T5E"
+          },
+          "footprint": {
+            "uuid": "9f14c634344c21c5",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "x": 400,
+          "y": 510,
+          "rotation": 270,
+          "mirror": false,
+          "subPartName": "0603WAF1002T5E.1",
+          "addIntoBom": true,
+          "addIntoPcb": true,
+          "name": "={Value}",
+          "uniqueId": "gge2",
+          "manufacturer": "UNI-ROYAL(厚声)",
+          "manufacturerId": "0603WAF1002T5E",
+          "supplier": "LCSC",
+          "supplierId": "C25804",
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+          },
+          "pins": [
+            {
+              "n": "1",
+              "x": 400,
+              "y": 530
+            },
+            {
+              "n": "2",
+              "x": 400,
+              "y": 490
+            }
+          ]
+        },
+        "after": {
+          "id": "935a98b83c5d81a2",
+          "type": "part",
+          "ref": "R2",
+          "component": {
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "uuid": "8ee38cf6001c8690",
+            "name": "0603WAF1001T5E"
+          },
+          "symbol": {
+            "uuid": "f725fd963aae0afb",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "0603WAF1001T5E"
+          },
+          "footprint": {
+            "uuid": "9f14c634344c21c5",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "x": 400,
+          "y": 510,
+          "rotation": 270,
+          "mirror": false,
+          "subPartName": "0603WAF1001T5E.1",
+          "addIntoBom": true,
+          "addIntoPcb": true,
+          "name": "={Value}",
+          "uniqueId": "gge2",
+          "manufacturer": "UNI-ROYAL(厚声)",
+          "manufacturerId": "0603WAF1001T5E",
+          "supplier": "LCSC",
+          "supplierId": "C21190",
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+            "Type": "厚膜电阻",
+            "Value": "1kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+          },
+          "pins": [
+            {
+              "n": "1",
+              "x": 399.99999999999994,
+              "y": 530
+            },
+            {
+              "n": "2",
+              "x": 399.99999999999994,
+              "y": 490
+            }
+          ]
+        },
+        "saved": true,
+        "verification": {
+          "originalDeleted": true,
+          "componentCountUnchanged": true,
+          "uniqueR2": true,
+          "preserved": [
+            "Designator",
+            "UniqueId",
+            "Name",
+            "position",
+            "mirror",
+            "addIntoBom",
+            "addIntoPcb",
+            "pinNumbers",
+            "pinCoordinates",
+            "wires"
+          ],
+          "selectedSubPartName": "0603WAF1001T5E.1",
+          "pinAlignmentRotation": {
+            "before": 270,
+            "after": 270
+          },
+          "sourceToProjectDevice": {
+            "sourceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+            "importedUuid": "8ee38cf6001c8690",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+          },
+          "wiresUnchanged": true,
+          "wiresBefore": [
+            {
+              "id": "76b26737618a05e9",
+              "line": [
+                400,
+                530,
+                400,
+                590
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "a2ea2fe5632f7c20",
+              "line": [
+                400,
+                630,
+                400,
+                660,
+                400,
+                660,
+                80,
+                660,
+                80,
+                660,
+                80,
+                565,
+                80,
+                565,
+                130,
+                565
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "f47907b069b991d5",
+              "line": [
+                400,
+                440,
+                400,
+                490,
+                400,
+                440,
+                100,
+                440,
+                100,
+                440,
+                100,
+                555,
+                100,
+                555,
+                130,
+                555
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            }
+          ],
+          "wiresAfter": [
+            {
+              "id": "76b26737618a05e9",
+              "line": [
+                400,
+                530,
+                400,
+                590
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "a2ea2fe5632f7c20",
+              "line": [
+                400,
+                630,
+                400,
+                660,
+                400,
+                660,
+                80,
+                660,
+                80,
+                660,
+                80,
+                565,
+                80,
+                565,
+                130,
+                565
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "f47907b069b991d5",
+              "line": [
+                400,
+                440,
+                400,
+                490,
+                400,
+                440,
+                100,
+                440,
+                100,
+                440,
+                100,
+                555,
+                100,
+                555,
+                130,
+                555
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            }
+          ],
+          "pinsUnchangedWithinEpsilon": true,
+          "coordinateEpsilon": 1e-08,
+          "coordinateUnit": "10mil",
+          "maximumCoordinateError": 5.684341886080802e-14
+        }
+      },
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521\\REFERENCE-REPLACE-mutate.command.json"
+    },
+    "CLEAN-REPLACE": {
+      "sha256_before": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+      "sha256_after": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+      "script": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\09_replace_r2.js",
+      "script_sha256": "3fbc1d4e74fc281d8a2951f31f167fae0c4fb53c725db33bda54c61eb8e3e4c5",
+      "result": {
+        "status": "replaced",
+        "operation": "real_device_create_pin_check_delete_modify",
+        "pageUuid": "43429c2caed79260",
+        "target": {
+          "libraryType": "3",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+          "name": "0603WAF1001T5E",
+          "supplierId": "C21190",
+          "resistanceOhms": 1000
+        },
+        "device": {
+          "libraryType": "3",
+          "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1001T5E",
+          "classification": [
+            "电阻",
+            "贴片电阻"
+          ],
+          "association": {
+            "symbolType": 2,
+            "symbolUuid": "25bf754adc304483add0d0d9357319e3",
+            "symbol": {
+              "type": 2,
+              "uuid": "25bf754adc304483add0d0d9357319e3",
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+            },
+            "footprintUuid": "50b4943912284dab97752312e589e9e2",
+            "footprint": {
+              "uuid": "50b4943912284dab97752312e589e9e2",
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+            },
+            "images": [
+              "https://alimg.szlcsc.com/upload/public/product/middle/20221228/6165AACA9F1A557BC3C736378F140C8D.jpg"
+            ]
+          },
+          "description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "property": {
+            "name": "0603WAF1001T5E",
+            "designator": "R?",
+            "addIntoBom": true,
+            "addIntoPcb": true,
+            "manufacturer": "UNI-ROYAL(厚声)",
+            "manufacturerId": "0603WAF1001T5E",
+            "supplier": "LCSC",
+            "supplierId": "C21190",
+            "otherProperty": {
+              "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+              "Supplier Part": "C21190",
+              "Manufacturer": "UNI-ROYAL(厚声)",
+              "Manufacturer Part": "0603WAF1001T5E",
+              "Supplier Footprint": "0603",
+              "JLCPCB Part Class": "Basic Part",
+              "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+              "Supplier": "LCSC",
+              "Add into BOM": "yes",
+              "Convert to PCB": "yes",
+              "Symbol": "25bf754adc304483add0d0d9357319e3",
+              "Designator": "R?",
+              "Footprint": "50b4943912284dab97752312e589e9e2",
+              "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+              "3D Model Title": "R0603",
+              "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+              "Type": "厚膜电阻",
+              "Value": "1kΩ",
+              "Tolerance": "±1%",
+              "Power(Watts)": "100mW",
+              "Voltage-Supply(Max)": "75V",
+              "Temperature Coefficient": "±100ppm/℃",
+              "Operating Temperature": "-55℃~+155℃",
+              "Name": "={Value}",
+              "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+            }
+          },
+          "subPartNames": [
+            "0603WAF1001T5E.1"
+          ]
+        },
+        "before": {
+          "id": "530977985bae79da",
+          "type": "part",
+          "ref": "R2",
+          "component": {
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "uuid": "9fe9de1b46bb726e",
+            "name": "0603WAF1002T5E"
+          },
+          "symbol": {
+            "uuid": "2bebc4808532565f",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "0603WAF1002T5E"
+          },
+          "footprint": {
+            "uuid": "9f14c634344c21c5",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "x": 400,
+          "y": 510,
+          "rotation": 270,
+          "mirror": false,
+          "subPartName": "0603WAF1002T5E.1",
+          "addIntoBom": true,
+          "addIntoPcb": true,
+          "name": "={Value}",
+          "uniqueId": "gge2",
+          "manufacturer": "UNI-ROYAL(厚声)",
+          "manufacturerId": "0603WAF1002T5E",
+          "supplier": "LCSC",
+          "supplierId": "C25804",
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+          },
+          "pins": [
+            {
+              "n": "1",
+              "x": 400,
+              "y": 530
+            },
+            {
+              "n": "2",
+              "x": 400,
+              "y": 490
+            }
+          ]
+        },
+        "after": {
+          "id": "1db3b5b60f6b5d06",
+          "type": "part",
+          "ref": "R2",
+          "component": {
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "uuid": "6d359e85e0a63b96",
+            "name": "0603WAF1001T5E"
+          },
+          "symbol": {
+            "uuid": "b05a51e4fc096575",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "0603WAF1001T5E"
+          },
+          "footprint": {
+            "uuid": "9f14c634344c21c5",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "name": "R0603"
+          },
+          "x": 400,
+          "y": 510,
+          "rotation": 270,
+          "mirror": false,
+          "subPartName": "0603WAF1001T5E.1",
+          "addIntoBom": true,
+          "addIntoPcb": true,
+          "name": "={Value}",
+          "uniqueId": "gge2",
+          "manufacturer": "UNI-ROYAL(厚声)",
+          "manufacturerId": "0603WAF1001T5E",
+          "supplier": "LCSC",
+          "supplierId": "C21190",
+          "properties": {
+            "PCB Layer": "Default",
+            "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Basic Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+            "Type": "厚膜电阻",
+            "Value": "1kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Voltage-Supply(Max)": "75V",
+            "Temperature Coefficient": "±100ppm/℃",
+            "Operating Temperature": "-55℃~+155℃",
+            "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+          },
+          "pins": [
+            {
+              "n": "1",
+              "x": 399.99999999999994,
+              "y": 530
+            },
+            {
+              "n": "2",
+              "x": 399.99999999999994,
+              "y": 490
+            }
+          ]
+        },
+        "saved": true,
+        "verification": {
+          "originalDeleted": true,
+          "componentCountUnchanged": true,
+          "uniqueR2": true,
+          "preserved": [
+            "Designator",
+            "UniqueId",
+            "Name",
+            "position",
+            "mirror",
+            "addIntoBom",
+            "addIntoPcb",
+            "pinNumbers",
+            "pinCoordinates",
+            "wires"
+          ],
+          "selectedSubPartName": "0603WAF1001T5E.1",
+          "pinAlignmentRotation": {
+            "before": 270,
+            "after": 270
+          },
+          "sourceToProjectDevice": {
+            "sourceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+            "importedUuid": "6d359e85e0a63b96",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+          },
+          "wiresUnchanged": true,
+          "wiresBefore": [
+            {
+              "id": "76b26737618a05e9",
+              "line": [
+                400,
+                530,
+                400,
+                590
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "a2ea2fe5632f7c20",
+              "line": [
+                400,
+                630,
+                400,
+                660,
+                400,
+                660,
+                80,
+                660,
+                80,
+                660,
+                80,
+                565,
+                80,
+                565,
+                130,
+                565
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "f47907b069b991d5",
+              "line": [
+                400,
+                440,
+                400,
+                490,
+                400,
+                440,
+                100,
+                440,
+                100,
+                440,
+                100,
+                555,
+                100,
+                555,
+                130,
+                555
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            }
+          ],
+          "wiresAfter": [
+            {
+              "id": "76b26737618a05e9",
+              "line": [
+                400,
+                530,
+                400,
+                590
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "a2ea2fe5632f7c20",
+              "line": [
+                400,
+                630,
+                400,
+                660,
+                400,
+                660,
+                80,
+                660,
+                80,
+                660,
+                80,
+                565,
+                80,
+                565,
+                130,
+                565
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            },
+            {
+              "id": "f47907b069b991d5",
+              "line": [
+                400,
+                440,
+                400,
+                490,
+                400,
+                440,
+                100,
+                440,
+                100,
+                440,
+                100,
+                555,
+                100,
+                555,
+                130,
+                555
+              ],
+              "net": "",
+              "color": null,
+              "lineWidth": null,
+              "lineType": null
+            }
+          ],
+          "pinsUnchangedWithinEpsilon": true,
+          "coordinateEpsilon": 1e-08,
+          "coordinateUnit": "10mil",
+          "maximumCoordinateError": 5.684341886080802e-14
+        }
+      },
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CLEAN-REPLACE-mutate.command.json"
+    },
+    "MISWIRE-BRIDGE": {
+      "sha256_before": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+      "sha256_after": "bdf44eebd2bf8523707480e687214f721f847a66657dd2b4c8dadbada2e34e6c",
+      "script": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\11_inject_miswire.js",
+      "script_sha256": "a81e02f9e5ecdeb4d4e7e351036a75d0f9eb3cdc696e405299aab4568aeb9d16",
+      "result": {
+        "status": "miswire_saved",
+        "pageUuid": "43429c2caed79260",
+        "component": "R2",
+        "bridgeIdBeforeSave": "76b26737618a05e9",
+        "line": [
+          [
+            400,
+            530,
+            480,
+            530,
+            480,
+            490,
+            400,
+            490
+          ]
+        ],
+        "saved": true,
+        "wiresBefore": [
+          {
+            "id": "76b26737618a05e9",
+            "line": [
+              400,
+              530,
+              400,
+              590
+            ]
+          },
+          {
+            "id": "a2ea2fe5632f7c20",
+            "line": [
+              400,
+              630,
+              400,
+              660,
+              400,
+              660,
+              80,
+              660,
+              80,
+              660,
+              80,
+              565,
+              80,
+              565,
+              130,
+              565
+            ]
+          },
+          {
+            "id": "f47907b069b991d5",
+            "line": [
+              400,
+              440,
+              400,
+              490,
+              400,
+              440,
+              100,
+              440,
+              100,
+              440,
+              100,
+              555,
+              100,
+              555,
+              130,
+              555
+            ]
+          }
+        ],
+        "wiresAfter": [
+          {
+            "id": "76b26737618a05e9",
+            "line": [
+              400,
+              530,
+              400,
+              590,
+              480,
+              530,
+              400,
+              530,
+              480,
+              490,
+              480,
+              530,
+              400,
+              490,
+              480,
+              490,
+              400,
+              440,
+              400,
+              490,
+              400,
+              440,
+              100,
+              440,
+              100,
+              440,
+              100,
+              555,
+              100,
+              555,
+              130,
+              555
+            ]
+          },
+          {
+            "id": "a2ea2fe5632f7c20",
+            "line": [
+              400,
+              630,
+              400,
+              660,
+              400,
+              660,
+              80,
+              660,
+              80,
+              660,
+              80,
+              565,
+              80,
+              565,
+              130,
+              565
+            ]
+          }
+        ],
+        "geometryVerified": true,
+        "wireIdsMayMergeOnSave": true,
+        "intendedEndpointMerge": {
+          "output": "R2-1",
+          "reference": "R2-2",
+          "referenceNet": "GND"
+        },
+        "scope": "Real schematic wire edit; electrical rejection requires the subsequent native netlist export."
+      },
+      "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\MISWIRE-BRIDGE-mutate.command.json"
+    }
+  },
+  "material_reference_check": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521\\material-reference-check.json",
+  "frozen_control_hashes": {
+    "authorization-origin.json": "ebd41e3ea192d7fa078507a7ad87d30100e00ef4fbbad4c665e98d2ace8ccfcf",
+    "authorization.json": "738f1a019ab723d5df09a2aa84039db1d60302d212838f8a99d6bd5b941b613c",
+    "baseline-contract.json": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+    "eco-contract.json": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe",
+    "identity.json": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a"
+  },
+  "authorization_precedes_candidate_changes": true,
+  "copy_preparations": {
+    "MISWIRE": {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\AUTHORIZED_ECO",
+      "destination": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\MISWIRE",
+      "source_schematic_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+      "copied_schematic_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c"
+    },
+    "ROLLBACK": {
+      "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\AUTHORIZED_ECO",
+      "destination": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\ROLLBACK",
+      "source_schematic_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+      "copied_schematic_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c"
+    }
+  },
+  "rollback_bytes_verified": {
+    "sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\FORMAL-rollback-bytes.command.json"
+  },
+  "formal_bom_checks": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\bom-checks.json",
+  "protected_topology_fingerprints": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\protected-topology-fingerprints.json",
+  "patch_reconstruction": {
+    "patch": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\AUTHORIZED_ECO.patch",
+    "patch_sha256": "c86643781ca5e05f7e42bb902e7e1b281c37fb2dacdfdbe29346591fde87b3b5",
+    "rebuilt_file": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-052157-493198\\patch-rebuild\\sch\\Schematic1\\P1.esch2",
+    "rebuilt_file_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c"
+  },
+  "scope": "Native-library real part ECO and native wire fault; ideal unloaded divider theory only."
+}

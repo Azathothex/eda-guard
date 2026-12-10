@@ -1,0 +1,9 @@
+Processing d:\apps\codex++\projects\eda-proof-preflight\evidence\clean-replay-20261211-052507-095728\source
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: eda-guard
+  Building wheel for eda-guard (pyproject.toml): started
+  Building wheel for eda-guard (pyproject.toml): finished with status 'done'
+  Created wheel for eda-guard: filename=eda_guard-0.1.0-py3-none-any.whl size=31490 sha256=edaacd517a75fd714115063b0622f7b1ec31412e8f3b225723cb85e6229a5ccb
+  Stored in directory: C:\Users\Lenovo\AppData\Local\Temp\pip-ephem-wheel-cache-4enxenuf\wheels\67\e9\0c\706546815df8e2482f70f6c45ebde9adf2857a86f04373ff5b
+Successfully built eda-guard

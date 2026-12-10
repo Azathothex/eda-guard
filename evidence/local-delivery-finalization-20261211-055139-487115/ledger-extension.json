@@ -1,0 +1,379 @@
+{
+  "marker": "DELIVERY_DEMO_AND_PUBLICATION_PREFLIGHT_20261211",
+  "commands": [
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\commands\\01-extracted-portable-replay.command.json",
+      "sha256": "f60e534352c87e517c55cee14a28ef61fd0232bf1cd989ad8ee32f93102dfa67",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\commands\\02-extracted-source-regression.command.json",
+      "sha256": "ec6689e026f1ceabeebbe34e0af148f26b20b0de4d4eee9ecdaaeb9329ca8dad",
+      "exit_status": 1,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\portable-replay\\commands\\01-probe-installed-package.command.json",
+      "sha256": "c29e13a28f6ad57c6598ecd65e6aa7219e38bdfde37689462dcbf04dce6c8a9c",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\portable-replay\\commands\\02-CG-001.command.json",
+      "sha256": "2fc87b605bd7c83d7a328e3ec1cdc5464fbf6c6055f3febdc55d48bb0962b71c",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\portable-replay\\commands\\03-CG-002.command.json",
+      "sha256": "dde9ef407193c8e8cd837aa471e059abb5e542d8decee6239d9aa885aa1f94b3",
+      "exit_status": 2,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\portable-replay\\commands\\04-CG-003-CLEAN.command.json",
+      "sha256": "06893b60c29a420e4534113ffb6011cb7d975b2fe34e2464639e9416ebf04d09",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\portable-replay\\commands\\05-CG-003-MISWIRE.command.json",
+      "sha256": "d3b5287239572d3f27501b6af9c7b09240ef828fb82c3fc786b2d670b8f09e09",
+      "exit_status": 2,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\portable-replay\\commands\\06-ROLLBACK.command.json",
+      "sha256": "8ed9f87da57aa0434e335b08862aa95ab0f7acf4cc075d443d7d59694f9dee09",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\portable-replay\\commands\\07-installed-strict-bom-fingerprint.command.json",
+      "sha256": "bc0e92be63b08a1d683a5fe36bf10bcb1d7620bc4b97f49511516e59c0b5a78a",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z\\utf8-correction\\commands\\01-regression-with-child-utf8.command.json",
+      "sha256": "c1ed6d88f81533c933112af7461c9a6c996757909eae794804803320684530fd",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\commands\\01-extracted-portable-replay.command.json",
+      "sha256": "5d9d794b02b9c69bbbd9fec5a51a2d2619e03de9719ce029409a2f0f505b9294",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\commands\\02-extracted-source-regression.command.json",
+      "sha256": "be84b1e151ac784235d3d6a9b43b92fb6785c817257c5699845568a548fdfefd",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\commands\\01-probe-installed-package.command.json",
+      "sha256": "402d6818f1c619a8e099ed5b0318a01168be51abe0b4024d37df20602292cea4",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\commands\\02-CG-001.command.json",
+      "sha256": "8ed9b760df0301d19208fa4021202c96b6d565763a7232ce06bc10483b7c9d1a",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\commands\\03-CG-002.command.json",
+      "sha256": "0949bb29bd50243d92786d3743171d67b9f79a03c51ec2aac79eb1bb47d7c49b",
+      "exit_status": 2,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\commands\\04-CG-003-CLEAN.command.json",
+      "sha256": "4828e4a0954b691a037a5617c612a3868d88c5ce09f5a5bdfff232d92a9858fb",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\commands\\05-CG-003-MISWIRE.command.json",
+      "sha256": "aedb3ba28d952e2ac575f1727994c125ff209c01d264b0cf3d83bcd580d94d2c",
+      "exit_status": 2,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\commands\\06-ROLLBACK.command.json",
+      "sha256": "4f7b56d7f7621f19e5bd48c01d4acf15de8e61ac3dfdbf0da2b6abdfee4aefeb",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\commands\\07-installed-strict-bom-fingerprint.command.json",
+      "sha256": "39fe771873819f0a1e9b6d19df44c7c373fc3709b2386ccde71bab94083bd65e",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054158-606608\\baseline-png-electrical-content.command.json",
+      "sha256": "fd7f7b8352b270c67ca27a45c971614f1cf24f2c57004dcb5751cc002f8e4f7c",
+      "exit_status": 1,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054339-950972\\baseline-png-electrical-content.command.json",
+      "sha256": "68d206a808198a50605bc47058e88a4e6bd31a6098558fbac657974235feadd8",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054406-426228\\baseline-png-electrical-content.command.json",
+      "sha256": "b3f05c1023d0b86c845982df72cfc5cb3bc771005d81669db2b6f34cb2bacdb1",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\baseline-png-electrical-content.command.json",
+      "sha256": "cb4086a3337c4985d7f4bb86f26c44b69fd4fd38300e5ffdbcbbe5d461896782",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-01.command.json",
+      "sha256": "06fd13c75b287d97c67825637c884a16d617c6086ccefb40ea875e0a1829d94c",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-02.command.json",
+      "sha256": "862ec5572bd7bdb4206b9f60908df913f1df9a2b1244bed4536c77a9cb3736cb",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-03.command.json",
+      "sha256": "5f7074525e57cf1f8c22513d4786e36946778a6dee461a45cc7b530015de4e10",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-04.command.json",
+      "sha256": "43a8e25d3d154d1bdde12e1b2756ae571cb6eaea80ec8ced56f082b8105b0f30",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-05.command.json",
+      "sha256": "7749e6a8e0b6a102c42e513b288005c3c93fb47f9817863ddaf0813fd9c97a02",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-06.command.json",
+      "sha256": "c79975d6ff54067b2032cff0cb56505f30844789119451013e54bd70cb9f10cd",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-07.command.json",
+      "sha256": "838beb3fa7bf2dd579d3ce56d9eab8aa7b197779c87a879d7f5df4dbea3670bf",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-08.command.json",
+      "sha256": "43838788800c663e07bcd7723f317c1684981ce2d2384c8a2fe91fda612f320b",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\extract-09.command.json",
+      "sha256": "a4ab87bb26ea1252f844fb5831a60294bc4cdd08026fc114c2288fd97a6f0af5",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\ffprobe.command.json",
+      "sha256": "4c1df2a348daefc07f7fa57419a0744d388c5a64c95fbf9144a5d9428a6e893f",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\render.command.json",
+      "sha256": "5315acd36151804cad07a4a98612f2227158f8a1ae78da910da190d98b5e4d11",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-main-review-20261211-054820-308192\\full-decode.command.json",
+      "sha256": "ee3daaa6c45629c28a6b1f276b879abf4a922741ed3bf93c9c4bbebf5d02a903",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\dispatch-native-demo-assets-20261211-053539-787641\\runner.command.json",
+      "sha256": "2f4021c9cf0bb45de68fcf15f1868790be099214b3a9fca2a41cf5391de0072a",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\dispatch-publication-preflight-20261211-055020-184706\\runner.command.json",
+      "sha256": "4f51433e38c88dffa6e20e59066b3bd4605cd8cc6275e0ebede6aa1dc72bb372",
+      "exit_status": 5,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\fixed-role-patch-reconstruction.command.json",
+      "sha256": "886720d20938d3749012549fc434bf68351bd5012ad6f99971af41641442d36e",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\fixed-role-rollback.command.json",
+      "sha256": "9aa30a4dc2f60fc185b2015fa6c9942a43dc8c09337490e60deabd1ed73bd330",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\login-help.command.json",
+      "sha256": "522d933052834fce973492270adade96ecb9ada3560ebf7975226d67cb9ba5a4",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\session-list.command.json",
+      "sha256": "5605664cc61cb9022f51b97ceb40690e7ca7c8a088fe899d13c1a97e399d7b69",
+      "exit_status": 0,
+      "private_account_or_session_output": true
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-close.command.json",
+      "sha256": "33875d21c4581ae9357e233ed7d027ee90dbf508646e51dd57461c812dcc4727",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-open.command.json",
+      "sha256": "9b53c0173d4db5ebe4e751a3abcb01da6a34fa298aacc75441a8e16ecdf29c16",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-png.command.json",
+      "sha256": "474d27738e271951d2297765b4ed42f44259ca02d0b7197d0f4cc362e6cd31ae",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-select.command.json",
+      "sha256": "dc4271cf89dd291a3601cdf52eb84ed808776db45b8a9d1d7557511939bcc628",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-close.command.json",
+      "sha256": "6c51dc8b220ef00bcf3dc6ac0f656bc7418927d229de9fc7b728c12a62d9aa91",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-open.command.json",
+      "sha256": "fefbb811a0c1e5171edfc6f188662a6301f848f5a001246e3737947f27986afc",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-png.command.json",
+      "sha256": "2ebcb9f938a590be43fc51a6932e845ec8efe4479bf03e18d67545f66bc8a614",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-select.command.json",
+      "sha256": "cc254e7e35e5c6bbfca243ab71a0f94610afb5a7d545261d752dcb45807a554a",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-20261211-055020-184706\\commands\\01-git-repository-root.command.json",
+      "sha256": "1fc33d6003b734ebe40f2d7d1aa8c5279c79e176fe1c2011a36ef56bbc710cb4",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-20261211-055020-184706\\commands\\02-git-head.command.json",
+      "sha256": "0c00cd15b3f6721bb2e706eb1613514cc8950e7118ac446af6ac3f7d7b9a1cd1",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-20261211-055020-184706\\commands\\03-git-worktree-status.command.json",
+      "sha256": "40d44db2728cab05f62303c557ddca5da2bd964a14f1747296d970ecae84b818",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-20261211-055020-184706\\commands\\04-github-auth-status.command.json",
+      "sha256": "ec81601ac637d60f66a15a1c40710f06b0bcc46679fff42a28697a8090c217c1",
+      "exit_status": 1,
+      "private_account_or_session_output": true
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\01-BASELINE.command.json",
+      "sha256": "244a1a08ae30faff6baad42aaa3d89090c2177fd928521b544f54f82d8d40db7",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\02-MODIFIED.command.json",
+      "sha256": "0566aabb94a89e2e69bacf5f05915fe686775c3103abac0c3a245aae6bfe9b14",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\03-ROLLBACK-restore.command.json",
+      "sha256": "f10a7e70a89fbf889a163c3759f7214f16163d5100e67af52f60bc2ff2c6ae10",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\04-ROLLBACK.command.json",
+      "sha256": "dd95f49cc23bc9cef41228fb334307afccf7db47deb011e399fd260ea8c20159",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\05-patch-rebuild.command.json",
+      "sha256": "b4ffb4bfb99e0af29693c1c95adf2c92b0d20a804aabe1ceaf3972d1a7691ac7",
+      "exit_status": 1,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\06-patch-rebuild-line-ending-fix.command.json",
+      "sha256": "bbefb16bfdbeafeb2e469f1e501109b4c9e10ba997e15e0fde800deb12f9fd65",
+      "exit_status": 1,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\07-patch-rebuild-corrected-LF.command.json",
+      "sha256": "d7a2fde0514232fac5ab104c512ec71bb3b05c21c328ac89db357304299d4c15",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\commands\\08-modified-help.command.json",
+      "sha256": "35e697f74afa4d968099b1760ef17e537cae7057e76101ef7871d164d3097ba7",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\help.command.json",
+      "sha256": "b75e32548ab68ab9af62bc9773cd935f2d911abadbca702840eaf74d1e9c5668",
+      "exit_status": 0,
+      "private_account_or_session_output": false
+    }
+  ],
+  "ledger_sha256_after": "5026cd110e9e090e5ef7018be6e818dfe6972c5212fd8393cf8deddb03f8ce29",
+  "ledger_bytes": 2984607
+}

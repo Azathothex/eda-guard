@@ -1,0 +1,14 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "SYS_FileSystem"
+  ],
+  "started_at": "2026-12-08T14:55:48.043877+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"系统 / 文件系统交互类\",\"visibility\":\"public\",\"methods\":[{\"name\":\"getExtensionFile\",\"comment\":\"获取扩展内的文件\",\"visibility\":\"public\"},{\"name\":\"openReadFileDialog\",\"comment\":\"打开读入文件窗口\",\"visibility\":\"beta\"},{\"name\":\"openReadFolderDialog\",\"comment\":\"打开读入文件夹窗口\",\"visibility\":\"alpha\"},{\"name\":\"openReadFilePathDialog\",\"comment\":\"打开读取文件路径窗口\",\"visibility\":\"beta\"},{\"name\":\"openReadFolderPathDialog\",\"comment\":\"打开读取目录路径窗口\",\"visibility\":\"beta\"},{\"name\":\"saveFile\",\"comment\":\"保存文件\",\"visibility\":\"public\"},{\"name\":\"readFileFromFileSystem\",\"comment\":\"从文件系统读取文件\",\"visibility\":\"beta\"},{\"name\":\"saveFileToFileSystem\",\"comment\":\"向文件系统写入文件\",\"visibility\":\"beta\"},{\"name\":\"listFilesOfFileSystem\",\"comment\":\"查看文件系统路径下的文件列表\",\"visibility\":\"beta\"},{\"name\":\"deleteFileInFileSystem\",\"comment\":\"删除文件系统内的文件\",\"visibility\":\"beta\"},{\"name\":\"createDirectoryInFileSystem\",\"comment\":\"在文件系统内创建文件夹\",\"visibility\":\"beta\"},{\"name\":\"existsPathInFileSystem\",\"comment\":\"检查文件系统内的文件或目录是否存在\",\"visibility\":\"beta\"},{\"name\":\"getEdaPath\",\"comment\":\"获取 EDA 文档目录路径\",\"visibility\":\"beta\"},{\"name\":\"getDocumentsPath\",\"comment\":\"获取文档目录路径\",\"visibility\":\"beta\"},{\"name\":\"getLibrariesPaths\",\"comment\":\"获取库目录路径\",\"visibility\":\"beta\"},{\"name\":\"getProjectsPaths\",\"comment\":\"获取工程目录路径\",\"visibility\":\"beta\"},{\"name\":\"createObjectURL\",\"comment\":\"创建 ObjectURL\",\"visibility\":\"public\"},{\"name\":\"revokeObjectURL\",\"comment\":\"吊销 ObjectURL\",\"visibility\":\"public\"}],\"callPath\":\"sys_FileSystem\"},\"logs\":[],\"durationMs\":700}\n",
+  "stderr": ""
+}

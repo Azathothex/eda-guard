@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "label": "git-core-commit",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\git.exe",
+    "commit",
+    "-m",
+    "Implement ECO acceptance and verified native formal cases"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:31:51.810910+00:00",
+  "exit_status": 0,
+  "stdout": "[main (root-commit) bab822b] Implement ECO acceptance and verified native formal cases\n 36 files changed, 5571 insertions(+)\n create mode 100644 .gitattributes\n create mode 100644 .gitignore\n create mode 100644 product_draft/LICENSE\n create mode 100644 product_draft/cases/authorization-empty.json\n create mode 100644 product_draft/cases/divider_contract.json\n create mode 100644 product_draft/cases/identity-baseline.json\n create mode 100644 product_draft/eda_guard/__init__.py\n create mode 100644 product_draft/eda_guard/__main__.py\n create mode 100644 product_draft/eda_guard/bom.py\n create mode 100644 product_draft/eda_guard/cli.py\n create mode 100644 product_draft/eda_guard/eco.py\n create mode 100644 product_draft/eda_guard/formal_acceptance.py\n create mode 100644 product_draft/eda_guard/gate.py\n create mode 100644 product_draft/eda_guard/graph.py\n create mode 100644 product_draft/eda_guard/identity.py\n create mode 100644 product_draft/eda_guard/native_acceptance.py\n create mode 100644 product_draft/eda_guard/protel.py\n create mode 100644 product_draft/eda_guard/rules.py\n create mode 100644 product_draft/pyproject.toml\n create mode 100644 product_draft/tests/fixtures/divider_miswire.json\n create mode 100644 product_draft/tests/fixtures/native-r2-value-name-report.json\n create mode 100644 product_draft/tests/test_bom.py\n create mode 100644 product_draft/tests/test_cli.py\n create mode 100644 product_draft/tests/test_eda_guard.py\n create mode 100644 product_draft/tests/test_formal_acceptance.py\n create mode 100644 product_draft/tests/test_gate.py\n create mode 100644 product_draft/tests/test_native_acceptance.py\n create mode 100644 scripts/05_native_export_integration.py\n create mode 100644 scripts/06_resume_native_export_integration.py\n create mode 100644 scripts/07_check_native_bom.py\n create mode 100644 scripts/08_select_formal_device.py\n create mode 100644 scripts/09_replace_r2.js\n create mode 100644 scripts/10_formal_case_transaction.py\n create mode 100644 scripts/11_inject_miswire.js\n create mode 100644 scripts/12_clean_replay.py\n create mode 100644 scripts/formal_verification.py\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "d9c7613f115bc5b1f088252f5a636a84c9801f89360ebd36b3f4adadb06acdd0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

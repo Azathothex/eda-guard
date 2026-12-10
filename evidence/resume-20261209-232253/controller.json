@@ -1,0 +1,24 @@
+{
+  "ACTIVE_OBJECT": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "LAST_CONFIRMED_RESULT": "13 tests passed in prior recorded run; registration submitted per user report, official approval unverified",
+  "NEXT_EXECUTABLE_ACTION": "rerun existing product prototype tests",
+  "INPUT_PATHS": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests"
+  ],
+  "ACCEPTANCE_EVENT": "unittest process exits 0 with discovered tests",
+  "command": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests",
+    "-v"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "run_id": "resume-20261209-232253",
+  "stdout": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\resume-20261209-232253\\stdout.txt",
+  "stderr": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\resume-20261209-232253\\stderr.txt",
+  "exit_code": 0
+}

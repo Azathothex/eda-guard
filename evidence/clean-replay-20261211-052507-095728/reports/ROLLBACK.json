@@ -1,0 +1,156 @@
+{
+  "authorized_changes": [],
+  "baseline_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N1": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "J1-1",
+        "R1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1.0E+4",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "candidate_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N1": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "J1-1",
+        "R1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1.0E+4",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "comparison": {
+    "changes": [],
+    "identity_basis": "explicit",
+    "unmatched_baseline": [],
+    "unmatched_candidate": []
+  },
+  "contracts": {
+    "baseline": {
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\inputs\\controls\\baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+    },
+    "candidate": {
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\inputs\\controls\\baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+    }
+  },
+  "exit_code": 0,
+  "findings": [],
+  "schema": "eda_guard.report/v1",
+  "scope": {
+    "native_eda_checks": false,
+    "physical_measurement": false,
+    "release_signoff": false,
+    "spice": false
+  },
+  "sources": {
+    "baseline": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\inputs\\exports\\BASELINE\\divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    },
+    "candidate": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\inputs\\exports\\ROLLBACK\\divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    }
+  },
+  "status": "PASS",
+  "unauthorized_changes": [],
+  "unused_authorizations": [
+    {
+      "component": "R2",
+      "field": "DESCRIPTION",
+      "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+      "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+    },
+    {
+      "component": "R2",
+      "field": "Datasheet",
+      "from_value": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+      "to_value": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html"
+    },
+    {
+      "component": "R2",
+      "field": "Description",
+      "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+      "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+    },
+    {
+      "component": "R2",
+      "field": "Device",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "LCSC Part Name",
+      "from_value": "厚膜电阻 10kΩ ±1% 100mW",
+      "to_value": "1kΩ ±1% 100mW 厚膜电阻"
+    },
+    {
+      "component": "R2",
+      "field": "Manufacturer Part",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "Name",
+      "from_value": "10kΩ",
+      "to_value": "1kΩ"
+    },
+    {
+      "component": "R2",
+      "field": "PARTTYPE",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "Supplier Part",
+      "from_value": "C25804",
+      "to_value": "C21190"
+    },
+    {
+      "component": "R2",
+      "field": "Symbol",
+      "from_value": "0603WAF1002T5E",
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "component": "R2",
+      "field": "Value",
+      "from_value": "10kΩ",
+      "to_value": "1kΩ"
+    }
+  ]
+}

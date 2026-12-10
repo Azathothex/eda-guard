@@ -1,0 +1,26 @@
+[
+  {
+    "role": "MODIFIED_FILE",
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+    "bytes": 165896,
+    "sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+  },
+  {
+    "role": "DIFF_FILE",
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+    "bytes": 2952,
+    "sha256": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280"
+  },
+  {
+    "role": "VERIFICATION.txt",
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+    "bytes": 745666,
+    "sha256": "3471b962d052339f6b9833c9d3f2a86c528faa33026662ae1093ec400566d6e1"
+  },
+  {
+    "role": "ROLLBACK.sh",
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh",
+    "bytes": 395,
+    "sha256": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+  }
+]

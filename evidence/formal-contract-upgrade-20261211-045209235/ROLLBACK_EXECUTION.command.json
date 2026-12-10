@@ -1,0 +1,18 @@
+{
+  "event": "command_execution",
+  "label": "ROLLBACK_EXECUTION",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\bash.exe",
+    "D:/Apps/codex++/projects/eda-proof-preflight/evidence/formal-contract-upgrade-20261211-045209235/ROLLBACK.sh",
+    "D:/Apps/codex++/projects/eda-proof-preflight/evidence/formal-contract-upgrade-20261211-045209235/rollback-product"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235",
+  "started_utc": "2026-12-10T20:58:43.752122+00:00",
+  "exit_status": 0,
+  "stdout": "{\"restored\": {\"README.md\": \"7d724b3248f6dba7e8cdafe00c74173a048ea2a73a33fb62b620e6e95b4933ea\", \"eda_guard/cli.py\": \"7b1d3ccb50674e8a862cb5c18443e655e9fbd2e05c8585d7dfbf7b8c06043b55\", \"eda_guard/gate.py\": \"296e52c3e7f812b8ab72a6f25c7ab1d363d740d7ab829b86a2c92da3d5e22fd1\", \"tests/test_cli.py\": \"5c483d136155cee3f373b16f0c0d633db09b30d5c807ef7d458bdb9c4275bd38\", \"tests/test_gate.py\": \"cad6003b9b237d58719b88d8ad3b6d14af2f583f76a7ce5b09ef5045f57d5e7f\"}}\r\n",
+  "stderr": "",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\ROLLBACK_EXECUTION.stdout.txt",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\ROLLBACK_EXECUTION.stderr.txt",
+  "stdout_sha256": "f583bb92161e62029eb9df83c5649548f052f712f76ada5c03ccf7d24202ed70",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

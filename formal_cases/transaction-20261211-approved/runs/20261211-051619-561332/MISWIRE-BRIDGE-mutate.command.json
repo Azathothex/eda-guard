@@ -1,0 +1,27 @@
+{
+  "event": "command_execution",
+  "label": "MISWIRE-BRIDGE-mutate",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "49ba780f-f144-4507-888e-90cef0f25f96",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "// Add a real native wire across R2 on the already-authorized disposable copy.\nconst a = __CLI__.args;\nawait eda.dmt_EditorControl.openDocument(a.pageUuid);\nconst all = await eda.sch_PrimitiveComponent.getAll();\nconst matches = all.filter(component => component.getState_Designator() === 'R2');\nif (matches.length !== 1) throw new Error('Exactly one authorized R2 is required.');\nconst resistor = matches[0];\nif (resistor.getState_SupplierId() !== 'C21190'\n    || resistor.getState_OtherProperty().Value !== '1kΩ') {\n  throw new Error('Miswire must extend the selected real 1kΩ ECO.');\n}\nconst pins = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(resistor.getState_PrimitiveId());\nconst output = pins.find(pin => String(pin.pinNumber) === '1');\nconst ground = pins.find(pin => String(pin.pinNumber) === '2');\nif (!output || !ground || output.x !== ground.x || output.y === ground.y) {\n  throw new Error('Expected vertical two-pin R2 geometry is missing.');\n}\nconst before = (await eda.sch_PrimitiveWire.getAll()).map(wire => wire.getState_PrimitiveId()).sort();\nconst snap = coordinate => {\n  const rounded = Math.round(coordinate);\n  if (Math.abs(coordinate - rounded) > 1e-8) throw new Error('Fixture pin is not on its documented integer grid.');\n  return rounded;\n};\nconst x = snap(output.x), top = snap(output.y), bottom = snap(ground.y);\nconst line = [[x, top, x + 80, top, x + 80, bottom, x, bottom]];\nconst bridge = await eda.sch_PrimitiveWire.create(line);\nif (!bridge) throw new Error('Native bridge creation returned no wire.');\nconst bridgeId = bridge.getState_PrimitiveId();\nconst saved = await eda.sch_Document.save();\nif (saved !== true) throw new Error('Native miswire save was not confirmed.');\nconst wires = await eda.sch_PrimitiveWire.getAll();\nconst ids = wires.map(wire => wire.getState_PrimitiveId()).sort();\nif (!ids.includes(bridgeId) || before.some(id => !ids.includes(id))) {\n  throw new Error('Added bridge or an original wire was lost.');\n}\nreturn {status: 'miswire_saved', pageUuid: a.pageUuid, component: 'R2',\n  bridgeId, line, saved, beforeWireIds: before, afterWireIds: ids,\n  intendedEndpointMerge: {output: 'R2-1', reference: 'R2-2', referenceNet: 'GND'},\n  scope: 'Real schematic wire edit; electrical rejection requires the subsequent native netlist export.'};\n",
+    "--timeout",
+    "70000",
+    "--args",
+    "{\"pageUuid\": \"43429c2caed79260\"}"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:18:21.788472+00:00",
+  "exit_status": 1,
+  "stdout": "\r\n{\"ok\":false,\"error\":{\"code\":\"EXECUTION_ERROR\",\"message\":\"Added bridge or an original wire was lost.\"}}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "EXECUTION_ERROR: Added bridge or an original wire was lost.\n",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "a3b1b251efff12635ed4f14b615bd96241851f1dbc3c7c0f671caacff5ecbe6c",
+  "stderr_sha256": "6bed0170ea447dc679779239d11a3e14557ac0620d379cb273b613ac03eeb607"
+}

@@ -1,0 +1,32 @@
+{
+  "event": "command_execution",
+  "label": "render",
+  "argv": [
+    "E:\\DSH\\tools\\ffmpeg\\bin\\ffmpeg.EXE",
+    "-hide_banner",
+    "-nostdin",
+    "-n",
+    "-f",
+    "concat",
+    "-safe",
+    "0",
+    "-i",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\frames.ffconcat",
+    "-vf",
+    "fps=24,format=yuv420p",
+    "-t",
+    "120",
+    "-an",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "fast",
+    "-crf",
+    "19",
+    "-movflags",
+    "+faststart",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\eda-guard-demo.zh-CN.mp4"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948",
+  "started_at": "2026-12-10T21:44:45.143760+00:00"
+}

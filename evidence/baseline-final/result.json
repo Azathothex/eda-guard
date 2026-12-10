@@ -1,0 +1,81 @@
+{
+  "drc": {
+    "passed": true,
+    "violationCount": 0,
+    "violations": []
+  },
+  "netlist": {
+    "name": "divider.net",
+    "size": 3948,
+    "text": "PROTEL NETLIST 2.0\r\n[\r\nDESIGNATOR\r\nR1\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\n0603WAF1002T5E\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nUnique ID\r\ngge1\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0603WAF1002T5E\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0603WAF1002T5E\r\nDesignator\r\nR1\r\nLCSC Part Name\r\n厚膜电阻 10kΩ ±1% 100mW\r\nSupplier Part\r\nC25804\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nManufacturer Part\r\n0603WAF1002T5E\r\nSupplier Footprint\r\n0603\r\nJLCPCB Part Class\r\nBasic Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nR0603\r\nType\r\n厚膜电阻\r\nValue\r\n10kΩ\r\nTolerance\r\n±1%\r\nPower(Watts)\r\n100mW\r\nVoltage-Supply(Max)\r\n75V\r\nTemperature Coefficient\r\n±100ppm/℃\r\nOperating Temperature\r\n-55℃~+155℃\r\nName\r\n10kΩ\r\nDescription\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nR2\r\nFOOTPRINT\r\nR0603\r\nPARTTYPE\r\n0603WAF1002T5E\r\nDESCRIPTION\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;\r\nComponent Kind\r\nStandard\r\nUnique ID\r\ngge2\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\n0603WAF1002T5E\r\nPCB Layer\r\nDefault\r\nSymbol\r\n0603WAF1002T5E\r\nDesignator\r\nR2\r\nLCSC Part Name\r\n厚膜电阻 10kΩ ±1% 100mW\r\nSupplier Part\r\nC25804\r\nManufacturer\r\nUNI-ROYAL(厚声)\r\nManufacturer Part\r\n0603WAF1002T5E\r\nSupplier Footprint\r\n0603\r\nJLCPCB Part Class\r\nBasic Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html\r\nSupplier\r\nLCSC\r\n3D Model Title\r\nR0603\r\nType\r\n厚膜电阻\r\nValue\r\n10kΩ\r\nTolerance\r\n±1%\r\nPower(Watts)\r\n100mW\r\nVoltage-Supply(Max)\r\n75V\r\nTemperature Coefficient\r\n±100ppm/℃\r\nOperating Temperature\r\n-55℃~+155℃\r\nName\r\n10kΩ\r\nDescription\r\n电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\n\r\n*\r\n]\r\n[\r\nDESIGNATOR\r\nJ1\r\nFOOTPRINT\r\nHDR-TH_2P-P2.54-V-M-1\r\nPARTTYPE\r\nHDR-M_2.54_1x2P\r\nDESCRIPTION\r\n插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;\r\nComponent Kind\r\nStandard\r\nUnique ID\r\ngge3\r\nAdd into BOM\r\nyes\r\nConvert to PCB\r\nyes\r\nDevice\r\nHDR-M_2.54_1x2P\r\nPCB Layer\r\nDefault\r\nSymbol\r\n210S-1*2P L=11.6MMGold-plated black\r\nDesignator\r\nJ1\r\nSupplier Part\r\nC124375\r\nSupplier Footprint\r\n插件,P=2.54mm\r\nName\r\nB-2100S02P-A110\r\n3D Model Title\r\nHDR-M-2.54_1x2\r\nDescription\r\n插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;\r\nReuse Block\r\n\r\nGroup ID\r\n\r\nChannel ID\r\n\r\nManufacturer\r\nCkmtw(灿科盟)\r\nManufacturer Part\r\nB-2100S02P-A110\r\nSupplier\r\nLCSC\r\nLCSC Part Name\r\n1x2P 间距:2.54mm 方针 直插\r\nJLCPCB Part Class\r\nExtended Part\r\nDatasheet\r\nhttps://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html\r\nPin Structure\r\n1x2P\r\nPitch\r\n2.54mm\r\nRow Spacing\r\n-\r\nCircluar Pins/Square Pins\r\n方针\r\nMounting Type\r\n直插\r\nNumber of Rows\r\n单排\r\nNumber of Pins\r\n2P\r\nCurrent Rating\r\n3A\r\nVoltage Rating (Max)\r\n250V\r\nLength of Mating Pin\r\n6mm\r\nInsulation Height\r\n2.54mm\r\nLength of End Connection Pin\r\n3mm\r\nContact Material\r\n黄铜\r\nContact Plating\r\n金\r\nOperating Temperature\r\n-40℃~+105℃\r\nColor\r\n黑色\r\n\r\n*\r\n]\r\n(\r\n$1N2 \r\nR1-2 0603WAF1002T5E-2 Input   \r\nR2-1 0603WAF1002T5E-1 Input   \r\n)\r\n(\r\nVIN_3V3 \r\nR1-1 0603WAF1002T5E-1 Input   \r\nJ1-1 HDR-M_2.54_1x2P-1 Passive \r\n)\r\n(\r\nGND \r\nR2-2 0603WAF1002T5E-2 Input   \r\nJ1-2 HDR-M_2.54_1x2P-2 Passive \r\n)\r\n"
+  },
+  "bom": {
+    "name": "divider-bom.csv",
+    "size": 512,
+    "text": "No.\tQuantity\tComment\tDesignator\tFootprint\tValue\tManufacturer Part\tManufacturer\tSupplier Part\tSupplier\n1\t1\tB-2100S02P-A110\tJ1\tHDR-TH_2P-P2.54-V-M-1\t\tB-2100S02P-A110\tCkmtw(灿科盟)\tC124375\tLCSC\n2\t2\t10kΩ\tR1,R2\tR0603\t10kΩ\t0603WAF1002T5E\tUNI-ROYAL(厚声)\tC25804\tLCSC\n"
+  },
+  "components": [
+    {
+      "ref": "R1",
+      "id": "4c8be7968ea84768",
+      "properties": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "100mW",
+        "Voltage-Supply(Max)": "75V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+      },
+      "pins": [
+        {
+          "n": "2",
+          "x": 400,
+          "y": 590
+        },
+        {
+          "n": "1",
+          "x": 400,
+          "y": 630
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "id": "530977985bae79da",
+      "properties": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "100mW",
+        "Voltage-Supply(Max)": "75V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+      },
+      "pins": [
+        {
+          "n": "2",
+          "x": 400,
+          "y": 490
+        },
+        {
+          "n": "1",
+          "x": 400,
+          "y": 530
+        }
+      ]
+    }
+  ]
+}

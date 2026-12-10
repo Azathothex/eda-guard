@@ -1,0 +1,272 @@
+--- a/eda_guard/gate.py
++++ b/eda_guard/gate.py
+@@ -51,18 +51,27 @@
+     *,
+     identity_map: IdentityMap | None,
+     authorizations: Iterable[AuthorizedChange | tuple[str, str, str | None, str | None]] = (),
++    baseline_contract: DividerContract | None = None,
+ ) -> GateResult:
+     """Run baseline sanity, exact ECO authorization, and candidate contract rules.
+ 
+     Missing/invalid identity evidence or unsupported baseline/input data yields
+     ``BLOCKED``. Known unauthorized ECOs or violated candidate rules yield
+     ``REJECT``. Only a valid baseline, fully assessed candidate, and exact
+-    authorization coverage can yield ``PASS``.
++    authorization coverage can yield ``PASS``. An explicit ``baseline_contract``
++    validates the prior requirements when an authorized ECO changes the output
++    target. Omitting it preserves evaluation of both snapshots under ``contract``.
+     """
+     findings: list[GateFinding] = []
+     if not isinstance(contract, DividerContract):
+         return GateResult("BLOCKED", (GateFinding(
+             "CONTRACT_REQUIRED", "An explicit DividerContract, including ideal_dc_source, is required."
++        ),), None, (), (), (), None, None)
++    if baseline_contract is None:
++        baseline_contract = contract
++    elif not isinstance(baseline_contract, DividerContract):
++        return GateResult("BLOCKED", (GateFinding(
++            "BASELINE_CONTRACT_REQUIRED", "An explicit baseline DividerContract is required when provided."
+         ),), None, (), (), (), None, None)
+     try:
+         normalized_authorizations = normalize_authorizations(authorizations)
+@@ -88,7 +97,7 @@
+             f"candidate={sorted(comparison.unmatched_candidate)!r}.",
+         ))
+ 
+-    baseline_rules = evaluate_divider(baseline, contract)
++    baseline_rules = evaluate_divider(baseline, baseline_contract)
+     candidate_rules = evaluate_divider(candidate, contract)
+     baseline_not_accepted = baseline_rules.status != "PASS"
+     if baseline_not_accepted:
+--- a/eda_guard/cli.py
++++ b/eda_guard/cli.py
+@@ -10,6 +10,7 @@
+ import argparse
+ from dataclasses import asdict, is_dataclass
+ from decimal import Decimal
++import hashlib
+ import json
+ from pathlib import Path
+ import sys
+@@ -46,6 +47,18 @@
+         raise ValueError(f"Cannot read JSON file {path}: {exc}") from exc
+     except json.JSONDecodeError as exc:
+         raise ValueError(f"Invalid JSON in {path}: {exc}") from exc
++
++
++def _load_contract(path: Path) -> tuple[DividerContract, dict[str, str]]:
++    """Parse and hash the same file bytes, so provenance names the actual input."""
++    raw = path.read_bytes()
++    try:
++        data = json.loads(raw.decode("utf-8"))
++    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
++        raise ValueError(f"Invalid contract JSON in {path}: {exc}") from exc
++    return _contract_from_json(data), {
++        "name": str(path), "sha256": hashlib.sha256(raw).hexdigest(),
++    }
+ 
+ 
+ def _contract_from_json(data: Any) -> DividerContract:
+@@ -152,7 +165,10 @@
+     }
+ 
+ 
+-def make_report(result: GateResult, *, baseline: Any, candidate: Any) -> dict[str, Any]:
++def make_report(
++    result: GateResult, *, baseline: Any, candidate: Any,
++    contract_sources: dict[str, dict[str, str]] | None = None,
++) -> dict[str, Any]:
+     comparison = result.comparison
+     return {
+         "schema": "eda_guard.report/v1",
+@@ -164,6 +180,7 @@
+             "candidate": {"name": candidate.source_name, "sha256": candidate.source_sha256,
+                           "format_version": candidate.format_version},
+         },
++        "contracts": contract_sources,
+         "findings": [_json_value(item) for item in result.findings],
+         "comparison": None if comparison is None else {
+             "identity_basis": comparison.identity_basis,
+@@ -186,6 +203,8 @@
+     parser.add_argument("--baseline", required=True, type=Path, help="baseline Protel netlist")
+     parser.add_argument("--candidate", required=True, type=Path, help="candidate Protel netlist")
+     parser.add_argument("--contract", required=True, type=Path, help="DividerContract JSON")
++    parser.add_argument("--baseline-contract", type=Path,
++                        help="prior baseline DividerContract JSON; defaults to --contract")
+     parser.add_argument("--identity", required=True, type=Path, help="explicit identity-pair JSON")
+     parser.add_argument("--authorization", type=Path, help="exact ECO authorization JSON")
+     parser.add_argument("--output", type=Path, help="write report JSON here; otherwise print it")
+@@ -196,14 +215,20 @@
+ def run(args: argparse.Namespace) -> int:
+     baseline = parse_netlist(args.baseline.read_bytes(), source_name=str(args.baseline))
+     candidate = parse_netlist(args.candidate.read_bytes(), source_name=str(args.candidate))
+-    contract = _contract_from_json(_load_json(args.contract))
++    contract, candidate_contract_source = _load_contract(args.contract)
++    if args.baseline_contract is not None:
++        baseline_contract, baseline_contract_source = _load_contract(args.baseline_contract)
++    else:
++        baseline_contract, baseline_contract_source = contract, candidate_contract_source
+     identity = validate_identity_map(
+         baseline.components, candidate.components, _identity_pairs(_load_json(args.identity))
+     )
+     authorizations = _authorizations(_load_json(args.authorization)) if args.authorization else []
+     result = evaluate_gate(baseline, candidate, contract, identity_map=identity,
+-                           authorizations=authorizations)
+-    payload = make_report(result, baseline=baseline, candidate=candidate)
++                           authorizations=authorizations, baseline_contract=baseline_contract)
++    payload = make_report(result, baseline=baseline, candidate=candidate,
++                          contract_sources={"baseline": baseline_contract_source,
++                                            "candidate": candidate_contract_source})
+     rendered = json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None, sort_keys=True)
+     if args.output:
+         args.output.write_text(rendered + "\n", encoding="utf-8")
+--- a/tests/test_gate.py
++++ b/tests/test_gate.py
+@@ -235,6 +235,62 @@
+             with self.subTest(raw=raw), self.assertRaises(ValueError):
+                 resistance_ohm(raw)
+ 
++    def test_explicit_prior_contract_accepts_an_authorized_new_output_target(self):
++        candidate = parse_netlist(set_component_value(self.raw, "R2", "1kΩ"))
++        new_contract = replace(self.contract, nominal_min_v="0.29", nominal_max_v="0.31",
++                               worst_case_min_v="0.29", worst_case_max_v="0.31")
++        identity = explicit_identity_map(self.baseline, candidate)
++        authorization = [AuthorizedChange("R2", "Value", "10kΩ", "1kΩ")]
++        unchanged_behavior = evaluate_gate(self.baseline, candidate, new_contract,
++                                          identity_map=identity, authorizations=authorization)
++        self.assertEqual(unchanged_behavior.status, "BLOCKED")
++        self.assertIn("BASELINE_NOT_ACCEPTED", {item.code for item in unchanged_behavior.findings})
++
++        result = evaluate_gate(self.baseline, candidate, new_contract,
++                               baseline_contract=self.contract, identity_map=identity,
++                               authorizations=authorization)
++        self.assertEqual(result.status, "PASS", result.findings)
++        self.assertEqual(result.findings, ())
++        self.assertEqual(result.baseline_rules.nominal_output_v, Decimal("1.65"))
++        self.assertEqual(result.candidate_rules.nominal_output_v, Decimal("0.3"))
++
++    def test_prior_contract_keeps_rejecting_unknown_or_invalid_baseline_inputs(self):
++        new_contract = replace(self.contract, nominal_min_v="0.29", nominal_max_v="0.31",
++                               worst_case_min_v="0.29", worst_case_max_v="0.31")
++        candidate = parse_netlist(set_component_value(self.raw, "R2", "1kΩ"))
++        bad_baselines = (
++            (parse_netlist(apply_explicit_pin_move(self.raw, "R2-1", "$1N2", "GND")),
++             "BASELINE_TOPOLOGY_MISMATCH"),
++            (parse_netlist(set_component_value(self.raw, "R1", "unsupported")),
++             "BASELINE_DIVIDER_INPUT_BLOCKED"),
++        )
++        for baseline, expected_code in bad_baselines:
++            with self.subTest(expected_code=expected_code):
++                result = evaluate_gate(baseline, candidate, new_contract,
++                    baseline_contract=self.contract,
++                    identity_map=explicit_identity_map(baseline, candidate),
++                    authorizations=[AuthorizedChange("R2", "Value", "10kΩ", "1kΩ")])
++                self.assertEqual(result.status, "BLOCKED")
++                self.assertIn(expected_code, {item.code for item in result.findings})
++        invalid_contract = evaluate_gate(self.baseline, candidate, new_contract,
++            baseline_contract="not a contract", identity_map=explicit_identity_map(self.baseline, candidate))
++        self.assertEqual(invalid_contract.status, "BLOCKED")
++        self.assertEqual(invalid_contract.findings[0].code, "BASELINE_CONTRACT_REQUIRED")
++
++    def test_prior_contract_does_not_authorize_a_candidate_pin_miswire(self):
++        candidate_raw = set_component_value(self.raw, "R2", "1kΩ")
++        candidate = parse_netlist(apply_explicit_pin_move(candidate_raw, "R2-1", "$1N2", "GND"))
++        new_contract = replace(self.contract, nominal_min_v="0.29", nominal_max_v="0.31",
++                               worst_case_min_v="0.29", worst_case_max_v="0.31")
++        result = evaluate_gate(self.baseline, candidate, new_contract,
++            baseline_contract=self.contract, identity_map=explicit_identity_map(self.baseline, candidate),
++            authorizations=[AuthorizedChange("R2", "Value", "10kΩ", "1kΩ")])
++        self.assertEqual(result.status, "REJECT")
++        self.assertEqual({item.code for item in result.findings}, {"UNAUTHORIZED_CHANGE", "TOPOLOGY_MISMATCH"})
++        self.assertEqual(result.baseline_rules.status, "PASS")
++        self.assertEqual(result.candidate_rules.nominal_output_v, Decimal("0.3"))
++        self.assertEqual([item.field for item in result.unauthorized_changes], ["pin.1.net"])
++
+     def test_ohm_word_does_not_supply_a_metric_prefix(self):
+         for raw, expected in (
+             ("10000ohm", "10000"), ("10000Ohm", "10000"),
+--- a/tests/test_cli.py
++++ b/tests/test_cli.py
+@@ -1,6 +1,7 @@
+ from __future__ import annotations
+ 
+ import json
++import hashlib
+ from pathlib import Path
+ import subprocess
+ import sys
+@@ -52,6 +53,9 @@
+             self.assertEqual(report["baseline_rules"]["nominal_output_v"], "1.65")
+             self.assertEqual(report["candidate_rules"]["nominal_output_v"], "1.65")
+             self.assertEqual(report["sources"]["baseline"]["sha256"], report["sources"]["candidate"]["sha256"])
++            self.assertEqual(report["contracts"]["baseline"], report["contracts"]["candidate"])
++            self.assertEqual(report["contracts"]["candidate"]["sha256"],
++                             hashlib.sha256(CONTRACT.read_bytes()).hexdigest())
+             self.assertFalse(report["scope"]["native_eda_checks"])
+ 
+     def test_bad_input_returns_distinct_input_error_without_fallback(self):
+@@ -124,6 +128,48 @@
+             self.assertIn("TOPOLOGY_MISMATCH",
+                           {finding["code"] for finding in report["findings"]})
+ 
++    def test_explicit_baseline_contract_binds_both_requirement_files_and_keeps_old_default(self):
++        """Real legacy exports exercise interface behavior, not valid part replacement."""
++        with tempfile.TemporaryDirectory() as temporary:
++            temp = Path(temporary)
++            new_contract = temp / "new-output-contract.json"
++            data = json.loads(CONTRACT.read_text(encoding="utf-8"))
++            data.update(nominal_min_v="0.29", nominal_max_v="0.31",
++                        worst_case_min_v="0.29", worst_case_max_v="0.31")
++            new_contract.write_text(json.dumps(data), encoding="utf-8")
++            authorization = temp / "name-value-authorization.json"
++            authorization.write_text(json.dumps({"authorizations": [{
++                "component": "R2", "field": field,
++                "from_value": "10kΩ", "to_value": "1kΩ",
++            } for field in ("Name", "Value")]}), encoding="utf-8")
++            args = self.base_args(PROJECT_ROOT / "transaction/BASELINE/divider.net",
++                                  PROJECT_ROOT / "transaction/MODIFIED/divider.net")
++            args[args.index(str(CONTRACT))] = str(new_contract)
++            args[args.index(str(AUTHORIZATION))] = str(authorization)
++            old_default = run_cli(*args)
++            self.assertEqual(old_default.returncode, 3, old_default.stderr)
++            self.assertEqual(json.loads(old_default.stdout)["status"], "BLOCKED")
++
++            result = run_cli(*args, "--baseline-contract", str(CONTRACT))
++            self.assertEqual(result.returncode, 0, result.stderr)
++            report = json.loads(result.stdout)
++            self.assertEqual(report["status"], "PASS")
++            self.assertEqual(report["findings"], [])
++            self.assertEqual(report["baseline_rules"]["status"], "PASS")
++            self.assertEqual(report["baseline_rules"]["nominal_output_v"], "1.65")
++            self.assertEqual(report["candidate_rules"]["nominal_output_v"], "0.3")
++            self.assertEqual(report["contracts"], {
++                "baseline": {"name": str(CONTRACT), "sha256": hashlib.sha256(CONTRACT.read_bytes()).hexdigest()},
++                "candidate": {"name": str(new_contract), "sha256": hashlib.sha256(new_contract.read_bytes()).hexdigest()},
++            })
++
++    def test_missing_explicit_baseline_contract_is_an_input_error(self):
++        result = run_cli(*self.base_args(BASELINE, BASELINE),
++                         "--baseline-contract", str(CONTRACT.with_name("does-not-exist.json")))
++        self.assertEqual(result.returncode, 4)
++        self.assertEqual(result.stdout, "")
++        self.assertIn("eda_guard input error:", result.stderr)
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+--- a/README.md
++++ b/README.md
+@@ -28,6 +28,13 @@
+ 
+ `python -m eda_guard` 是本工具的离线入口。报告 schema 为 `eda_guard.report/v1`；退出码为 PASS=0、REJECT=2、BLOCKED=3、输入错误=4。
+ 
++授权 ECO 如果同时改变输出目标，用 `--baseline-contract old-contract.json` 显式指定旧基线要求，
++用 `--contract new-contract.json` 指定新候选要求。干净候选与误接候选须使用同一份新合约。
++报告的 `contracts.baseline`、`contracts.candidate` 分别保存实际读取的文件名和 SHA-256。
++省略 `--baseline-contract` 时，仍按同一份 `--contract` 检查两份网表。
++基线的拓扑、模型、参数与输出要求仍必须通过；基线输入未知或拓扑不符时保持 `BLOCKED`。
++双合约不增加任何属性、物料身份或引脚修改权限，实际变化仍须逐字段授权。
++
+ 原生导出验证从项目根目录运行，`--output` 必须指定尚不存在的新目录：
+ 
+ ```powershell

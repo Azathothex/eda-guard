@@ -1,0 +1,64 @@
+{
+  "schema": "eda_guard.native-integration/v1",
+  "status": "BLOCKED",
+  "scope": "legacy Value-only attribute fault; ideal unloaded divider theory",
+  "command": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\05_native_export_integration.py",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011"
+  ],
+  "roles": [
+    {
+      "role": "MODIFIED_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+      "bytes": 165896,
+      "sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+    },
+    {
+      "role": "DIFF_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+      "bytes": 2952,
+      "sha256": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280"
+    },
+    {
+      "role": "VERIFICATION.txt",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+      "bytes": 103942,
+      "sha256": "c44bd843042124f34f660c6e4e343ab761af99857ecde017f55eb51bbe9b5804"
+    },
+    {
+      "role": "ROLLBACK.sh",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh",
+      "bytes": 395,
+      "sha256": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+    }
+  ],
+  "cases": {},
+  "original_schematic": {
+    "path": "C:\\Users\\Lenovo\\OneDrive\\文档\\LCEDA-Pro\\projects\\EdaProof-CLI-Exercise-20261208\\sch\\Schematic1\\P1.esch2",
+    "sha256_before": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "recorded_pristine_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "sha256_after": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "unchanged": true
+  },
+  "runner_sha256": "cd97097b72e0f0f1669f694471a161c5967596458d52dd7f20d6c830ff66a796",
+  "bom_validation_scope": "exported file and exact designator set; no material sign-off",
+  "initial_doctor": {
+    "endpoint": "JLCEDAPro56135276",
+    "connected": false,
+    "bridgeVersion": null,
+    "versionMatch": null,
+    "resultChannel": null
+  },
+  "control_input_sha256": {
+    "contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+    "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+    "authorization": "0858ae18e8c75ebc7f34890e2458b6765146be9bcbdcac78d896ba039006767b"
+  },
+  "error_type": "AttributeError",
+  "error": "'NoneType' object has no attribute 'get'",
+  "protected_source_trees_unchanged": true,
+  "fixed_role_hashes_unchanged": true,
+  "completed_at": "2026-12-11T04:00:56.237798+08:00"
+}

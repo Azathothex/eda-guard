@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "from dataclasses import replace\nfrom pathlib import Path\nimport csv\nimport io\nimport json\nfrom eda_guard import parse_netlist\nfrom eda_guard.bom import baseline_material_constraints, check_bom\nfrom eda_guard.rules import resistance_ohm\nfolder = Path('../transaction/BASELINE')\nraw = (folder / 'divider-bom.csv').read_bytes()\nnetlist = parse_netlist((folder / 'divider.net').read_bytes())\nconstraints = baseline_material_constraints(netlist, resistor_refs={'R1','R2'})\nsummary = lambda result: {'status': result.status, 'codes': [finding.code for finding in result.findings]}\nresults = {\n    'missing_constraints': summary(check_bom(raw, netlist, None)),\n    'duplicate_material_identity': summary(check_bom(raw, netlist, replace(constraints, declarations=constraints.declarations + constraints.declarations[:1]))),\n}\nfor value in ('10000ohm', '10MOhm', '10mohm', '10GΩ', '10000.0000000000000000000000000001Ω'):\n    rows = list(csv.reader(io.StringIO(raw.decode('utf-8-sig')), delimiter='\t'))\n    rows[2][rows[0].index('Value')] = value\n    stream = io.StringIO(newline='')\n    csv.writer(stream, delimiter='\t', lineterminator='\n').writerows(rows)\n    observation = summary(check_bom(stream.getvalue(), netlist, constraints))\n    try:\n        observation['parsed_ohm'] = str(resistance_ohm(value))\n    except ValueError as exc:\n        observation['parse_error'] = str(exc)\n    results[value] = observation\nprint(json.dumps(results, ensure_ascii=True, indent=2))\n"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-11T04:13:40.368849+08:00",
+  "exit_status": 1,
+  "stdout": "",
+  "stderr": "  File \"<string>\", line 22\r\n    csv.writer(stream, delimiter='\t', lineterminator='\r\n                                                     ^\r\nSyntaxError: unterminated string literal (detected at line 22)\r\n",
+  "completed_at": "2026-12-11T04:13:40.909140+08:00",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\full-suite-20261211-041132047\\bom-boundary-audit.stdout.txt",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\full-suite-20261211-041132047\\bom-boundary-audit.stderr.txt",
+  "stderr_sha256": "b48ba65fcb7ba067ee0538e864b21ad4e80efef4637bc3c6dbefa87f679b4ec2"
+}

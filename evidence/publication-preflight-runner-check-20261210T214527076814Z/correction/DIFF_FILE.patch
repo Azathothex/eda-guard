@@ -1,0 +1,20 @@
+--- a/runner.py
++++ b/runner.py
+@@ -21,7 +21,7 @@
+ 
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-KNOWN_WINDOWS_GIT = Path(r"D:\Apps\Gitee\Git\cmd\git.exe")
++KNOWN_WINDOWS_GIT = Path(r"E:\Gitee\Git\bin\git.exe")
+ 
+ 
+ def now() -> str:
+@@ -132,7 +132,7 @@
+ 
+ def inspect_git(execution: Execution) -> dict:
+     executable = git_executable()
+-    base = [executable, "-C", str(ROOT)]
++    base = [executable, "--no-optional-locks", "-C", str(ROOT)]
+     root_event = execution.run("git-repository-root", [*base, "rev-parse", "--show-toplevel"], cwd=ROOT)
+     head_event = execution.run("git-head", [*base, "rev-parse", "--verify", "HEAD"], cwd=ROOT)
+     status_event = execution.run("git-worktree-status", [*base, "status", "--porcelain=v1", "--untracked-files=all"], cwd=ROOT)

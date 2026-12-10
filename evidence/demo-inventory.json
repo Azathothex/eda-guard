@@ -1,0 +1,76 @@
+{
+  "schema": "eda_guard.demo-inventory/v1",
+  "read_only_inventory": true,
+  "installed_or_recorded": false,
+  "python": "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+  "commands_on_path": {
+    "ffmpeg": "E:\\DSH\\tools\\ffmpeg\\bin\\ffmpeg.EXE",
+    "ffprobe": "E:\\DSH\\tools\\ffmpeg\\bin\\ffprobe.EXE",
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "npm": "C:\\Program Files\\nodejs\\npm.CMD",
+    "npx": "C:\\Program Files\\nodejs\\npx.CMD"
+  },
+  "python_module_specs": {
+    "PIL": "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Lib\\site-packages\\PIL\\__init__.py",
+    "moviepy": null,
+    "imageio_ffmpeg": null
+  },
+  "project_node_manifest_matches": [],
+  "native_image": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\baseline-final\\divider.png",
+  "native_image_exists": true,
+  "commands": [
+    {
+      "label": "ffmpeg-version",
+      "argv": [
+        "E:\\DSH\\tools\\ffmpeg\\bin\\ffmpeg.EXE",
+        "-version"
+      ],
+      "exit_status": 0,
+      "stdout": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\r\nbuilt with gcc 16.2.0 (Rev3, Built by MSYS2 project)\r\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\r\nlibavutil      61.  1.102 / 61.  1.102\r\nlibavcodec     63.  1.102 / 63.  1.102\r\nlibavformat    63.  1.102 / 63.  1.102\r\nlibavdevice    63.  1.102 / 63.  1.102\r\nlibavfilter    12.  1.102 / 12.  1.102\r\nlibswscale     10.  1.102 / 10.  1.102\r\nlibswresample   7.  1.102 /  7.  1.102\r\n\r\nExiting with exit code 0\r\n",
+      "stderr": ""
+    },
+    {
+      "label": "ffprobe-version",
+      "argv": [
+        "E:\\DSH\\tools\\ffmpeg\\bin\\ffprobe.EXE",
+        "-version"
+      ],
+      "exit_status": 0,
+      "stdout": "ffprobe version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers\r\nbuilt with gcc 16.2.0 (Rev3, Built by MSYS2 project)\r\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\r\nlibavutil      61.  1.102 / 61.  1.102\r\nlibavcodec     63.  1.102 / 63.  1.102\r\nlibavformat    63.  1.102 / 63.  1.102\r\nlibavdevice    63.  1.102 / 63.  1.102\r\nlibavfilter    12.  1.102 / 12.  1.102\r\nlibswscale     10.  1.102 / 10.  1.102\r\nlibswresample   7.  1.102 /  7.  1.102\r\n",
+      "stderr": ""
+    },
+    {
+      "label": "node-version",
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.EXE",
+        "--version"
+      ],
+      "exit_status": 0,
+      "stdout": "v24.21.0\r\n",
+      "stderr": ""
+    },
+    {
+      "label": "npm-global-root",
+      "argv": [
+        "C:\\Windows\\System32\\cmd.exe",
+        "/d",
+        "/c",
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "root",
+        "-g"
+      ],
+      "exit_status": 0,
+      "stdout": "E:\\DSH\\npm-global\\node_modules\n",
+      "stderr": "npm warn Unknown user config \"store-dir\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+    }
+  ],
+  "global_node_root": "E:\\DSH\\npm-global\\node_modules",
+  "global_remotion_manifests": [],
+  "windows_font_candidates": [
+    "C:\\Windows\\Fonts\\msyh.ttc",
+    "C:\\Windows\\Fonts\\msyhbd.ttc",
+    "C:\\Windows\\Fonts\\consola.ttf",
+    "C:\\Windows\\Fonts\\consolab.ttf"
+  ],
+  "minimal_plan": "Use existing Pillow to render Chinese text/native PNG/actual command JSON summaries into timed PNG frames; existing ffmpeg libx264 encodes 120s 1920x1080 MP4, ffprobe checks duration/codec. Label real command record playback throughout; preserve source hashes and event timing. No moviepy/Remotion installation needed."
+}

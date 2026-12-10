@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "changed_field": "R2.Value",
+  "baseline_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "modified_sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+  "reconstructed_sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+  "rollback_copy_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "modified_kept_in_changed_state": true,
+  "existing_verified_behaviors": {
+    "BASELINE": "PASS / 1.65 V / exit 0",
+    "MODIFIED": "REJECT / 0.300 V / exit 2; Value-only legacy fault",
+    "ROLLBACK": "PASS / 1.65 V / exit 0"
+  },
+  "behavior_source": "transaction/status.json; transaction/BASELINE-command.json, MODIFIED-command.json, ROLLBACK-command.json",
+  "scope": "Patch reconstruction and pristine rollback newly executed; original native electrical behavior records reused."
+}

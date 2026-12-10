@@ -1,0 +1,31 @@
+{
+  "schema": "eda_guard.native-demo-assets/v1",
+  "status": "PASS",
+  "images": {
+    "AUTHORIZED_ECO": {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO.png",
+      "sha256": "bb88b8bd57af24c4125df2e53a9e5275b9d3a891a069456575e5ae1d09b838f6",
+      "bytes": 268386,
+      "dimensions": [
+        1600,
+        1142
+      ],
+      "schematic_sha256_before": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+      "schematic_sha256_after": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c"
+    },
+    "MISWIRE": {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE.png",
+      "sha256": "fac74c8a2a6826ca1f7ab07127233e42475d5d68dfdfa4879d50866cdfefacd3",
+      "bytes": 269364,
+      "dimensions": [
+        1600,
+        1142
+      ],
+      "schematic_sha256_before": "bdf44eebd2bf8523707480e687214f721f847a66657dd2b4c8dadbada2e34e6c",
+      "schematic_sha256_after": "bdf44eebd2bf8523707480e687214f721f847a66657dd2b4c8dadbada2e34e6c"
+    }
+  },
+  "transaction": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved",
+  "runner_sha256": "afb469675737071e60c60fb7e76a04d7b88f35b3819a5af23aa79cb4a53f337f",
+  "scope": "Native schematic PNG exports from completed disposable candidates; no save or new electrical acceptance"
+}

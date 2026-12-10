@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-12-08T23:19:00.121292+08:00",
+  "active_object": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "preflight_complete": true,
+  "competition_complete": false,
+  "application_submitted": false,
+  "approval_confirmed": false,
+  "formal_development_started": false,
+  "changed_field": "R2.Value",
+  "hash_check_scope": "Original sch/Schematic1/P1.esch2 only",
+  "observed_behaviors": {
+    "BASELINE": "PASS, 1.65 V, exit 0",
+    "MODIFIED": "REJECT, 0.300 V, exit 2",
+    "ROLLBACK": "PASS, 1.65 V, exit 0"
+  },
+  "modified_native_drc": "1 ATTRMATCHCODE warning; native DRC also identifies the injected fault",
+  "roles": [
+    {
+      "role": "MODIFIED_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+      "bytes": 165896,
+      "sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+    },
+    {
+      "role": "DIFF_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+      "bytes": 2952,
+      "sha256": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280"
+    },
+    {
+      "role": "VERIFICATION.txt",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+      "bytes": 73394,
+      "sha256": "4098a2c0cef7a1c23af929779179c583e0bef3d154a5ff9e13f4ebe33a6cf0e5"
+    },
+    {
+      "role": "ROLLBACK.sh",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh",
+      "bytes": 395,
+      "sha256": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+    }
+  ],
+  "supplemental_records": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\final-integrity-audit.json",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\browser-access-20261208.json",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\report-finalization-error.json"
+  ],
+  "next_action": "Participant logs in on the official activity page and submits the prepared application with true name/phone; await official project approval before formal development.",
+  "handoff": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\application\\SUBMIT.md"
+}

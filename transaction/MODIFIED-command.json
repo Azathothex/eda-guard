@@ -1,0 +1,17 @@
+{
+  "event": "command_execution",
+  "label": "MODIFIED",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\check_divider_exercise.py",
+    "--export",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\result.json",
+    "--contract",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise-contract.json"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-08T15:10:31.172419+00:00",
+  "exit_status": 2,
+  "stdout": "{\"R1_ohm\": 10000.0, \"R2_ohm\": 1000.0, \"assumption\": \"Ideal 3.3 V input at J1; unloaded linear positive-resistor DC divider. Not SPICE or a physical measurement.\", \"bom_check_scope\": \"Designator set, row quantity and resistor Value only; MPN and footprint identity are not verified\", \"checks\": {\"exact_fixture_topology\": true, \"native_schematic_drc\": false, \"nominal_output\": false, \"worst_case_output\": false}, \"contract_sha256\": \"44fb039c538eb082c3a701748b0cdad028ab355f458c690adb4a5717c6e604cf\", \"export_sha256\": \"6ee9e8d144a8ebdd1ca3c393e76d90070a2b96d65555240a804afac370388d7b\", \"input_V\": 3.3, \"native_drc\": {\"passed\": false, \"violationCount\": 1, \"violations\": [{\"primitives\": [{\"name\": \"R2($1I3)\", \"primitiveId\": \"530977985bae79da\", \"sheet\": \"43429c2caed79260\"}], \"rule\": \"ATTRMATCHCODE\", \"type\": \"warn\"}]}, \"part_replacement_validation\": \"NOT_PERFORMED; value-only synthetic fault is intentionally not a production BOM change\", \"status\": \"REJECT\", \"theoretical_output_V\": 0.3, \"worst_case_V\": [0.29458972046889087, 0.30549954170485794]}\n",
+  "stderr": ""
+}

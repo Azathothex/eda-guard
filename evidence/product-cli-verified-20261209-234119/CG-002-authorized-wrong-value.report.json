@@ -1,0 +1,119 @@
+{
+  "authorized_changes": [
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Value",
+      "from_net_members": [],
+      "from_value": "10kΩ",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ"
+    }
+  ],
+  "baseline_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N2": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "10000",
+    "r2_ohm": "10000",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "candidate_rules": {
+    "findings": [
+      {
+        "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+        "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+      },
+      {
+        "code": "WORST_CASE_OUT_OF_RANGE",
+        "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+      }
+    ],
+    "nominal_output_v": "0.3",
+    "observed_topology": {
+      "$1N2": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "10000",
+    "r2_ohm": "1000",
+    "status": "REJECT",
+    "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+    "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+  },
+  "comparison": {
+    "changes": [
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Value",
+        "from_net_members": [],
+        "from_value": "10kΩ",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ"
+      }
+    ],
+    "identity_basis": "explicit",
+    "unmatched_baseline": [],
+    "unmatched_candidate": []
+  },
+  "exit_code": 2,
+  "findings": [
+    {
+      "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+      "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+    },
+    {
+      "code": "WORST_CASE_OUT_OF_RANGE",
+      "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+    }
+  ],
+  "schema": "eda_guard.report/v1",
+  "scope": {
+    "native_eda_checks": false,
+    "physical_measurement": false,
+    "release_signoff": false,
+    "spice": false
+  },
+  "sources": {
+    "baseline": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\baseline-final\\divider.net",
+      "sha256": "bbbe969957f2d2d30b79a996bec60b10f3368c6f9f6815a81471acf6fe889b2f"
+    },
+    "candidate": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\synthetic-cases\\synthetic-r2-1k.net",
+      "sha256": "5fe84cba9efe2b544bad1376786450735af115319fef30ce6a186df03597b10f"
+    }
+  },
+  "status": "REJECT",
+  "unauthorized_changes": [],
+  "unused_authorizations": []
+}

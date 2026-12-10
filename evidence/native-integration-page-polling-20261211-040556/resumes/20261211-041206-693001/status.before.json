@@ -1,0 +1,92 @@
+{
+  "schema": "eda_guard.native-integration/v1",
+  "status": "BLOCKED",
+  "scope": "legacy Value-only attribute fault; ideal unloaded divider theory",
+  "command": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\05_native_export_integration.py",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556"
+  ],
+  "roles": [
+    {
+      "role": "MODIFIED_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+      "bytes": 165896,
+      "sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+    },
+    {
+      "role": "DIFF_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+      "bytes": 2952,
+      "sha256": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280"
+    },
+    {
+      "role": "VERIFICATION.txt",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+      "bytes": 103942,
+      "sha256": "c44bd843042124f34f660c6e4e343ab761af99857ecde017f55eb51bbe9b5804"
+    },
+    {
+      "role": "ROLLBACK.sh",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh",
+      "bytes": 395,
+      "sha256": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+    }
+  ],
+  "cases": {
+    "BASELINE": {
+      "status": "PASS",
+      "exit_status": 0,
+      "nominal_output_v": "1.65",
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\gate.report.json",
+      "report_sha256": "25cfab02bdd87619b26340d16f5898d96eb42bf41c9ca260c012418a179d3a53",
+      "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\inputs\\BASELINE\\EdaProof-CLI-Exercise-20261208.eprj3",
+      "project_uuid": "b9ba6270dd271221ed5811894a4aa691446b3dd57d427433677a8e052b87b9c9",
+      "page_uuid": "43429c2caed79260",
+      "project_identity_verified": true,
+      "source_schematic_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+      "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\divider.net",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\divider-bom.csv",
+      "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "bom_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "native_drc": {
+        "passed": true,
+        "violationCount": 0,
+        "violations": []
+      },
+      "schematic_sha256_after_close": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+    }
+  },
+  "original_schematic": {
+    "path": "C:\\Users\\Lenovo\\OneDrive\\文档\\LCEDA-Pro\\projects\\EdaProof-CLI-Exercise-20261208\\sch\\Schematic1\\P1.esch2",
+    "sha256_before": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "recorded_pristine_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "sha256_after": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+    "unchanged": true
+  },
+  "runner_sha256": "fcca42436ff70600a06403bcd790ad776d10a8feda4d45f7e71b7b85eb154044",
+  "bom_validation_scope": "exported file and exact designator set; no material sign-off",
+  "initial_doctor": {
+    "endpoint": "JLCEDAPro56135276",
+    "connected": true,
+    "bridgeVersion": "4.1.78.34f5b8d9",
+    "versionMatch": true,
+    "resultChannel": null
+  },
+  "control_input_sha256": {
+    "contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+    "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a",
+    "authorization": "0858ae18e8c75ebc7f34890e2458b6765146be9bcbdcac78d896ba039006767b"
+  },
+  "error_type": "RuntimeError",
+  "error": "MODIFIED: requested copied project/page was not ready after page polling; observed project=None, pages=[]; see saved page-readiness evidence",
+  "protected_source_trees_unchanged": true,
+  "fixed_role_hashes_unchanged": true,
+  "completed_at": "2026-12-11T04:08:17.942851+08:00"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "eda_guard.delivery-build/v1",
+  "status": "FAIL",
+  "source_replay": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0",
+  "zip": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0.zip",
+  "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213700856445Z",
+  "started_at": "2026-12-10T21:37:00.858443+00:00",
+  "runner_sha256": "985912f6db1c5a055b1d21c325f7c05745d24ce9e16f1ce4f596725dbdd60d9b",
+  "file_count": 388,
+  "uncompressed_file_bytes": 2791425,
+  "manifest_sha256": "50158172fab9d6bf98635b932d2c6e74ba61986d052405b3d66c5bc6a247195d",
+  "report_included": true,
+  "zip_sha256": "a05b020b1fdf0f5583201d5ff0884d5ebbb196853130ae55f624d417efa76c34",
+  "zip_size": 700698,
+  "error": {
+    "type": "ValueError",
+    "message": "Extracted source tests/fixtures are incomplete"
+  },
+  "commands": [
+    {
+      "path": "commands/01-extracted-portable-replay.command.json",
+      "sha256": "f60e534352c87e517c55cee14a28ef61fd0232bf1cd989ad8ee32f93102dfa67",
+      "label": "extracted-portable-replay",
+      "exit_status": 0
+    },
+    {
+      "path": "commands/02-extracted-source-regression.command.json",
+      "sha256": "ec6689e026f1ceabeebbe34e0af148f26b20b0de4d4eee9ecdaaeb9329ca8dad",
+      "label": "extracted-source-regression",
+      "exit_status": 1
+    }
+  ],
+  "wall_seconds": 60.00415670000075,
+  "ended_at": "2026-12-10T21:38:00.864726+00:00"
+}

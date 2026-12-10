@@ -1,0 +1,12 @@
+{
+  "event": "command_execution",
+  "source": "functions.exec_command / chunk 851c92",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\run_exercise_transaction.py"
+  ],
+  "exit_status": 1,
+  "stderr": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error_site": "ATTR record without payload (native tombstone); final native record may omit pipe delimiter",
+  "correction": "Preserve empty/tombstone ATTR records unchanged; remove ending pipe only when present."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "path": "README.md",
+    "before_sha256": "f6d83e93d0114fb4df578ce16ecd744674d8c337b227fa63063b58998cd5b9a0",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\README.md"
+  },
+  {
+    "path": "STATUS.md",
+    "before_sha256": "69e8a44afe0747d69146d338cabd222473431dc7239018a7eeefee4ed9ab692c",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\STATUS.md"
+  },
+  {
+    "path": "product_draft/README.md",
+    "before_sha256": "8c1069f587c91043aee7c1d779c0cdde65c08e96267635bdd27c617e2273b5ff",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\product_draft\\README.md"
+  },
+  {
+    "path": "application/acceptance-plan.md",
+    "before_sha256": "b11d05cb7e3479d6ea1fc5fcf778c2ec46c7574b6136b93c78dab96f10fc5305",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\application\\acceptance-plan.md"
+  },
+  {
+    "path": "application/registration.md",
+    "before_sha256": "ed71291e1ed2785d70617b5bd24c26ea44a52d34dce41c17bbb8bab5518481bf",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\application\\registration.md"
+  },
+  {
+    "path": "application/SUBMIT.md",
+    "before_sha256": "ee902d09469384e8ebf20425a7cc61afd3fab7903a8ee6d238dadc03bf29d4fb",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\application\\SUBMIT.md"
+  },
+  {
+    "path": "research/source-register.json",
+    "before_sha256": "24402ec880bc09df71e64f77d61d4c94376e556f3b61c86b9b44a65afba44489",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\research\\source-register.json"
+  },
+  {
+    "path": "checkpoint.json",
+    "before_sha256": "d421e031907d0bbe008e8ee23cf2473e5c92d6f4cd75a7c6f658e500c397bd3c",
+    "snapshot": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\documentation-refresh-20261211-052729-958653\\checkpoint.json"
+  }
+]

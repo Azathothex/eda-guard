@@ -1,0 +1,21 @@
+usage: eda-guard [-h] --baseline BASELINE --candidate CANDIDATE --contract
+                 CONTRACT [--baseline-contract BASELINE_CONTRACT] --identity
+                 IDENTITY [--authorization AUTHORIZATION] [--output OUTPUT]
+                 [--pretty]
+
+Replay the eda_guard exported-netlist preflight gate
+
+options:
+  -h, --help            show this help message and exit
+  --baseline BASELINE   baseline Protel netlist
+  --candidate CANDIDATE
+                        candidate Protel netlist
+  --contract CONTRACT   DividerContract JSON
+  --baseline-contract BASELINE_CONTRACT
+                        prior baseline DividerContract JSON; defaults to
+                        --contract
+  --identity IDENTITY   explicit identity-pair JSON
+  --authorization AUTHORIZATION
+                        exact ECO authorization JSON
+  --output OUTPUT       write report JSON here; otherwise print it
+  --pretty              indent report JSON

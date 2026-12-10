@@ -1,0 +1,13 @@
+{
+  "schema": "eda_guard.demo-export/v1",
+  "status": "FAIL",
+  "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054339-950972",
+  "runner_sha256": "1c04c3a0ede3d82b436a2cc3b1b7409bc4b1418fe9b4c0358bf53b917b5a3f9e",
+  "mode": "Real CLI record playback; no desktop recording or physical measurement",
+  "started_at": "2026-12-10T21:43:40.721357+00:00",
+  "error": {
+    "type": "ValueError",
+    "message": "Text would be cropped: '字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据' at (96, 988, 832, 1015)"
+  },
+  "ended_at": "2026-12-10T21:43:41.715664+00:00"
+}

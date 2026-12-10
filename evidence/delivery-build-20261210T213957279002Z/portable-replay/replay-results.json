@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "CG-001": {
+      "exit_status": 0,
+      "expected_exit": 0,
+      "matches_expected": true,
+      "report_sha256": "9d4f4f43bb6da2f23f5cfae57b11a12797ab5f2c6376bad61c7dde8d646d168b"
+    },
+    "CG-002": {
+      "exit_status": 2,
+      "expected_exit": 2,
+      "matches_expected": true,
+      "report_sha256": "76a658a9f46fe775d8ffef4b28f909d131cae72497b9c45fb3c4b6575aba5aab"
+    },
+    "CG-003-CLEAN": {
+      "exit_status": 0,
+      "expected_exit": 0,
+      "matches_expected": true,
+      "report_sha256": "5e9b9c7972f956392c85f080ac57fa53e131f2fc3ba1b905a1ba754ad4800bec"
+    },
+    "CG-003-MISWIRE": {
+      "exit_status": 2,
+      "expected_exit": 2,
+      "matches_expected": true,
+      "report_sha256": "1740aa2e972af5305eb740c9e784edcd59349d668ebcf56b9a029ed21e5be4ad"
+    },
+    "ROLLBACK": {
+      "exit_status": 0,
+      "expected_exit": 0,
+      "matches_expected": true,
+      "report_sha256": "875bbe6de33fc306f4b82c9529524c74e089061ebefb2b9fcb5490144a74ca96"
+    }
+  },
+  "installed_acceptance_exit": 0,
+  "worker_sha256": "2cc5027e0ede5135b97ee44f8bc8c0001ea800365ac9862324c1e1f950ee6eb2"
+}

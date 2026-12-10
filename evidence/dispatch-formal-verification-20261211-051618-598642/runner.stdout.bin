@@ -1,0 +1,18 @@
+{"event": "reused_native_export", "label": "BASELINE"}
+{"event": "reused_native_export", "label": "MATERIAL_REFERENCE"}
+{"label": "doctor", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\doctor.command.json"}
+{"label": "CLEAN-REPLACE-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CLEAN-REPLACE-open.command.json"}
+{"label": "CLEAN-REPLACE-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CLEAN-REPLACE-select.command.json"}
+{"label": "CLEAN-REPLACE-mutate", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CLEAN-REPLACE-mutate.command.json"}
+{"label": "CLEAN-REPLACE-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CLEAN-REPLACE-close.command.json"}
+{"label": "AUTHORIZED_ECO-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO-open.command.json"}
+{"label": "AUTHORIZED_ECO-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO-select.command.json"}
+{"label": "AUTHORIZED_ECO-export", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO-export.command.json"}
+{"label": "AUTHORIZED_ECO-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\AUTHORIZED_ECO-close.command.json"}
+{"label": "CG-002-gate", "exit_status": 2, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-002-gate.command.json"}
+{"label": "CG-003-CLEAN-gate", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\CG-003-CLEAN-gate.command.json"}
+{"label": "MISWIRE-BRIDGE-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\MISWIRE-BRIDGE-open.command.json"}
+{"label": "MISWIRE-BRIDGE-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\MISWIRE-BRIDGE-select.command.json"}
+{"label": "MISWIRE-BRIDGE-mutate", "exit_status": 1, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\MISWIRE-BRIDGE-mutate.command.json"}
+{"label": "MISWIRE-BRIDGE-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\MISWIRE-BRIDGE-close.command.json"}
+{"event": "formal_stage_result", "stage": "verify", "status": "INCOMPLETE", "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332"}

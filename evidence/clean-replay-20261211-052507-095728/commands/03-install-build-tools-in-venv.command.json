@@ -1,0 +1,31 @@
+{
+  "event": "command_execution",
+  "label": "install-build-tools-in-venv",
+  "argv": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "-m",
+    "pip",
+    "--isolated",
+    "--disable-pip-version-check",
+    "install",
+    "--only-binary=:all:",
+    "--no-cache-dir",
+    "setuptools>=68",
+    "wheel"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "started_at": "2026-12-10T21:25:34.897919+00:00",
+  "exit_status": 0,
+  "wall_seconds": 16.329015200004505,
+  "stdout": "Collecting setuptools>=68\r\n  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)\r\nCollecting wheel\r\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\r\nCollecting packaging>=24.0 (from wheel)\r\n  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\r\nDownloading setuptools-84.2.1-py3-none-any.whl (876 kB)\r\n   ---------------------------------------- 876.3/876.3 kB 4.4 MB/s eta 0:00:00\r\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\r\nDownloading packaging-26.4-py3-none-any.whl (140 kB)\r\nInstalling collected packages: setuptools, packaging, wheel\r\nSuccessfully installed packaging-26.4 setuptools-84.2.1 wheel-0.48.0\r\n",
+  "stdout_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stdout_sha256": "343657235ec7b5591064c03af8d8887d29d3d4262eb4d299224752666514fdff",
+  "stdout_raw": "commands\\03-install-build-tools-in-venv.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands\\03-install-build-tools-in-venv.stderr.bin"
+}

@@ -1,0 +1,27 @@
+{
+  "event": "command_execution",
+  "label": "search",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "4b125ee3-c1d9-4f5c-b9cf-e1d0ed9d8aa1",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "return await eda.lib_Device.search(__CLI__.args.keyword);",
+    "--timeout",
+    "70000",
+    "--args",
+    "{\"keyword\": \"0603WAF1001T5E\"}"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:52:49.126706+00:00",
+  "exit_status": 1,
+  "stdout": "\r\n{\"ok\":false,\"error\":{\"code\":\"EXECUTION_ERROR\",\"message\":\"TypeError: Cannot read properties of undefined (reading 'type')\"}}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "EXECUTION_ERROR: TypeError: Cannot read properties of undefined (reading 'type')\n",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "9cc3b34199d02d8e2d2f8615ba83e734f190eecdbe27a49db1dab3c233c5eceb",
+  "stderr_sha256": "0ee97f4e61e936c2c648886d99686161164d6405b29b7730221b89739438fe53"
+}

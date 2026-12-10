@@ -1,0 +1,27 @@
+{
+  "eda_guard\\gate.py": {
+    "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\eda_guard\\gate.py",
+    "preserved_copy": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\before\\eda_guard\\gate.py",
+    "sha256": "296e52c3e7f812b8ab72a6f25c7ab1d363d740d7ab829b86a2c92da3d5e22fd1"
+  },
+  "eda_guard\\cli.py": {
+    "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\eda_guard\\cli.py",
+    "preserved_copy": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\before\\eda_guard\\cli.py",
+    "sha256": "7b1d3ccb50674e8a862cb5c18443e655e9fbd2e05c8585d7dfbf7b8c06043b55"
+  },
+  "tests\\test_gate.py": {
+    "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests\\test_gate.py",
+    "preserved_copy": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\before\\tests\\test_gate.py",
+    "sha256": "cad6003b9b237d58719b88d8ad3b6d14af2f583f76a7ce5b09ef5045f57d5e7f"
+  },
+  "tests\\test_cli.py": {
+    "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests\\test_cli.py",
+    "preserved_copy": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\before\\tests\\test_cli.py",
+    "sha256": "5c483d136155cee3f373b16f0c0d633db09b30d5c807ef7d458bdb9c4275bd38"
+  },
+  "README.md": {
+    "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\README.md",
+    "preserved_copy": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\before\\README.md",
+    "sha256": "7d724b3248f6dba7e8cdafe00c74173a048ea2a73a33fb62b620e6e95b4933ea"
+  }
+}

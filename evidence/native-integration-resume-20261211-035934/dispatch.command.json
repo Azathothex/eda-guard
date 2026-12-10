@@ -1,0 +1,14 @@
+{
+  "event": "command_execution",
+  "phase": "completed",
+  "command": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\05_native_export_integration.py",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-035934"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "checkpoint": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\checkpoint.json",
+  "run_id": "20261211-035934",
+  "exit_status": 1
+}

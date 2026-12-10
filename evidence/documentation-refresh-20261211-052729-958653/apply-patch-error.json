@@ -1,0 +1,6 @@
+{
+  "tool": "apply_patch",
+  "exit_status": null,
+  "error": "invalid patch: multiple operations target README.md",
+  "correction": "Write UTF-8 documents with Python after preserving the original byte snapshots."
+}

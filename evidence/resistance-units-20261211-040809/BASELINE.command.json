@@ -1,0 +1,16 @@
+{
+  "event": "command_execution",
+  "label": "BASELINE_UNIT_PARSE",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-c",
+    "import runpy,sys; sys.stdout.reconfigure(encoding=\"utf-8\"); sys.path.insert(0,sys.argv[1]); runpy.run_path(sys.argv[2],run_name=\"__main__\")",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\resistance-units-20261211-040809\\probe.py"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "exit_status": 0,
+  "stdout": "{\"input\": \"10000ohm\", \"ohm\": \"10.000\"}\r\n{\"input\": \"10000Ohm\", \"ohm\": \"10.000\"}\r\n{\"input\": \"10kohm\", \"ohm\": \"10000\"}\r\n{\"input\": \"10kOHM\", \"ohm\": \"10000000\"}\r\n{\"input\": \"10MOhm\", \"ohm\": \"0.010\"}\r\n{\"input\": \"10mohm\", \"ohm\": \"0.010\"}\r\n{\"input\": \"10000Ω\", \"ohm\": \"10000\"}\r\n{\"input\": \"10mΩ\", \"ohm\": \"0.010\"}\r\n{\"input\": \"10MΩ\", \"ohm\": \"10000000\"}\r\n",
+  "stderr": "",
+  "source_sha256": "576531018e9247de6df544ad35735aba729d50f845cd1aa2723753b488ac52d0"
+}

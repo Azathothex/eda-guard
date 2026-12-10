@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\Apps\codex++\projects\eda-proof-preflight\scripts\run_exercise_transaction.py", line 246, in <module>
+    main()
+  File "D:\Apps\codex++\projects\eda-proof-preflight\scripts\run_exercise_transaction.py", line 196, in main
+    path = export_native(label, EXERCISE / label.lower(), info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\codex++\projects\eda-proof-preflight\scripts\run_exercise_transaction.py", line 93, in export_native
+    exported = invoke(f"tx-{label}-export", (ROOT / "scripts/03_export_exercise.js").read_text(encoding="utf-8"),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\codex++\projects\eda-proof-preflight\scripts\cli_probe.py", line 70, in invoke
+    return command(label, argv, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\codex++\projects\eda-proof-preflight\scripts\cli_probe.py", line 54, in command
+    raise RuntimeError(f"{label}: CLI process failed; see {path}")
+RuntimeError: tx-BASELINE-export: CLI process failed; see D:\Apps\codex++\projects\eda-proof-preflight\evidence\commands\tx-BASELINE-export.json

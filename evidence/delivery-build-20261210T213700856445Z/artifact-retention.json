@@ -1,0 +1,11 @@
+{
+  "schema": "eda_guard.failed-delivery-retention/v1",
+  "observed_status": "FAIL",
+  "observed_failed_command_exit": 1,
+  "directory_before": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0",
+  "directory_after": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0-failed-20261210T213700856445Z",
+  "zip_before": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0.zip",
+  "zip_after": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0-failed-20261210T213700856445Z.zip",
+  "zip_sha256": "a05b020b1fdf0f5583201d5ff0884d5ebbb196853130ae55f624d417efa76c34",
+  "manifest_sha256": "50158172fab9d6bf98635b932d2c6e74ba61986d052405b3d66c5bc6a247195d"
+}

@@ -1,0 +1,159 @@
+{
+  "schema": "eda_guard.library-import-mapping-evidence/v1",
+  "captured_at_utc": "2026-12-10T21:11:27.059689+00:00",
+  "scope": "Read-only installed vendor implementation inspection and previously observed command evidence. No EDA call, code change, deeper import-service assertion, or physical measurement.",
+  "installed_implementation": {
+    "path": "F:\\嘉立创\\lceda-pro\\resources\\app\\assets\\pro-api\\0.3.53.61b2011d\\api.js",
+    "sha256": "aeb77a1d748c2edfbcce7ec01cdb3b2a052ea764995dcb11c4e6d8fa62ccf25b",
+    "encoding": "utf-8",
+    "offset_unit": "Unicode character, zero-based",
+    "fragments": [
+      {
+        "label": "component_create_rpc_and_result_reassignment",
+        "character_offset_zero_based": 1570113,
+        "line_one_based": 39,
+        "literal_text": "let t=await T.extensionApiMessageBus2.rpcCall(\"extensionApi.SCH_PrimitiveComponent3.create\",{componentUuid:(d=this.component)==null?void 0:d.uuid,libraryPath:(f=this.component)==null?void 0:f.libraryUuid,symbol:{...this.symbol},x:this.x,y:-this.y,subLibraryId:this.subPartName,rotation:-this.rotation,mirror:this.mirror,addIntoBom:this.addIntoBom,addIntoPcb:this.addIntoPcb,name:this.net}),{component:i,symbol:n,footprint:r,designator:s,name:a,uniqueId:o,manufacturer:l,manufacturerId:u,supplier:c,supplierId:p,otherProperty:h}=await G3(t);return this.primitiveId=t.id,this.component={uuid:i.uuid,name:i.name,libraryUuid:((y=this.component)==null?void 0:y.libraryUuid)||i.libraryUuid},this.symbol=n,this.footprint=r,this.designator=s,this.name=a,this.uniqueId=o,this.manufacturer=l,this.manufacturerId=u,this.supplier=c,this.supplierId=p,this.otherProperty=h,!this.subPartName&&(this.subPartName=t.partId),this}"
+      },
+      {
+        "label": "G3_component_uuid_comes_from_local_Device_attribute",
+        "character_offset_zero_based": 1556515,
+        "line_one_based": 39,
+        "literal_text": "case\"Device\":{n.uuid=I.value;break}"
+      },
+      {
+        "label": "G3_project_device_lookup_and_source_library",
+        "character_offset_zero_based": 1557231,
+        "line_one_based": 39,
+        "literal_text": "{message:E}=await T.messageBus.rpcCall(\"/PrjDB/device/getData\",[n==null?void 0:n.uuid]);return y&&s&&(s.libraryUuid=((_=y.source)==null?void 0:_.split(\"|\")[1])||\"\",s.name=y.display_title||y.title||\"\"),b&&a&&(a.libraryUuid=((S=b.source)==null?void 0:S.split(\"|\")[1])||\"\",a.name=b.display_title||b.title||\"\"),E&&n&&(n.libraryUuid=((x=E.source)==null?void 0:x.split(\"|\")[1])||\"\",n.name=E.display_title||E.title||\"\"),{component:n,addIntoBom:i,addIntoPcb:r,symbol:s,footprint:a,designator:o,name:l,uniqueId:u,manufacturer:c,manufacturerId:p,supplier:h,supplierId:d,otherProperty:f}}"
+      },
+      {
+        "label": "source_separator",
+        "character_offset_zero_based": 980950,
+        "line_one_based": 35,
+        "literal_text": "Yp=\"|\","
+      },
+      {
+        "label": "source_builder_uuid_and_path",
+        "character_offset_zero_based": 982977,
+        "line_one_based": 35,
+        "literal_text": "function qO(e){let{uuid:t,path:i}=e;return t?t+(i?`${Yp}${i}`:\"\"):void 0}"
+      }
+    ]
+  },
+  "observed_command": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050700-609436\\REFERENCE-REPLACE-mutate.command.json",
+    "sha256": "4e8bb2f2bcbf12ef0b5dbb27fbb6dc9ed1b23dd3ee988cc5bcf65d8be9541355",
+    "event": "command_execution",
+    "label": "REFERENCE-REPLACE-mutate",
+    "started_at": "2026-12-10T21:07:32.749859+00:00",
+    "exit_status": 1,
+    "stdout_sha256": "49a249bd5ee1fd7857c76fb1229d82a11bf36f63f5fb9e850a69431b8ac92ece",
+    "stderr_sha256": "d42b0bceca3f60ed2e6065306492f9ded2877d21ddb68baf8293c8649bfff301"
+  },
+  "selected_source_detail": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\device-search\\20261211-045401-196590\\device-detail.json",
+    "sha256": "a08e1d5d03b6445f36d21b9b69d86eecbab52f0f9ac6c109f016e976542e516c",
+    "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF1001T5E"
+  },
+  "observed_mapping": {
+    "device": {
+      "source_uuid": "18db11499a04403ba8c98e2f7a687fbc",
+      "project_device_uuid": "8a63e4bdf973d35f",
+      "source_library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "returned_library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "returned_name": "0603WAF1001T5E"
+    },
+    "symbol": {
+      "source_uuid": "25bf754adc304483add0d0d9357319e3",
+      "project_symbol_uuid": "4b904807e9c24b4b",
+      "returned_library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "returned_name": "0603WAF1001T5E"
+    },
+    "footprint": {
+      "source_uuid": "50b4943912284dab97752312e589e9e2",
+      "project_footprint_uuid": "9f14c634344c21c5",
+      "returned_library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "returned_name": "R0603"
+    },
+    "matching_declarations": {
+      "manufacturer_part": "0603WAF1001T5E",
+      "supplier_part": "C21190",
+      "value": "1kΩ",
+      "footprint_name": "R0603"
+    },
+    "created_state": {
+      "id": "ffb3127287f3829a",
+      "type": "part",
+      "ref": "R?",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "8a63e4bdf973d35f",
+        "name": "0603WAF1001T5E"
+      },
+      "symbol": {
+        "uuid": "4b904807e9c24b4b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF1001T5E"
+      },
+      "footprint": {
+        "uuid": "9f14c634344c21c5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      },
+      "x": 400,
+      "y": 510,
+      "rotation": 90,
+      "mirror": false,
+      "subPartName": "0603WAF1001T5E.1",
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "name": "={Value}",
+      "uniqueId": "",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "manufacturerId": "0603WAF1001T5E",
+      "supplier": "LCSC",
+      "supplierId": "C21190",
+      "properties": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+        "Type": "厚膜电阻",
+        "Value": "1kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "100mW",
+        "Voltage-Supply(Max)": "75V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+      },
+      "pins": [
+        {
+          "n": "1",
+          "x": 400,
+          "y": 490
+        },
+        {
+          "n": "2",
+          "x": 400,
+          "y": 530
+        }
+      ]
+    },
+    "cleanup": {
+      "oldDeleted": false,
+      "newComponentRemoved": true,
+      "originalStillPresent": true,
+      "wiresRestored": true
+    }
+  },
+  "interpretation": [
+    "The create RPC receives componentUuid and libraryPath from the selected source device; the wrapper then assigns component.uuid from G3 of the created native component.",
+    "G3 reads component.uuid from the native Device attribute, then reads that UUID in /PrjDB/device/getData; it derives libraryUuid from the project device record source.split(\"|\")[1].",
+    "The observed returned UUID differs from the selected source UUID while the source library, MPN, supplier SKU, value, and footprint name agree. The two UUID namespaces therefore cannot be required to be equal for this observed import.",
+    "The project device record source value itself was not queried in this inspection; only its exact implementation access path and builder are recorded."
+  ]
+}

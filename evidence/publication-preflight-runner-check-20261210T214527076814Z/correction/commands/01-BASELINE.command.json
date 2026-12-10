@@ -1,0 +1,28 @@
+{
+  "event": "command_execution",
+  "label": "BASELINE",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "-c",
+    "import ast,json,sys\nfrom pathlib import Path\ntree=ast.parse(Path(sys.argv[1]).read_text(encoding=\"utf-8\"))\nfallback=next(ast.literal_eval(n.value.args[0]) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id==\"KNOWN_WINDOWS_GIT\" for t in n.targets))\nfunction=next(n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name==\"inspect_git\")\nbase=next(n.value for n in function.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id==\"base\" for t in n.targets))\nprint(json.dumps({\"KNOWN_WINDOWS_GIT\":fallback,\"git_global_no_optional_locks\":any(isinstance(x,ast.Constant) and x.value==\"--no-optional-locks\" for x in base.elts)},sort_keys=True))\n",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\BASELINE.py"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction",
+  "started_at": "2026-12-10T21:48:22.188600+00:00",
+  "shell": false,
+  "launch_succeeded": true,
+  "exit_status": 0,
+  "wall_seconds": 2.005522100000235,
+  "ended_at": "2026-12-10T21:48:24.199438+00:00",
+  "stdout": "{\"KNOWN_WINDOWS_GIT\": \"D:\\\\Apps\\\\Gitee\\\\Git\\\\cmd\\\\git.exe\", \"git_global_no_optional_locks\": false}\r\n",
+  "stdout_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stdout_sha256": "97270345d1b1487437c4bef7977c9f7c221945d14fea626ce559670ff1d61a0c",
+  "stdout_raw": "commands/01-BASELINE.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands/01-BASELINE.stderr.bin"
+}

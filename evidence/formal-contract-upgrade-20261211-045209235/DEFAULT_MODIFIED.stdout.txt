@@ -1,0 +1,153 @@
+{
+  "authorized_changes": [
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Name",
+      "from_net_members": [],
+      "from_value": "10kΩ",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Value",
+      "from_net_members": [],
+      "from_value": "10kΩ",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ"
+    }
+  ],
+  "baseline_rules": {
+    "findings": [
+      {
+        "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+        "message": "Nominal output 1.65 V is outside [0.29, 0.31] V."
+      },
+      {
+        "code": "WORST_CASE_OUT_OF_RANGE",
+        "message": "Worst-case output [1.6335, 1.6665] V is outside [0.29, 0.31] V."
+      }
+    ],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N1": [
+        "R2-1",
+        "R1-2"
+      ],
+      "GND": [
+        "J1-2",
+        "R2-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1.0E+4",
+    "status": "REJECT",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "candidate_rules": {
+    "findings": [],
+    "nominal_output_v": "0.3",
+    "observed_topology": {
+      "$1N1": [
+        "R2-1",
+        "R1-2"
+      ],
+      "GND": [
+        "J1-2",
+        "R2-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1E+3",
+    "status": "PASS",
+    "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+    "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+  },
+  "comparison": {
+    "changes": [
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Name",
+        "from_net_members": [],
+        "from_value": "10kΩ",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Value",
+        "from_net_members": [],
+        "from_value": "10kΩ",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ"
+      }
+    ],
+    "identity_basis": "explicit",
+    "unmatched_baseline": [],
+    "unmatched_candidate": []
+  },
+  "contracts": {
+    "baseline": {
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\candidate-contract.json",
+      "sha256": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe"
+    },
+    "candidate": {
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\candidate-contract.json",
+      "sha256": "c8d077e68db74a1ec4864b681f5759df400624309f555fcedfa91dfb11ed8afe"
+    }
+  },
+  "exit_code": 3,
+  "findings": [
+    {
+      "code": "BASELINE_NOT_ACCEPTED",
+      "message": "Baseline contract evaluation is REJECT."
+    },
+    {
+      "code": "BASELINE_NOMINAL_OUTPUT_OUT_OF_RANGE",
+      "message": "Nominal output 1.65 V is outside [0.29, 0.31] V."
+    },
+    {
+      "code": "BASELINE_WORST_CASE_OUT_OF_RANGE",
+      "message": "Worst-case output [1.6335, 1.6665] V is outside [0.29, 0.31] V."
+    }
+  ],
+  "schema": "eda_guard.report/v1",
+  "scope": {
+    "native_eda_checks": false,
+    "physical_measurement": false,
+    "release_signoff": false,
+    "spice": false
+  },
+  "sources": {
+    "baseline": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider.net",
+      "sha256": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133"
+    },
+    "candidate": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider.net",
+      "sha256": "d351b05c45b07dea897151470c1a7d14513937d4bb2196accc008b24ae86d1d8"
+    }
+  },
+  "status": "BLOCKED",
+  "unauthorized_changes": [],
+  "unused_authorizations": []
+}

@@ -1,0 +1,10 @@
+{
+  "authorizations": [
+    {
+      "component": "R2",
+      "field": "Value",
+      "from_value": "10kΩ",
+      "to_value": "1kΩ"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "authorized_changes": [
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "pin.1.net",
+      "from_net_members": [
+        "R1-2",
+        "R2-1"
+      ],
+      "from_value": "$1N2",
+      "kind": "pin_net_change",
+      "to_net_members": [
+        "J1-2",
+        "R2-1",
+        "R2-2"
+      ],
+      "to_value": "GND"
+    }
+  ],
+  "baseline_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N2": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "J1-2",
+        "R2-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "10000",
+    "r2_ohm": "10000",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "candidate_rules": {
+    "findings": [
+      {
+        "code": "TOPOLOGY_MISMATCH",
+        "message": "Observed endpoint partition differs from contract; observed=[['J1-1', 'R1-1'], ['J1-2', 'R2-1', 'R2-2'], ['R1-2']]; expected=[['J1-1', 'R1-1'], ['J1-2', 'R2-2'], ['R1-2', 'R2-1']]. Network labels are intentionally ignored."
+      }
+    ],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N2": [
+        "R1-2"
+      ],
+      "GND": [
+        "J1-2",
+        "R2-2",
+        "R2-1"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "10000",
+    "r2_ohm": "10000",
+    "status": "REJECT",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "comparison": {
+    "changes": [
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "pin.1.net",
+        "from_net_members": [
+          "R1-2",
+          "R2-1"
+        ],
+        "from_value": "$1N2",
+        "kind": "pin_net_change",
+        "to_net_members": [
+          "J1-2",
+          "R2-1",
+          "R2-2"
+        ],
+        "to_value": "GND"
+      }
+    ],
+    "identity_basis": "explicit",
+    "unmatched_baseline": [],
+    "unmatched_candidate": []
+  },
+  "exit_code": 2,
+  "findings": [
+    {
+      "code": "TOPOLOGY_MISMATCH",
+      "message": "Observed endpoint partition differs from contract; observed=[['J1-1', 'R1-1'], ['J1-2', 'R2-1', 'R2-2'], ['R1-2']]; expected=[['J1-1', 'R1-1'], ['J1-2', 'R2-2'], ['R1-2', 'R2-1']]. Network labels are intentionally ignored."
+    }
+  ],
+  "schema": "eda_guard.report/v1",
+  "scope": {
+    "native_eda_checks": false,
+    "physical_measurement": false,
+    "release_signoff": false,
+    "spice": false
+  },
+  "sources": {
+    "baseline": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\baseline-final\\divider.net",
+      "sha256": "bbbe969957f2d2d30b79a996bec60b10f3368c6f9f6815a81471acf6fe889b2f"
+    },
+    "candidate": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\synthetic-cases\\synthetic-r2-pin-move.net",
+      "sha256": "f9a3a580f9a1b5d9462eb4f99b36bf464f0e83b08ca2c7da2a21568c6a48dc29"
+    }
+  },
+  "status": "REJECT",
+  "unauthorized_changes": [],
+  "unused_authorizations": []
+}

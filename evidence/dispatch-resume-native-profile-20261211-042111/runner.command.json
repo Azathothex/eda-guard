@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "label": "runner",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\06_resume_native_export_integration.py",
+    "--run",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:21:11.881328+00:00",
+  "exit_status": 0,
+  "stdout": "{\"label\": \"doctor\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-042116-594658\\\\doctor.command.json\"}\r\n{\"event\": \"reused_verified_case\", \"case\": \"BASELINE\", \"status\": \"PASS\", \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\BASELINE\\\\gate.report.json\"}\r\n{\"event\": \"recovered_verified_native_export\", \"case\": \"MODIFIED\", \"status\": \"REJECT\", \"report\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\\\\MODIFIED\\\\gate.report.json\"}\r\n{\"label\": \"ROLLBACK-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-042116-594658\\\\ROLLBACK-open.command.json\"}\r\n{\"label\": \"ROLLBACK-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-042116-594658\\\\ROLLBACK-select.command.json\"}\r\n{\"label\": \"ROLLBACK-export\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-042116-594658\\\\ROLLBACK-export.command.json\"}\r\n{\"label\": \"ROLLBACK-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-042116-594658\\\\ROLLBACK-close.command.json\"}\r\n{\"label\": \"ROLLBACK-gate\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-042116-594658\\\\ROLLBACK-gate.command.json\"}\r\n{\"case\": \"ROLLBACK\", \"status\": \"PASS\", \"nominal_output_v\": \"1.65\"}\r\n{\"status\": \"PASS\", \"run\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\", \"attempt\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-042116-594658\"}\r\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "f051fee796fcfe9c52b32ecb5eb17798bed36885950ce81c3d2eee5695586db2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

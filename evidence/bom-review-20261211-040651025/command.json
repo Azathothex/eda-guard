@@ -1,0 +1,35 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_bom.py",
+    "-v"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-11T04:06:54.037242+08:00",
+  "exit_status": 1,
+  "stdout": "",
+  "stderr": "test_ambiguous_header_or_ragged_row_is_blocked_by_the_strict_parser (test_bom.BomConsistencyTests.test_ambiguous_header_or_ragged_row_is_blocked_by_the_strict_parser) ... ok\r\ntest_blank_connector_value_is_valid_and_mpn_is_not_confused_with_parttype (test_bom.BomConsistencyTests.test_blank_connector_value_is_valid_and_mpn_is_not_confused_with_parttype) ... ok\r\ntest_bom_value_or_identity_disagrees_with_the_matching_netlist (test_bom.BomConsistencyTests.test_bom_value_or_identity_disagrees_with_the_matching_netlist) ... ok\r\ntest_conflicting_baseline_cannot_mint_its_own_material_constraint (test_bom.BomConsistencyTests.test_conflicting_baseline_cannot_mint_its_own_material_constraint) ... ok\r\ntest_duplicate_ref_is_rejected_both_within_a_row_and_across_rows (test_bom.BomConsistencyTests.test_duplicate_ref_is_rejected_both_within_a_row_and_across_rows) ... ok\r\ntest_missing_declaration_or_undeclared_new_part_is_blocked (test_bom.BomConsistencyTests.test_missing_declaration_or_undeclared_new_part_is_blocked) ... ok\r\ntest_missing_mpn_column_or_empty_mpn_and_bad_quantity_do_not_pass (test_bom.BomConsistencyTests.test_missing_mpn_column_or_empty_mpn_and_bad_quantity_do_not_pass) ... ok\r\ntest_missing_or_extra_ref_is_rejected_even_with_valid_row_quantities (test_bom.BomConsistencyTests.test_missing_or_extra_ref_is_rejected_even_with_valid_row_quantities) ... ok\r\ntest_provenance_binds_exact_inputs_and_utf8_bom_is_accepted (test_bom.BomConsistencyTests.test_provenance_binds_exact_inputs_and_utf8_bom_is_accepted) ... ok\r\ntest_real_baseline_and_rollback_match_the_baseline_declaration (test_bom.BomConsistencyTests.test_real_baseline_and_rollback_match_the_baseline_declaration) ... ok\r\ntest_real_modified_value_only_fault_is_rejected_despite_cross_export_agreement (test_bom.BomConsistencyTests.test_real_modified_value_only_fault_is_rejected_despite_cross_export_agreement) ... ok\r\ntest_row_quantity_must_equal_the_explicit_number_of_refs (test_bom.BomConsistencyTests.test_row_quantity_must_equal_the_explicit_number_of_refs) ... ok\r\ntest_split_rows_and_reordering_preserve_meaning_and_allow_equivalent_resistance_units (test_bom.BomConsistencyTests.test_split_rows_and_reordering_preserve_meaning_and_allow_equivalent_resistance_units) ... FAIL\r\n\r\n======================================================================\r\nFAIL: test_split_rows_and_reordering_preserve_meaning_and_allow_equivalent_resistance_units (test_bom.BomConsistencyTests.test_split_rows_and_reordering_preserve_meaning_and_allow_equivalent_resistance_units)\r\n----------------------------------------------------------------------\r\nTraceback (most recent call last):\r\n  File \"D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests\\test_bom.py\", line 93, in test_split_rows_and_reordering_preserve_meaning_and_allow_equivalent_resistance_units\r\n    self.assertEqual(result.status, \"PASS\", result.findings)\r\nAssertionError: 'REJECT' != 'PASS'\r\n- REJECT\r\n+ PASS\r\n : (BomFinding(code='EXPORT_VALUE_MISMATCH', message='BOM and netlist resistor Value disagree', status='REJECT', designator='R1', source_line=4), BomFinding(code='MATERIAL_VALUE_CONFLICT', message=\"Value conflicts with 基线声明约束 10000 ohm for ('UNI-ROYAL(厚声)', '0603WAF1002T5E', 'LCSC', 'C25804')\", status='REJECT', designator='R1', source_line=4), BomFinding(code='EXPORT_VALUE_MISMATCH', message='BOM and netlist resistor Value disagree', status='REJECT', designator='R2', source_line=2), BomFinding(code='MATERIAL_VALUE_CONFLICT', message=\"Value conflicts with 基线声明约束 10000 ohm for ('UNI-ROYAL(厚声)', '0603WAF1002T5E', 'LCSC', 'C25804')\", status='REJECT', designator='R2', source_line=2))\r\n\r\n----------------------------------------------------------------------\r\nRan 13 tests in 0.083s\r\n\r\nFAILED (failures=1)\r\n",
+  "completed_at": "2026-12-11T04:06:55.568150+08:00",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\bom-review-20261211-040651025\\stdout.txt",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\bom-review-20261211-040651025\\stderr.txt",
+  "stderr_sha256": "a01091d0e463748beabf5899295bc9f0be74789b57388fb56b725ea99494d2da",
+  "input_sha256": {
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\eda_guard\\bom.py": "46428483f1478cd004aa90c91a3348f08e0fcfcd2f9be9d10305016bc88569d4",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests\\test_bom.py": "d5102bb93889b5332dfbbbcf0ceb0bae11b63934ea938a4df43e0584ec0e2e4d",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider-bom.csv": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider.net": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider-bom.csv": "d3dbd30ae4a6521dcfbef32dd9758511fff6707691c87f1800f129117d5eb1f4",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider.net": "d351b05c45b07dea897151470c1a7d14513937d4bb2196accc008b24ae86d1d8",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK\\divider-bom.csv": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK\\divider.net": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133"
+  }
+}

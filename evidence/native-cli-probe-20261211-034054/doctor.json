@@ -1,0 +1,12 @@
+{
+  "event": "command_execution",
+  "label": "doctor",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doctor"
+  ],
+  "started_at": "2026-12-10T19:40:54.641581+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"endpoint\":\"JLCEDAPro56135276\",\"connected\":false,\"bridgeVersion\":null,\"versionMatch\":null,\"resultChannel\":null},\"logs\":[],\"durationMs\":1729}\n",
+  "stderr": ""
+}

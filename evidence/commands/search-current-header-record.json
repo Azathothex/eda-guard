@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "3c0376ea-0ff7-4b1a-8595-fdff6b5ff92e",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "return (await eda.lib_Device.search('C124375')).slice(0,8);",
+    "--timeout",
+    "85000"
+  ],
+  "started_at": "2026-12-08T14:41:31.364550+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":[{\"uuid\":\"413e1ee0270e47adab3cd56aebe55635\",\"libraryUuid\":\"0819f05c4eef4c71ace90d822a990e87\",\"classification\":[\"连接器\",\"排针\"],\"ordinal\":0,\"name\":\"B-2100S02P-A110\",\"symbolName\":\"210S-1*2P L=11.6MMGold-plated black\",\"symbolUuid\":\"817a2b12f1f8444aa9dd23951b703391\",\"footprintName\":\"HDR-TH_2P-P2.54-V-M-1\",\"footprintUuid\":\"f8790065914e4d75b82d300fa5733686\",\"model3DName\":\"HDR-M-2.54_1x2\",\"model3DUuid\":\"79b2e9f2d70a4d68a1b7098f27c6d4c5\",\"imageUuid\":\"https://alimg.szlcsc.com/upload/public/product/middle/20250820/D0EA3E1C99574F03BEA465FAD2A8CE53.jpg\",\"description\":\"插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;\",\"manufacturer\":\"Ckmtw(灿科盟)\",\"manufacturerId\":\"B-2100S02P-A110\",\"supplier\":\"LCSC\",\"supplierId\":\"C124375\",\"otherProperty\":{\"LCSC Part Name\":\"1x2P 间距:2.54mm 方针 直插\",\"Supplier Part\":\"C124375\",\"Manufacturer\":\"Ckmtw(灿科盟)\",\"Manufacturer Part\":\"B-2100S02P-A110\",\"Supplier Footprint\":\"插件,P=2.54mm\",\"JLCPCB Part Class\":\"Extended Part\",\"Datasheet\":\"https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html\",\"Supplier\":\"LCSC\",\"Add into BOM\":\"yes\",\"Convert to PCB\":\"yes\",\"Symbol\":\"817a2b12f1f8444aa9dd23951b703391\",\"Designator\":\"H?\",\"Footprint\":\"f8790065914e4d75b82d300fa5733686\",\"3D Model\":\"79b2e9f2d70a4d68a1b7098f27c6d4c5\",\"3D Model Title\":\"HDR-M-2.54_1x2\",\"3D Model Transform\":\"200,100,0,0,0,0,0,0,-118.11\",\"Pin Structure\":\"1x2P\",\"Pitch\":\"2.54mm\",\"Row Spacing\":\"-\",\"Circluar Pins/Square Pins\":\"方针\",\"Mounting Type\":\"直插\",\"Number of Rows\":\"单排\",\"Number of Pins\":\"2P\",\"Current Rating\":\"3A\",\"Voltage Rating (Max)\":\"250V\",\"Length of Mating Pin\":\"6mm\",\"Insulation Height\":\"2.54mm\",\"Length of End Connection Pin\":\"3mm\",\"Contact Material\":\"黄铜\",\"Contact Plating\":\"金\",\"Operating Temperature\":\"-40℃~+105℃\",\"Color\":\"黑色\",\"Name\":\"={Manufacturer Part}\",\"Description\":\"插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;\"}},{\"uuid\":\"eab4a8150b6d4918927e38d645cd50f2\",\"libraryUuid\":\"0819f05c4eef4c71ace90d822a990e87\",\"classification\":[\"连接器\",\"排针\"],\"ordinal\":1,\"name\":\"HDR-M_2.54_1x2P\",\"symbolName\":\"210S-1*2P L=11.6MMGold-plated black\",\"symbolUuid\":\"817a2b12f1f8444aa9dd23951b703391\",\"footprintName\":\"HDR-TH_2P-P2.54-V-M-1\",\"footprintUuid\":\"f8790065914e4d75b82d300fa5733686\",\"model3DName\":\"HDR-M-2.54_1x2\",\"model3DUuid\":\"79b2e9f2d70a4d68a1b7098f27c6d4c5\",\"imageUuid\":\"\",\"description\":\"\",\"supplierId\":\"C124375\",\"otherProperty\":{\"Convert to PCB\":\"yes\",\"Add into BOM\":\"yes\",\"Designator\":\"H?\",\"Supplier Part\":\"C124375\",\"Supplier Footprint\":\"插件\",\"Name\":\"\",\"Symbol\":\"817a2b12f1f8444aa9dd23951b703391\",\"Footprint\":\"f8790065914e4d75b82d300fa5733686\",\"3D Model\":\"79b2e9f2d70a4d68a1b7098f27c6d4c5\",\"3D Model Title\":\"HDR-M-2.54_1x2\",\"3D Model Transform\":\"200,100,0,0,0,0,0,0,-118.11\",\"Description\":\"\"}}],\"logs\":[],\"durationMs\":1468}\n",
+  "stderr": ""
+}

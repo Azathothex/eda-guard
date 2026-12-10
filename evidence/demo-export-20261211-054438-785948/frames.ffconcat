@@ -1,0 +1,20 @@
+ffconcat version 1.0
+file 'frames/01-purpose.png'
+duration 10
+file 'frames/02-baseline.png'
+duration 14
+file 'frames/03-real-material.png'
+duration 12
+file 'frames/04-voltage-reject.png'
+duration 14
+file 'frames/05-clean-eco.png'
+duration 14
+file 'frames/06-miswire-reject.png'
+duration 18
+file 'frames/07-rollback.png'
+duration 13
+file 'frames/08-installed-replay.png'
+duration 13
+file 'frames/09-scope.png'
+duration 12
+file 'frames/09-scope.png'

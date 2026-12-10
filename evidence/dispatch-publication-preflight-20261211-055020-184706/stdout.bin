@@ -1,0 +1,5 @@
+{"event": "command_finished", "label": "git-repository-root", "exit_status": 0, "launch_succeeded": true}
+{"event": "command_finished", "label": "git-head", "exit_status": 0, "launch_succeeded": true}
+{"event": "command_finished", "label": "git-worktree-status", "exit_status": 0, "launch_succeeded": true}
+{"event": "command_finished", "label": "github-auth-status", "exit_status": 1, "launch_succeeded": true}
+{"status": "NEEDS_GITHUB_AUTH", "runner_exit_status": 5, "summary": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-20261211-055020-184706\\summary.json"}

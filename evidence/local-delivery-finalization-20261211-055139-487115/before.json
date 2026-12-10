@@ -1,0 +1,26 @@
+{
+  "README.md": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\before\\README.md",
+    "sha256": "4c5adee133173304d152c818d34ea341aa5636ea01b640e39dc2587749c8e736"
+  },
+  "STATUS.md": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\before\\STATUS.md",
+    "sha256": "aa76f5792d6783fbd73363431dee8e83d4aae446b9d954c6296ab18d6cd723eb"
+  },
+  "application/SUBMIT.md": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\before\\application\\SUBMIT.md",
+    "sha256": "91ee940c0d98244c7e0b31c329f58ec17530e12b031bca7f4e0966bcb6ee03aa"
+  },
+  ".gitignore": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\before\\.gitignore",
+    "sha256": "e742ad941e1121243757646920cc69f558b01c22aa5e658157ce4026308d3810"
+  },
+  "checkpoint.json": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\before\\checkpoint.json",
+    "sha256": "89d186a63c834f6b4d2f0352879555da6bc2e89d4509103aaae30db56bb21786"
+  },
+  "transaction/roles.json": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\before\\transaction\\roles.json",
+    "sha256": "8a33d1842f5498be558a3a716fbb9f3d813f697bcdbc3a3bad61c0dc36c6c7d2"
+  }
+}

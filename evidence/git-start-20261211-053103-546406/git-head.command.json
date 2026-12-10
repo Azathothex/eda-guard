@@ -1,0 +1,18 @@
+{
+  "event": "command_execution",
+  "label": "git-head",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\git.exe",
+    "rev-parse",
+    "HEAD"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:31:53.162679+00:00",
+  "exit_status": 0,
+  "stdout": "bab822b4a65fb82cf1379edc69c4a9e3c2c21687\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "2f4f4deddf2731363e6b259a7171eab3278c510bf30bcd7f327585350d6cc6db",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

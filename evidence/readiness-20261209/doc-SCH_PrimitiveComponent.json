@@ -1,0 +1,15 @@
+{
+  "event": "command_execution",
+  "label": "doc-SCH_PrimitiveComponent",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "SCH_PrimitiveComponent"
+  ],
+  "started_at": "2026-12-09T14:04:38.343792+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"原理图 & 符号 / 器件图元类\",\"visibility\":\"public\",\"methods\":[{\"name\":\"setNetFlagComponentUuid_Power\",\"comment\":\"设置在扩展 API 中 Power 网络标识关联的器件 UUID\",\"visibility\":\"beta\"},{\"name\":\"setNetFlagComponentUuid_Ground\",\"comment\":\"设置在扩展 API 中 Ground 网络标识关联的器件 UUID\",\"visibility\":\"beta\"},{\"name\":\"setNetFlagComponentUuid_AnalogGround\",\"comment\":\"设置在扩展 API 中 AnalogGround 网络标识关联的器件 UUID\",\"visibility\":\"beta\"},{\"name\":\"setNetFlagComponentUuid_ProtectGround\",\"comment\":\"设置在扩展 API 中 ProtectGround 网络标识关联的器件 UUID\",\"visibility\":\"beta\"},{\"name\":\"setNetPortComponentUuid_IN\",\"comment\":\"设置在扩展 API 中 IN 网络端口关联的器件 UUID\",\"visibility\":\"beta\"},{\"name\":\"setNetPortComponentUuid_OUT\",\"comment\":\"设置在扩展 API 中 OUT 网络端口关联的器件 UUID\",\"visibility\":\"beta\"},{\"name\":\"setNetPortComponentUuid_BI\",\"comment\":\"设置在扩展 API 中 BI 网络端口关联的器件 UUID\",\"visibility\":\"beta\"},{\"name\":\"create\",\"comment\":\"创建器件\",\"visibility\":\"beta\"},{\"name\":\"createNetFlag\",\"comment\":\"创建网络标识\",\"visibility\":\"beta\"},{\"name\":\"createNetPort\",\"comment\":\"创建网络端口\",\"visibility\":\"beta\"},{\"name\":\"createShortCircuitFlag\",\"comment\":\"创建短接标识\",\"visibility\":\"beta\"},{\"name\":\"createCbbSymbol\",\"comment\":\"创建复用模块符号\",\"visibility\":\"beta\"},{\"name\":\"placeCbbSchematicPage\",\"comment\":\"放置复用模块原理图图页\",\"visibility\":\"beta\"},{\"name\":\"delete\",\"comment\":\"删除器件\",\"visibility\":\"beta\"},{\"name\":\"modify\",\"comment\":\"修改器件\",\"visibility\":\"beta\"},{\"name\":\"get\",\"comment\":\"获取器件\",\"visibility\":\"beta\"},{\"name\":\"getAllPrimitiveId\",\"comment\":\"获取所有器件的图元 ID\",\"visibility\":\"beta\"},{\"name\":\"getAll\",\"comment\":\"获取所有器件\",\"visibility\":\"beta\"},{\"name\":\"getAllPinsByPrimitiveId\",\"comment\":\"获取器件关联的所有引脚\",\"visibility\":\"beta\"},{\"name\":\"placeComponentWithMouse\",\"comment\":\"使用鼠标放置器件\",\"visibility\":\"beta\"},{\"name\":\"placeSymbolWithMouse\",\"comment\":\"使用鼠标放置符号\",\"visibility\":\"beta\"},{\"name\":\"getAllPropertyNames\",\"comment\":\"获取所有器件的所有属性名称集合\",\"visibility\":\"beta\"}],\"callPath\":\"sch_PrimitiveComponent\"},\"logs\":[],\"durationMs\":1073}\n",
+  "stderr": ""
+}

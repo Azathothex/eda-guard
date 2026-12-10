@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "prepared_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "state": "application_submitted_awaiting_official_review",
+  "submitted": true,
+  "approval_confirmed": false,
+  "form": {
+    "real_name": null,
+    "phone": null,
+    "track_type": 2,
+    "track_label": "工具生态赛道（插件 / CLI / SDK / 脚本）",
+    "project_name": "电路护航：改版电气验收工具",
+    "project_goal": "1. 场景与痛点：\n面向集成电路学生、小型硬件团队与使用AI改原理图的开发者，解决“只授权改R2阻值，却同时改错数值或误接受保护网络”难以逐页复核的问题。在ERC/DRC基础上，用用户明确给定的电气目标和改版授权，核验候选工程是否准确执行本次ECO。\n\n2. 核心功能：\nMVP限定为分压数值/容差合约、ECO授权差分及受保护网络结构指纹。以器件物理引脚与网络的关联图比较实际变更集，逐项核对允许对象和字段；仅允许R2.Value变化不等于允许R2引脚误接。分压器只在理想直流源、线性正电阻、空载和显式容差下计算。缺少数据或映射歧义时阻断，不推断所有器件额定值。跨电源域上拉列为后续扩展。检查默认只读，演示改版在副本上完成，并保留证据与哈希回滚。\n\n3. EDA接入方案：\n使用嘉立创EDA专业版桌面客户端内置CLI及官方支持的.eprj3打开/导出流程，先用lceda-pro doctor核验连接，再从真实工程取得器件、引脚、网络及参数；保留CLI版本、命令、原始输出和退出码。以真实基线/候选网表及JSON合约联合判定，不用预设结果冒充接入。物料身份变化须显式授权；仅修改显示阻值的故障注入会标明料号未替换，不能冒称完成真实器件选型。\n\n4. 预期交付与验证：\n交付开源CLI、合约格式、中文README与验收表。立项后实现至少3个正式案例：正确10k/10k分压通过；R2错误改为1k而保留原输出要求时拒绝；已授权参数ECO夹带拓扑误接时拒绝，去掉误接的干净对照通过。每例提供真实.eprj3、导出网表、命令、预期/实际结果及证据，并验证原件不变和独立副本回滚哈希。当前CLI练习不等于这3个正式案例。核心无需模型，不声明未实测厂商。立项通过后正式开发，从启动保留真实连续Git/PR；提交GitHub公开仓库与真实演示视频，README和视频简介均加入#嘉立创EDA AI生态热身赛。",
+    "model_vendors": [],
+    "agree_rules": null
+  },
+  "instructions": {
+    "identity": "real_name和phone由本人在官方报名页面填写，不虚构身份。",
+    "consent": "agree_rules为null，表示本人尚未在本材料中确认；不能据此自动提交或代勾规则同意。",
+    "track": "track_type=2是拟选方案；官方说明赛道提交后不可修改。",
+    "development_gate": "立项审核通过后正式开发；此前仅进行CLI测试和立项准备。",
+    "model_claim": "核心无需大模型；空厂商列表不代表已验证任何模型。",
+    "history": "正式项目启动时建立Git历史，并保留真实连续Commit/PR；提交时须为GitHub公开仓库。",
+    "submission": "This file is a copy of the manual registration material, not the official receipt. The participant reports that the application was submitted; no receipt or approval has been independently observed."
+  },
+  "required_topic": "#嘉立创EDA AI生态热身赛",
+  "required_topic_locations": [
+    "GitHub仓库README.md",
+    "项目演示视频发布话题或简介"
+  ],
+  "sources": [
+    "https://oshwhub.com/activities/ai-hardware-tool-ecosystem",
+    "https://oshwhub.com/article/article_lmhssouw",
+    "https://github.com/easyeda/easyeda-cli-skill"
+  ],
+  "submission_provenance": "Participant reported submission in conversation; the assistant has not observed an official receipt or application status page."
+}

@@ -1,0 +1,18 @@
+{
+  "event": "command_execution",
+  "label": "fixed-role-patch-reconstruction",
+  "argv": [
+    "E:\\Gitee\\Git\\usr\\bin\\patch.exe",
+    "--batch",
+    "--forward",
+    "-p1",
+    "-i",
+    "D:/Apps/codex++/projects/eda-proof-preflight/transaction/DIFF_FILE.patch"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\role-patch-reconstruction",
+  "exit_status": 0,
+  "stdout": "patching file P1.esch2\n",
+  "stderr": "",
+  "stdout_sha256": "8e1d66aa158cbf5d3f9a10650d851cb5a700a321e4efd2f9b266f8d8bfd4ef0e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

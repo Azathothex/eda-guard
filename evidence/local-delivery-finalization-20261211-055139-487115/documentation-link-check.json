@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "links": [
+    {
+      "source": "README.md",
+      "target": "application/ACCEPTANCE.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "application/WORK_SUBMISSION.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "application/PUBLISH.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "formal_cases/transaction-20261211-approved/REPORT.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "formal_cases/transaction-20261211-approved/status.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "evidence/clean-replay-20261211-052507-095728/summary.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "evidence/clean-replay-20261211-052507-095728/installed-acceptance.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "evidence/full-suite-formal-20261211-051643-723362/tests.command.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "transaction/roles.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "transaction/VERIFICATION.txt",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "application/acceptance-plan.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "STATUS.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "product_draft/LICENSE",
+      "exists": true
+    },
+    {
+      "source": "application/SUBMIT.md",
+      "target": "../STATUS.md",
+      "exists": true
+    },
+    {
+      "source": "application/SUBMIT.md",
+      "target": "../formal_cases/transaction-20261211-approved/REPORT.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "application/SUBMIT.md",
+      "target": "registration.md",
+      "exists": true
+    },
+    {
+      "source": "application/SUBMIT.md",
+      "target": "WORK_SUBMISSION.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "application/SUBMIT.md",
+      "target": "ACCEPTANCE.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "application/SUBMIT.md",
+      "target": "PUBLISH.md",
+      "exists": true
+    },
+    {
+      "source": "application/ACCEPTANCE.zh-CN.md",
+      "target": "../formal_cases/transaction-20261211-approved/status.json",
+      "exists": true
+    },
+    {
+      "source": "application/ACCEPTANCE.zh-CN.md",
+      "target": "../formal_cases/transaction-20261211-approved/REPORT.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "application/ACCEPTANCE.zh-CN.md",
+      "target": "../evidence/clean-replay-20261211-052507-095728/summary.json",
+      "exists": true
+    },
+    {
+      "source": "application/ACCEPTANCE.zh-CN.md",
+      "target": "../evidence/delivery-build-20261210T213957279002Z/summary.json",
+      "exists": true
+    },
+    {
+      "source": "application/ACCEPTANCE.zh-CN.md",
+      "target": "../evidence/demo-export-20261211-054438-785948/summary.json",
+      "exists": true
+    },
+    {
+      "source": "application/ACCEPTANCE.zh-CN.md",
+      "target": "../evidence/demo-main-review-20261211-054820-308192/review.json",
+      "exists": true
+    },
+    {
+      "source": "application/ACCEPTANCE.zh-CN.md",
+      "target": "PUBLISH.md",
+      "exists": true
+    },
+    {
+      "source": "application/WORK_SUBMISSION.zh-CN.md",
+      "target": "ACCEPTANCE.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "application/WORK_SUBMISSION.zh-CN.md",
+      "target": "../formal_cases/transaction-20261211-approved/REPORT.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "application/PUBLISH.md",
+      "target": "GITHUB_LOGIN.cmd",
+      "exists": true
+    }
+  ],
+  "checked": 29
+}

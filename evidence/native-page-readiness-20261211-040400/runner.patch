@@ -1,0 +1,49 @@
+--- 05_native_export_integration.original.py
++++ 05_native_export_integration.py
+@@ -31,6 +31,23 @@
+     "export": "tx-BASELINE-export-230935526143.json",
+     "close": "tx-BASELINE-close-230943176042.json",
+ }
++SELECT_PAGE_CODE = """
++await new Promise(resolve => setTimeout(resolve, 5000));
++const expected = __CLI__.args;
++const opened = await eda.dmt_Project.openProject(expected.projectUuid);
++let project = null;
++let ready = false;
++let polls = 0;
++for (; polls < 100; polls++) {
++  project = await eda.dmt_Project.getCurrentProjectInfo();
++  ready = project?.uuid === expected.projectUuid &&
++    (project?.data || []).some(board =>
++      (board.schematic?.page || []).some(page => page.uuid === expected.pageUuid));
++  if (ready) break;
++  await new Promise(resolve => setTimeout(resolve, 500));
++}
++return {opened, ready, polls, project};
++"""
+ sys.path.insert(0, str(ROOT / "product_draft"))
+ from eda_guard.native_acceptance import validate_native_gate_report  # noqa: E402
+ 
+@@ -123,13 +140,17 @@
+     session_id = opened["value"]["sessionId"]
+     try:
+         selected = execution.native(label + "-select", template(
+-            "select", session=session_id, args=json.dumps({"projectUuid": project_uuid})
++            "select", session=session_id, code=SELECT_PAGE_CODE,
++            args=json.dumps({"projectUuid": project_uuid, "pageUuid": PAGE_UUID})
+         ), timeout=90)["value"]
+-        project = selected["project"]
++        write_json(execution.output / (label + "-page-readiness.json"), selected)
++        project = selected.get("project") or {}
+         pages = [page["uuid"] for board in project.get("data", [])
+-                 for page in board.get("schematic", {}).get("page", [])]
+-        if project.get("uuid") != project_uuid or PAGE_UUID not in pages:
+-            raise RuntimeError(f"{label}: actual native project/page identity does not match requested copy")
++                 for page in (board.get("schematic") or {}).get("page", [])]
++        if selected.get("ready") is not True or project.get("uuid") != project_uuid or PAGE_UUID not in pages:
++            raise RuntimeError(f"{label}: requested copied project/page was not ready after page polling; "
++                               f"observed project={project.get('uuid')!r}, pages={pages!r}; "
++                               "see saved page-readiness evidence")
+         value = execution.native(label + "-export", template(
+             "export", session=session_id,
+             args=json.dumps({"pageUuid": PAGE_UUID, "readOnly": True, "includeImage": False})

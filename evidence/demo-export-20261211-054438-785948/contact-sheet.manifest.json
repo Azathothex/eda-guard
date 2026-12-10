@@ -1,0 +1,44 @@
+{
+  "schema": "eda_guard.contact-sheet/v1",
+  "mode": "Decoded finished-video keyframes, 3 by 3 visual review aid",
+  "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\contact-sheet.jpg",
+  "sha256": "69a8eee0f2ad2dd2a0a7c0ebeba772f884ec0763482f6cfefa8e2bc9acc62921",
+  "inputs": [
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\01-004s.jpg",
+      "sha256": "e668e27a73ff546a4bb6a74686c04e71fc5196c5e4b6036845033ad32dd2e384"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\02-017s.jpg",
+      "sha256": "6439fe48f2538150e7b47e3ca99b62cfa1fc0e74decc58bbd0aabe6e32d53f62"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\03-030s.jpg",
+      "sha256": "357601f6851fb0b4754d991e299112bffc00dc600c297bc118262d7fda73babc"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\04-043s.jpg",
+      "sha256": "e6a978e0153c1e3637e0daaef6c890d5e2a6b2c174f358090e64c14a34665a19"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\05-058s.jpg",
+      "sha256": "65456f668c569ed42620bba86a2284e009a7560629765d6f288cc23d742ed81e"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\06-072s.jpg",
+      "sha256": "d09661d674df75b4d0b29b0335d4bcaa96b1d529e12d758e11d406a0f51db52e"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\07-088s.jpg",
+      "sha256": "f87976f307e18ed1551fa8dc96d96d8593c7f3417b75048c46d107505f6943d8"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\08-101s.jpg",
+      "sha256": "c63e350c5fd307211f3f6276def680a3ee86c7f8c9bb5ec316856e292fa4f3e3"
+    },
+    {
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\09-115s.jpg",
+      "sha256": "d7d82b4c8558bf1f8e5412fce14de422db6e91eed87528dadc2ea7bf864b4182"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--headless",
+    "true",
+    "--path",
+    "C:/Users/Lenovo/OneDrive/文档/LCEDA-Pro/projects/EdaProof-CLI-Exercise-20261208/EdaProof-CLI-Exercise-20261208.eprj3"
+  ],
+  "started_at": "2026-12-08T14:52:56.242705+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"sessionId\":\"2cd71f43-144a-4f54-bccf-3b752203d246\",\"renderId\":4,\"path\":\"C:/Users/Lenovo/OneDrive/文档/LCEDA-Pro/projects/EdaProof-CLI-Exercise-20261208/EdaProof-CLI-Exercise-20261208.eprj3\",\"headless\":true},\"logs\":[],\"durationMs\":1695}\n",
+  "stderr": ""
+}

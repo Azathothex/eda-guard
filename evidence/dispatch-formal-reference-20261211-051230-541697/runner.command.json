@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "runner",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\10_formal_case_transaction.py",
+    "--transaction",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved",
+    "--stage",
+    "reference"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:12:30.542698+00:00",
+  "exit_status": 3,
+  "stdout": "{\"label\": \"doctor\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\formal_cases\\\\transaction-20261211-approved\\\\runs\\\\20261211-051231-505246\\\\doctor.command.json\"}\r\n{\"event\": \"reused_native_export\", \"label\": \"BASELINE\"}\r\n{\"label\": \"REFERENCE-REPLACE-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\formal_cases\\\\transaction-20261211-approved\\\\runs\\\\20261211-051231-505246\\\\REFERENCE-REPLACE-open.command.json\"}\r\n{\"label\": \"REFERENCE-REPLACE-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\formal_cases\\\\transaction-20261211-approved\\\\runs\\\\20261211-051231-505246\\\\REFERENCE-REPLACE-select.command.json\"}\r\n{\"label\": \"REFERENCE-REPLACE-mutate\", \"exit_status\": 1, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\formal_cases\\\\transaction-20261211-approved\\\\runs\\\\20261211-051231-505246\\\\REFERENCE-REPLACE-mutate.command.json\"}\r\n{\"label\": \"REFERENCE-REPLACE-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\formal_cases\\\\transaction-20261211-approved\\\\runs\\\\20261211-051231-505246\\\\REFERENCE-REPLACE-close.command.json\"}\r\n{\"event\": \"formal_stage_result\", \"stage\": \"reference\", \"status\": \"INCOMPLETE\", \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\formal_cases\\\\transaction-20261211-approved\\\\runs\\\\20261211-051231-505246\"}\r\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "REFERENCE-REPLACE-mutate: expected exit 0, observed 1; see evidence\r\n",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "8161bb3ef4d6b7a0ff62c7f55b14d057de2a0ad1123f9776e48039e4adccc9db",
+  "stderr_sha256": "03eebac50474887c9bc475c9b9e7d116a7a7eaa3db1197c22881f213c0f80004"
+}

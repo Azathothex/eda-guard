@@ -1,0 +1,52 @@
+{
+  "missing_constraints": {
+    "status": "BLOCKED",
+    "codes": [
+      "MATERIAL_CONSTRAINT_REQUIRED"
+    ]
+  },
+  "duplicate_material_identity": {
+    "status": "BLOCKED",
+    "codes": [
+      "MATERIAL_CONSTRAINT_AMBIGUOUS"
+    ]
+  },
+  "10000ohm": {
+    "status": "PASS",
+    "codes": [],
+    "parsed_ohm": "10000"
+  },
+  "10MOhm": {
+    "status": "REJECT",
+    "codes": [
+      "EXPORT_VALUE_MISMATCH",
+      "MATERIAL_VALUE_CONFLICT",
+      "EXPORT_VALUE_MISMATCH",
+      "MATERIAL_VALUE_CONFLICT"
+    ],
+    "parsed_ohm": "10000000"
+  },
+  "10mohm": {
+    "status": "REJECT",
+    "codes": [
+      "EXPORT_VALUE_MISMATCH",
+      "MATERIAL_VALUE_CONFLICT",
+      "EXPORT_VALUE_MISMATCH",
+      "MATERIAL_VALUE_CONFLICT"
+    ],
+    "parsed_ohm": "0.010"
+  },
+  "10G\u03a9": {
+    "status": "BLOCKED",
+    "codes": [
+      "RESISTANCE_VALUE_UNSUPPORTED",
+      "RESISTANCE_VALUE_UNSUPPORTED"
+    ],
+    "parse_error": "Unsupported resistor value: '10G\u03a9'"
+  },
+  "10000.0000000000000000000000000001\u03a9": {
+    "status": "PASS",
+    "codes": [],
+    "parsed_ohm": "10000.00000000000000000000000"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "event": "command_execution",
+  "label": "ffprobe",
+  "argv": [
+    "E:\\DSH\\tools\\ffmpeg\\bin\\ffprobe.EXE",
+    "-v",
+    "error",
+    "-show_streams",
+    "-show_format",
+    "-of",
+    "json",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\eda-guard-demo.zh-CN.mp4"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948",
+  "started_at": "2026-12-10T21:45:38.950469+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "BASELINE-open",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--headless",
+    "true",
+    "--path",
+    "D:/Apps/codex++/projects/eda-proof-preflight/formal_cases/transaction-20261211-approved/BASELINE/EdaProof-CLI-Exercise-20261208.eprj3"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:03:07.640931+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"sessionId\":\"fd6dde7a-e167-4f2b-8efb-2120eb3264ff\",\"renderId\":4,\"path\":\"D:/Apps/codex++/projects/eda-proof-preflight/formal_cases/transaction-20261211-approved/BASELINE/EdaProof-CLI-Exercise-20261208.eprj3\",\"headless\":true},\"logs\":[],\"durationMs\":3467}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "112306fef9fd299c9a9d434c3eabd587b71a55625cded22b80481778b1957a3e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

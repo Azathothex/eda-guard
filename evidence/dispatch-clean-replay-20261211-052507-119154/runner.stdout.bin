@@ -1,0 +1,15 @@
+{"event": "command_finished", "label": "create-venv", "exit_status": 0, "wall_seconds": 18.2066}
+{"event": "command_finished", "label": "build-wheel-offline", "exit_status": 2, "wall_seconds": 8.6075}
+{"event": "command_finished", "label": "install-build-tools-in-venv", "exit_status": 0, "wall_seconds": 16.329}
+{"event": "command_finished", "label": "build-wheel-after-tools", "exit_status": 0, "wall_seconds": 12.6371}
+{"event": "command_finished", "label": "install-wheel-offline", "exit_status": 0, "wall_seconds": 7.7404}
+{"event": "command_finished", "label": "probe-installed-package", "exit_status": 0, "wall_seconds": 0.71}
+{"event": "command_finished", "label": "module-help", "exit_status": 0, "wall_seconds": 0.5095}
+{"event": "command_finished", "label": "console-help", "exit_status": 0, "wall_seconds": 0.8148}
+{"event": "command_finished", "label": "CG-001", "exit_status": 0, "wall_seconds": 0.5767}
+{"event": "command_finished", "label": "CG-002", "exit_status": 2, "wall_seconds": 0.5528}
+{"event": "command_finished", "label": "CG-003-CLEAN", "exit_status": 0, "wall_seconds": 0.5687}
+{"event": "command_finished", "label": "CG-003-MISWIRE", "exit_status": 2, "wall_seconds": 0.5647}
+{"event": "command_finished", "label": "ROLLBACK", "exit_status": 0, "wall_seconds": 0.5933}
+{"event": "command_finished", "label": "installed-strict-bom-fingerprint", "exit_status": 0, "wall_seconds": 1.0821}
+{"status": "PASS", "summary": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\summary.json"}

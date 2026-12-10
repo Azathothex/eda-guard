@@ -1,0 +1,37 @@
+{
+  "event": "command_execution",
+  "label": "CG-002-authorized-wrong-value",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-m",
+    "eda_guard",
+    "--baseline",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\baseline-final\\divider.net",
+    "--candidate",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\synthetic-cases\\synthetic-r2-1k.net",
+    "--contract",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\divider_contract.json",
+    "--identity",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\identity-baseline.json",
+    "--authorization",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\synthetic-cases\\authorize-r2-1k.json",
+    "--pretty",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\CG-002-authorized-wrong-value.report.json"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-09T15:41:24.8031194Z",
+  "input_sha256": {
+    "candidate": "5fe84cba9efe2b544bad1376786450735af115319fef30ce6a186df03597b10f",
+    "authorization": "0858ae18e8c75ebc7f34890e2458b6765146be9bcbdcac78d896ba039006767b",
+    "contract": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b",
+    "baseline": "bbbe969957f2d2d30b79a996bec60b10f3368c6f9f6815a81471acf6fe889b2f",
+    "identity": "3901b9b6a076a2aca7398c7c6a9c770787b88504e489cdc209e4694d0a996d3a"
+  },
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\CG-002-authorized-wrong-value.stdout.txt",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\CG-002-authorized-wrong-value.stderr.txt",
+  "report_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-verified-20261209-234119\\CG-002-authorized-wrong-value.report.json",
+  "exit_status": 2,
+  "report_sha256": "3aa701c55aa04ea16215504d9b75ead4b6e09d09be332d7f954fe7bb3eedaea4",
+  "report_status": "REJECT"
+}

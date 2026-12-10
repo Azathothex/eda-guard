@@ -1,0 +1,288 @@
+product_draft/tests/fixtures/native-r2-value-name-report.json:1: trailing whitespace.
++{
+product_draft/tests/fixtures/native-r2-value-name-report.json:2: trailing whitespace.
++  "authorized_changes": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:3: trailing whitespace.
++    {
+product_draft/tests/fixtures/native-r2-value-name-report.json:4: trailing whitespace.
++      "candidate_component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:5: trailing whitespace.
++      "component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:6: trailing whitespace.
++      "field": "Value",
+product_draft/tests/fixtures/native-r2-value-name-report.json:7: trailing whitespace.
++      "from_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:8: trailing whitespace.
++      "from_value": "10kΩ",
+product_draft/tests/fixtures/native-r2-value-name-report.json:9: trailing whitespace.
++      "kind": "property",
+product_draft/tests/fixtures/native-r2-value-name-report.json:10: trailing whitespace.
++      "to_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:11: trailing whitespace.
++      "to_value": "1kΩ"
+product_draft/tests/fixtures/native-r2-value-name-report.json:12: trailing whitespace.
++    }
+product_draft/tests/fixtures/native-r2-value-name-report.json:13: trailing whitespace.
++  ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:14: trailing whitespace.
++  "baseline_rules": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:15: trailing whitespace.
++    "findings": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:16: trailing whitespace.
++    "nominal_output_v": "1.65",
+product_draft/tests/fixtures/native-r2-value-name-report.json:17: trailing whitespace.
++    "observed_topology": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:18: trailing whitespace.
++      "$1N1": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:19: trailing whitespace.
++        "R2-1",
+product_draft/tests/fixtures/native-r2-value-name-report.json:20: trailing whitespace.
++        "R1-2"
+product_draft/tests/fixtures/native-r2-value-name-report.json:21: trailing whitespace.
++      ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:22: trailing whitespace.
++      "GND": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:23: trailing whitespace.
++        "R2-2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:24: trailing whitespace.
++        "J1-2"
+product_draft/tests/fixtures/native-r2-value-name-report.json:25: trailing whitespace.
++      ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:26: trailing whitespace.
++      "VIN_3V3": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:27: trailing whitespace.
++        "J1-1",
+product_draft/tests/fixtures/native-r2-value-name-report.json:28: trailing whitespace.
++        "R1-1"
+product_draft/tests/fixtures/native-r2-value-name-report.json:29: trailing whitespace.
++      ]
+product_draft/tests/fixtures/native-r2-value-name-report.json:30: trailing whitespace.
++    },
+product_draft/tests/fixtures/native-r2-value-name-report.json:31: trailing whitespace.
++    "r1_ohm": "10000",
+product_draft/tests/fixtures/native-r2-value-name-report.json:32: trailing whitespace.
++    "r2_ohm": "10000",
+product_draft/tests/fixtures/native-r2-value-name-report.json:33: trailing whitespace.
++    "status": "PASS",
+product_draft/tests/fixtures/native-r2-value-name-report.json:34: trailing whitespace.
++    "worst_case_max_v": "1.6665",
+product_draft/tests/fixtures/native-r2-value-name-report.json:35: trailing whitespace.
++    "worst_case_min_v": "1.6335"
+product_draft/tests/fixtures/native-r2-value-name-report.json:36: trailing whitespace.
++  },
+product_draft/tests/fixtures/native-r2-value-name-report.json:37: trailing whitespace.
++  "candidate_rules": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:38: trailing whitespace.
++    "findings": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:39: trailing whitespace.
++      {
+product_draft/tests/fixtures/native-r2-value-name-report.json:40: trailing whitespace.
++        "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+product_draft/tests/fixtures/native-r2-value-name-report.json:41: trailing whitespace.
++        "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+product_draft/tests/fixtures/native-r2-value-name-report.json:42: trailing whitespace.
++      },
+product_draft/tests/fixtures/native-r2-value-name-report.json:43: trailing whitespace.
++      {
+product_draft/tests/fixtures/native-r2-value-name-report.json:44: trailing whitespace.
++        "code": "WORST_CASE_OUT_OF_RANGE",
+product_draft/tests/fixtures/native-r2-value-name-report.json:45: trailing whitespace.
++        "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+product_draft/tests/fixtures/native-r2-value-name-report.json:46: trailing whitespace.
++      }
+product_draft/tests/fixtures/native-r2-value-name-report.json:47: trailing whitespace.
++    ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:48: trailing whitespace.
++    "nominal_output_v": "0.3",
+product_draft/tests/fixtures/native-r2-value-name-report.json:49: trailing whitespace.
++    "observed_topology": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:50: trailing whitespace.
++      "$1N1": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:51: trailing whitespace.
++        "R2-1",
+product_draft/tests/fixtures/native-r2-value-name-report.json:52: trailing whitespace.
++        "R1-2"
+product_draft/tests/fixtures/native-r2-value-name-report.json:53: trailing whitespace.
++      ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:54: trailing whitespace.
++      "GND": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:55: trailing whitespace.
++        "R2-2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:56: trailing whitespace.
++        "J1-2"
+product_draft/tests/fixtures/native-r2-value-name-report.json:57: trailing whitespace.
++      ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:58: trailing whitespace.
++      "VIN_3V3": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:59: trailing whitespace.
++        "J1-1",
+product_draft/tests/fixtures/native-r2-value-name-report.json:60: trailing whitespace.
++        "R1-1"
+product_draft/tests/fixtures/native-r2-value-name-report.json:61: trailing whitespace.
++      ]
+product_draft/tests/fixtures/native-r2-value-name-report.json:62: trailing whitespace.
++    },
+product_draft/tests/fixtures/native-r2-value-name-report.json:63: trailing whitespace.
++    "r1_ohm": "10000",
+product_draft/tests/fixtures/native-r2-value-name-report.json:64: trailing whitespace.
++    "r2_ohm": "1000",
+product_draft/tests/fixtures/native-r2-value-name-report.json:65: trailing whitespace.
++    "status": "REJECT",
+product_draft/tests/fixtures/native-r2-value-name-report.json:66: trailing whitespace.
++    "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+product_draft/tests/fixtures/native-r2-value-name-report.json:67: trailing whitespace.
++    "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+product_draft/tests/fixtures/native-r2-value-name-report.json:68: trailing whitespace.
++  },
+product_draft/tests/fixtures/native-r2-value-name-report.json:69: trailing whitespace.
++  "comparison": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:70: trailing whitespace.
++    "changes": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:71: trailing whitespace.
++      {
+product_draft/tests/fixtures/native-r2-value-name-report.json:72: trailing whitespace.
++        "candidate_component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:73: trailing whitespace.
++        "component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:74: trailing whitespace.
++        "field": "Name",
+product_draft/tests/fixtures/native-r2-value-name-report.json:75: trailing whitespace.
++        "from_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:76: trailing whitespace.
++        "from_value": "10kΩ",
+product_draft/tests/fixtures/native-r2-value-name-report.json:77: trailing whitespace.
++        "kind": "property",
+product_draft/tests/fixtures/native-r2-value-name-report.json:78: trailing whitespace.
++        "to_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:79: trailing whitespace.
++        "to_value": "1kΩ"
+product_draft/tests/fixtures/native-r2-value-name-report.json:80: trailing whitespace.
++      },
+product_draft/tests/fixtures/native-r2-value-name-report.json:81: trailing whitespace.
++      {
+product_draft/tests/fixtures/native-r2-value-name-report.json:82: trailing whitespace.
++        "candidate_component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:83: trailing whitespace.
++        "component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:84: trailing whitespace.
++        "field": "Value",
+product_draft/tests/fixtures/native-r2-value-name-report.json:85: trailing whitespace.
++        "from_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:86: trailing whitespace.
++        "from_value": "10kΩ",
+product_draft/tests/fixtures/native-r2-value-name-report.json:87: trailing whitespace.
++        "kind": "property",
+product_draft/tests/fixtures/native-r2-value-name-report.json:88: trailing whitespace.
++        "to_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:89: trailing whitespace.
++        "to_value": "1kΩ"
+product_draft/tests/fixtures/native-r2-value-name-report.json:90: trailing whitespace.
++      }
+product_draft/tests/fixtures/native-r2-value-name-report.json:91: trailing whitespace.
++    ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:92: trailing whitespace.
++    "identity_basis": "explicit",
+product_draft/tests/fixtures/native-r2-value-name-report.json:93: trailing whitespace.
++    "unmatched_baseline": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:94: trailing whitespace.
++    "unmatched_candidate": []
+product_draft/tests/fixtures/native-r2-value-name-report.json:95: trailing whitespace.
++  },
+product_draft/tests/fixtures/native-r2-value-name-report.json:96: trailing whitespace.
++  "exit_code": 2,
+product_draft/tests/fixtures/native-r2-value-name-report.json:97: trailing whitespace.
++  "findings": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:98: trailing whitespace.
++    {
+product_draft/tests/fixtures/native-r2-value-name-report.json:99: trailing whitespace.
++      "code": "UNAUTHORIZED_CHANGE",
+product_draft/tests/fixtures/native-r2-value-name-report.json:100: trailing whitespace.
++      "message": "No exact authorization for ('R2', 'Name', '10kΩ', '1kΩ')."
+product_draft/tests/fixtures/native-r2-value-name-report.json:101: trailing whitespace.
++    },
+product_draft/tests/fixtures/native-r2-value-name-report.json:102: trailing whitespace.
++    {
+product_draft/tests/fixtures/native-r2-value-name-report.json:103: trailing whitespace.
++      "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+product_draft/tests/fixtures/native-r2-value-name-report.json:104: trailing whitespace.
++      "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+product_draft/tests/fixtures/native-r2-value-name-report.json:105: trailing whitespace.
++    },
+product_draft/tests/fixtures/native-r2-value-name-report.json:106: trailing whitespace.
++    {
+product_draft/tests/fixtures/native-r2-value-name-report.json:107: trailing whitespace.
++      "code": "WORST_CASE_OUT_OF_RANGE",
+product_draft/tests/fixtures/native-r2-value-name-report.json:108: trailing whitespace.
++      "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+product_draft/tests/fixtures/native-r2-value-name-report.json:109: trailing whitespace.
++    }
+product_draft/tests/fixtures/native-r2-value-name-report.json:110: trailing whitespace.
++  ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:111: trailing whitespace.
++  "schema": "eda_guard.report/v1",
+product_draft/tests/fixtures/native-r2-value-name-report.json:112: trailing whitespace.
++  "scope": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:113: trailing whitespace.
++    "native_eda_checks": false,
+product_draft/tests/fixtures/native-r2-value-name-report.json:114: trailing whitespace.
++    "physical_measurement": false,
+product_draft/tests/fixtures/native-r2-value-name-report.json:115: trailing whitespace.
++    "release_signoff": false,
+product_draft/tests/fixtures/native-r2-value-name-report.json:116: trailing whitespace.
++    "spice": false
+product_draft/tests/fixtures/native-r2-value-name-report.json:117: trailing whitespace.
++  },
+product_draft/tests/fixtures/native-r2-value-name-report.json:118: trailing whitespace.
++  "sources": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:119: trailing whitespace.
++    "baseline": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:120: trailing whitespace.
++      "format_version": "2.0",
+product_draft/tests/fixtures/native-r2-value-name-report.json:121: trailing whitespace.
++      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\divider.net",
+product_draft/tests/fixtures/native-r2-value-name-report.json:122: trailing whitespace.
++      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+product_draft/tests/fixtures/native-r2-value-name-report.json:123: trailing whitespace.
++    },
+product_draft/tests/fixtures/native-r2-value-name-report.json:124: trailing whitespace.
++    "candidate": {
+product_draft/tests/fixtures/native-r2-value-name-report.json:125: trailing whitespace.
++      "format_version": "2.0",
+product_draft/tests/fixtures/native-r2-value-name-report.json:126: trailing whitespace.
++      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-041206-693001\\MODIFIED\\divider.net",
+product_draft/tests/fixtures/native-r2-value-name-report.json:127: trailing whitespace.
++      "sha256": "a078596b19f506724b4eaa66d68f1937f8caa9f1b9dc39878f1a07d069643b16"
+product_draft/tests/fixtures/native-r2-value-name-report.json:128: trailing whitespace.
++    }
+product_draft/tests/fixtures/native-r2-value-name-report.json:129: trailing whitespace.
++  },
+product_draft/tests/fixtures/native-r2-value-name-report.json:130: trailing whitespace.
++  "status": "REJECT",
+product_draft/tests/fixtures/native-r2-value-name-report.json:131: trailing whitespace.
++  "unauthorized_changes": [
+product_draft/tests/fixtures/native-r2-value-name-report.json:132: trailing whitespace.
++    {
+product_draft/tests/fixtures/native-r2-value-name-report.json:133: trailing whitespace.
++      "candidate_component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:134: trailing whitespace.
++      "component": "R2",
+product_draft/tests/fixtures/native-r2-value-name-report.json:135: trailing whitespace.
++      "field": "Name",
+product_draft/tests/fixtures/native-r2-value-name-report.json:136: trailing whitespace.
++      "from_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:137: trailing whitespace.
++      "from_value": "10kΩ",
+product_draft/tests/fixtures/native-r2-value-name-report.json:138: trailing whitespace.
++      "kind": "property",
+product_draft/tests/fixtures/native-r2-value-name-report.json:139: trailing whitespace.
++      "to_net_members": [],
+product_draft/tests/fixtures/native-r2-value-name-report.json:140: trailing whitespace.
++      "to_value": "1kΩ"
+product_draft/tests/fixtures/native-r2-value-name-report.json:141: trailing whitespace.
++    }
+product_draft/tests/fixtures/native-r2-value-name-report.json:142: trailing whitespace.
++  ],
+product_draft/tests/fixtures/native-r2-value-name-report.json:143: trailing whitespace.
++  "unused_authorizations": []
+product_draft/tests/fixtures/native-r2-value-name-report.json:144: trailing whitespace.
++}

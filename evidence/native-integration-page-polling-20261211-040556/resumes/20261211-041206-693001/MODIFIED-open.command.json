@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "MODIFIED-open",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--headless",
+    "true",
+    "--path",
+    "D:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-page-polling-20261211-040556/inputs/MODIFIED/EdaProof-CLI-Exercise-20261208.eprj3"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:12:20.981609+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"sessionId\":\"62c4e3ae-408c-4731-bb56-0ca693a8e8be\",\"renderId\":4,\"path\":\"D:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-page-polling-20261211-040556/inputs/MODIFIED/EdaProof-CLI-Exercise-20261208.eprj3\",\"headless\":true},\"logs\":[],\"durationMs\":3800}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "86f6bdedace8f54793fe63af628b9fd086f24df77a130e56685042d8928504ac",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

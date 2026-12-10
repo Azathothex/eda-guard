@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "from dataclasses import replace\nfrom pathlib import Path\nimport csv\nimport io\nimport json\nfrom eda_guard import parse_netlist\nfrom eda_guard.bom import baseline_material_constraints, check_bom\nfrom eda_guard.rules import resistance_ohm\nfolder = Path('../transaction/BASELINE')\nraw = (folder / 'divider-bom.csv').read_bytes()\nnetlist = parse_netlist((folder / 'divider.net').read_bytes())\nconstraints = baseline_material_constraints(netlist, resistor_refs={'R1','R2'})\nsummary = lambda result: {'status': result.status, 'codes': [finding.code for finding in result.findings]}\nresults = {\n    'missing_constraints': summary(check_bom(raw, netlist, None)),\n    'duplicate_material_identity': summary(check_bom(raw, netlist, replace(constraints, declarations=constraints.declarations + constraints.declarations[:1]))),\n}\nfor value in ('10000ohm', '10MOhm', '10mohm', '10GΩ', '10000.0000000000000000000000000001Ω'):\n    rows = list(csv.reader(io.StringIO(raw.decode('utf-8-sig')), delimiter='\\t'))\n    rows[2][rows[0].index('Value')] = value\n    stream = io.StringIO(newline='')\n    csv.writer(stream, delimiter='\\t', lineterminator=chr(10)).writerows(rows)\n    observation = summary(check_bom(stream.getvalue(), netlist, constraints))\n    try:\n        observation['parsed_ohm'] = str(resistance_ohm(value))\n    except ValueError as exc:\n        observation['parse_error'] = str(exc)\n    results[value] = observation\nprint(json.dumps(results, ensure_ascii=True, indent=2))\n"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-11T04:14:23.286887+08:00",
+  "prior_command_error": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\full-suite-20261211-041132047\\bom-boundary-audit.command.json",
+  "correction": "Raw child source and chr(10) prevent a newline escape from becoming an unterminated source string",
+  "exit_status": 0,
+  "stdout": "{\r\n  \"missing_constraints\": {\r\n    \"status\": \"BLOCKED\",\r\n    \"codes\": [\r\n      \"MATERIAL_CONSTRAINT_REQUIRED\"\r\n    ]\r\n  },\r\n  \"duplicate_material_identity\": {\r\n    \"status\": \"BLOCKED\",\r\n    \"codes\": [\r\n      \"MATERIAL_CONSTRAINT_AMBIGUOUS\"\r\n    ]\r\n  },\r\n  \"10000ohm\": {\r\n    \"status\": \"PASS\",\r\n    \"codes\": [],\r\n    \"parsed_ohm\": \"10000\"\r\n  },\r\n  \"10MOhm\": {\r\n    \"status\": \"REJECT\",\r\n    \"codes\": [\r\n      \"EXPORT_VALUE_MISMATCH\",\r\n      \"MATERIAL_VALUE_CONFLICT\",\r\n      \"EXPORT_VALUE_MISMATCH\",\r\n      \"MATERIAL_VALUE_CONFLICT\"\r\n    ],\r\n    \"parsed_ohm\": \"10000000\"\r\n  },\r\n  \"10mohm\": {\r\n    \"status\": \"REJECT\",\r\n    \"codes\": [\r\n      \"EXPORT_VALUE_MISMATCH\",\r\n      \"MATERIAL_VALUE_CONFLICT\",\r\n      \"EXPORT_VALUE_MISMATCH\",\r\n      \"MATERIAL_VALUE_CONFLICT\"\r\n    ],\r\n    \"parsed_ohm\": \"0.010\"\r\n  },\r\n  \"10G\\u03a9\": {\r\n    \"status\": \"BLOCKED\",\r\n    \"codes\": [\r\n      \"RESISTANCE_VALUE_UNSUPPORTED\",\r\n      \"RESISTANCE_VALUE_UNSUPPORTED\"\r\n    ],\r\n    \"parse_error\": \"Unsupported resistor value: '10G\\u03a9'\"\r\n  },\r\n  \"10000.0000000000000000000000000001\\u03a9\": {\r\n    \"status\": \"PASS\",\r\n    \"codes\": [],\r\n    \"parsed_ohm\": \"10000.00000000000000000000000\"\r\n  }\r\n}\r\n",
+  "stderr": "",
+  "completed_at": "2026-12-11T04:14:24.402730+08:00",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\full-suite-20261211-041132047\\bom-boundary-audit-retry1.stdout.txt",
+  "stdout_sha256": "a4c6e49adf98a759c25f8b18523f51083570de597ac16eca8f2f417a767bcd32",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\full-suite-20261211-041132047\\bom-boundary-audit-retry1.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

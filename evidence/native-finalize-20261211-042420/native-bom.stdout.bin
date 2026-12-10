@@ -1,0 +1,4 @@
+{"case": "BASELINE", "bom_status": "PASS", "finding_codes": []}
+{"case": "MODIFIED", "bom_status": "REJECT", "finding_codes": ["MATERIAL_VALUE_CONFLICT"]}
+{"case": "ROLLBACK", "bom_status": "PASS", "finding_codes": []}
+{"acceptance_status": "PASS", "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\bom-acceptance"}

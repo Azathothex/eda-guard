@@ -1,0 +1,6 @@
+{
+  "MODIFIED_FILE": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\modified\\eda_guard\\gate.py",
+  "DIFF_FILE": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\DIFF_FILE.patch",
+  "VERIFICATION": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\VERIFICATION.txt",
+  "ROLLBACK": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\ROLLBACK.sh"
+}

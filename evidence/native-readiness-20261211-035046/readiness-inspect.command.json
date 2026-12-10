@@ -1,0 +1,28 @@
+{
+  "event": "command_execution",
+  "label": "readiness-inspect",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "779fa611-6ce3-40c1-b4b9-901d9e270e4e",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "\nawait new Promise(resolve=>setTimeout(resolve,3000));\nconst a=__CLI__.args;\nconst uuids=await eda.dmt_Project.getAllProjectsUuid();\nconst items=Array.isArray(uuids)?uuids:[];\nconst matching=items.filter(uuid=>Object.keys(a.variants).includes(uuid));\nconst before=await eda.dmt_Project.getCurrentProjectInfo();\nconst opened=await eda.dmt_Project.openProject(a.expected);\nconst ready=await eda.dmt_Project.waitForReady(15000);\nconst after=await eda.dmt_Project.getCurrentProjectInfo();\nreturn {projectCount:items.length,matchingPathVariants:matching.map(uuid=>({uuid,path:a.variants[uuid]})),expectedUuid:a.expected,beforeUuid:before?.uuid||null,opened,ready,readyState:await eda.dmt_Project.getReadyState(),afterUuid:after?.uuid||null,boardCount:after?.data?.length||0};\n",
+    "--timeout",
+    "45000",
+    "--args",
+    "{\"expected\": \"dff06dfb0c25509b3834cce0c89778b044ac6ab577de7366431a01c90c35e2eb\", \"variants\": {\"dff06dfb0c25509b3834cce0c89778b044ac6ab577de7366431a01c90c35e2eb\": \"D:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-20261211-034348/inputs/BASELINE/EdaProof-CLI-Exercise-20261208.eprj3\", \"695fc46933dc9c8f82e984d2590d72d78eb2eeeaf3d5a0494aad0c31cf3114fc\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-20261211-034348\\\\inputs\\\\BASELINE\\\\EdaProof-CLI-Exercise-20261208.eprj3\", \"347a5bffaa9880f37d0862ec6c8000197b2bc75979a12b106cbcb54c497baecf\": \"D:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-20261211-034348/inputs/BASELINE\", \"ef682a8d831db1e72252d775d120e787619aa7bfcb5fb1ca21eb2602cc8a68c7\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-20261211-034348\\\\inputs\\\\BASELINE\", \"1483d93f40e8f99453865b3445eeeb74a44f7da77cfd32e66cc0f687d25f612d\": \"d:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-20261211-034348/inputs/BASELINE/EdaProof-CLI-Exercise-20261208.eprj3\", \"f14c298f8195852b2560e309b4994f5bb9da1de5daacc6fd6146c61b898a6800\": \"d:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-20261211-034348\\\\inputs\\\\BASELINE\\\\EdaProof-CLI-Exercise-20261208.eprj3\", \"a5bafe5ee1097aaf19a0e670d2ceb383d46e1dc695e6dc8e43a810d5e911fede\": \"d:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-20261211-034348/inputs/BASELINE\", \"327f217086409dc9cdfad4df2384f22495f8fe10c70130e12be8c6411a6cd2a8\": \"d:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-20261211-034348\\\\inputs\\\\BASELINE\"}}"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T19:51:40.849872+00:00",
+  "exit_status": null,
+  "timeout_seconds": 55,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"projectCount\":0,\"matchingPathVariants\":[],\"expectedUuid\":\"dff06dfb0c25509b3834cce0c89778b044ac6ab577de7366431a01c90c35e2eb\",\"beforeUuid\":null,\"opened\":false,\"ready\":false,\"readyState\":\"notLoaded\",\"afterUuid\":null,\"boardCount\":0},\"logs\":[],\"durationMs\":3334}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "cdb397cc22264fc002e27a79b4d16e7118df157f6ccf066597807d9f9c06a16d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

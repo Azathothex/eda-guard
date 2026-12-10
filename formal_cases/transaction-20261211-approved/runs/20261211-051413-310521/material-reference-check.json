@@ -1,0 +1,30 @@
+{
+  "schema": "eda_guard.independent-library-declaration/v1",
+  "native_library_detail": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\device-search\\20261211-045401-196590\\device-detail.json",
+  "native_library_detail_sha256": "a08e1d5d03b6445f36d21b9b69d86eecbab52f0f9ac6c109f016e976542e516c",
+  "reference_netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051413-310521\\MATERIAL_REFERENCE\\divider.net",
+  "reference_netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+  "selected_material": {
+    "Manufacturer Part": "0603WAF1001T5E",
+    "Supplier Part": "C21190",
+    "Value": "1kΩ",
+    "Tolerance": "±1%",
+    "FOOTPRINT": "R0603"
+  },
+  "bom": {
+    "status": "PASS",
+    "findings": [],
+    "checked_designators": [
+      "J1",
+      "R1",
+      "R2"
+    ],
+    "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+    "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+    "material_constraint_source_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+    "basis": "基线声明约束",
+    "manufacturer_spec_verified": false,
+    "physical_part_verified": false
+  },
+  "scope": "Native library declaration; no physical material measurement"
+}

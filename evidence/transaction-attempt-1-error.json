@@ -1,0 +1,13 @@
+{
+  "event": "command_execution",
+  "source": "functions.exec_command / chunk 56bac1",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\run_exercise_transaction.py"
+  ],
+  "exit_status": 1,
+  "stdout_note": "Native session close succeeded; full close stdout is in evidence/commands/exercise-original-close.json.",
+  "stderr": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error_site": "run_exercise_transaction.py modified_bytes, parsing a non-ATTR record payload as JSON",
+  "correction": "Parse only ATTR payloads; reuse partial copies only after checking every file hash equals the original source tree."
+}

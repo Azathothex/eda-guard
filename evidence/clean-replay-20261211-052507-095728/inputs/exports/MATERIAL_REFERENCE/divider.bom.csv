@@ -1,0 +1,4 @@
+No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	Supplier Part	Supplier
+1	1	B-2100S02P-A110	J1	HDR-TH_2P-P2.54-V-M-1		B-2100S02P-A110	Ckmtw(灿科盟)	C124375	LCSC
+2	1	10kΩ	R1	R0603	10kΩ	0603WAF1002T5E	UNI-ROYAL(厚声)	C25804	LCSC
+3	1	1kΩ	R2	R0603	1kΩ	0603WAF1001T5E	UNI-ROYAL(厚声)	C21190	LCSC

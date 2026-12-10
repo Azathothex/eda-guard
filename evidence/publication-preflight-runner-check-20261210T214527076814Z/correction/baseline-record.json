@@ -1,0 +1,11 @@
+{
+  "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\16_publication_preflight.py",
+  "baseline_copy": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction\\BASELINE.py",
+  "sha256": "2925490fc3a928ec6202795e34dd1293ec47f70e7615533208d32079d4f558ae",
+  "allowed_changes": [
+    "KNOWN_WINDOWS_GIT -> E:\\Gitee\\Git\\bin\\git.exe",
+    "git global --no-optional-locks"
+  ],
+  "git_actual_path_exists": true,
+  "bash_actual_path_exists": true
+}

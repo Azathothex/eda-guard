@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "label": "unittest",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\tests",
+    "-v"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-09T15:37:42.7931012Z",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\tests.stdout.txt",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\product-cli-20261209-233742\\tests.stderr.txt",
+  "exit_status": 0,
+  "duration_seconds": 3.763
+}

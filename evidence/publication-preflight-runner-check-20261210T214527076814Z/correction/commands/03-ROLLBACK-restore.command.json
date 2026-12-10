@@ -1,0 +1,24 @@
+{
+  "event": "command_execution",
+  "label": "ROLLBACK-restore",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\bash.exe",
+    "D:/Apps/codex++/projects/eda-proof-preflight/evidence/publication-preflight-runner-check-20261210T214527076814Z/correction/ROLLBACK.sh",
+    "D:/Apps/codex++/projects/eda-proof-preflight/evidence/publication-preflight-runner-check-20261210T214527076814Z/correction/rollback-copy.py"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-runner-check-20261210T214527076814Z\\correction",
+  "started_at": "2026-12-10T21:48:25.996657+00:00",
+  "shell": false,
+  "launch_succeeded": true,
+  "exit_status": 0,
+  "wall_seconds": 1.2960853000040515,
+  "ended_at": "2026-12-10T21:48:27.296720+00:00",
+  "stdout": "restored original runner bytes\n",
+  "stdout_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stdout_sha256": "0c5f144661c4cd69b3cab00b68bbdb4123baa4473f1b91233999d083b8047a00",
+  "stdout_raw": "commands/03-ROLLBACK-restore.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands/03-ROLLBACK-restore.stderr.bin"
+}

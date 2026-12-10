@@ -1,0 +1,12 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\run_exercise_transaction.py"
+  ],
+  "pid": 34116,
+  "started_at": "2026-12-08T14:49:21.735541+00:00",
+  "stdout_file": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\transaction-run.stdout.txt",
+  "stderr_file": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\transaction-run.stderr.txt",
+  "exit_status": 1
+}

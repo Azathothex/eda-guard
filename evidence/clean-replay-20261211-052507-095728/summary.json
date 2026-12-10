@@ -1,0 +1,127 @@
+{
+  "schema": "eda_guard.clean-replay/v1",
+  "status": "PASS",
+  "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "started_at": "2026-12-10T21:25:07.605887+00:00",
+  "runner_sha256": "15207e2c78f022b4cd6c503f020a6f0ebb02665e5af68bc32a2aca766e0ab7e3",
+  "scope": "Offline replay of completed native exports; no EDA process or physical measurement",
+  "replay": {
+    "cases": {
+      "CG-001": {
+        "exit_status": 0,
+        "expected_exit": 0,
+        "matches_expected": true
+      },
+      "CG-002": {
+        "exit_status": 2,
+        "expected_exit": 2,
+        "matches_expected": true
+      },
+      "CG-003-CLEAN": {
+        "exit_status": 0,
+        "expected_exit": 0,
+        "matches_expected": true
+      },
+      "CG-003-MISWIRE": {
+        "exit_status": 2,
+        "expected_exit": 2,
+        "matches_expected": true
+      },
+      "ROLLBACK": {
+        "exit_status": 0,
+        "expected_exit": 0,
+        "matches_expected": true
+      }
+    },
+    "installed_acceptance_exit": 0,
+    "worker_sha256": "2cc5027e0ede5135b97ee44f8bc8c0001ea800365ac9862324c1e1f950ee6eb2"
+  },
+  "commands": [
+    {
+      "path": "commands\\01-create-venv.command.json",
+      "sha256": "daa07f2da18acf495f9add4a83b97b22137fbadf7652d890ac8d9fd4d2f7fa4c",
+      "label": "create-venv",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\02-build-wheel-offline.command.json",
+      "sha256": "5d6ea1273e4b45feb3c81fac07aa830ce6c1830b0f2c5d7d0b8eedddffd12f93",
+      "label": "build-wheel-offline",
+      "exit_status": 2
+    },
+    {
+      "path": "commands\\03-install-build-tools-in-venv.command.json",
+      "sha256": "47315594b41d9927ac9b9a4f1af884ddc90079589ab6245d17cc999bcd751201",
+      "label": "install-build-tools-in-venv",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\04-build-wheel-after-tools.command.json",
+      "sha256": "97d5fbf3c5c16211844c4b21d8d8fd7113df5ec874d5ed845b7b3027f6ec3467",
+      "label": "build-wheel-after-tools",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\05-install-wheel-offline.command.json",
+      "sha256": "e5d842fed4052eedd5302cb3265b7374b761874ea02bcdd84c21461b1998bb06",
+      "label": "install-wheel-offline",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\06-probe-installed-package.command.json",
+      "sha256": "7cbc47a72e2ac52486117b1abdcecd5b542aa9d238fe64f4134b0419a1754927",
+      "label": "probe-installed-package",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\07-module-help.command.json",
+      "sha256": "acfaa8b10f5779614d84adf9c505341fa80d1182956d6846d6008881d03cbf22",
+      "label": "module-help",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\08-console-help.command.json",
+      "sha256": "a95628f4cff03c03f43bf4b95db7b1fbb6f860453841814effcd60d5ed649879",
+      "label": "console-help",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\09-CG-001.command.json",
+      "sha256": "7df8ca4baa26e138ae050622515751bb532d89985d07ac02bfd7cc9e9dc17072",
+      "label": "CG-001",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\10-CG-002.command.json",
+      "sha256": "1c6d6c89f6dd09bb474054375802da2a15122f47aaaf3d0e78eb46044f5b0b7a",
+      "label": "CG-002",
+      "exit_status": 2
+    },
+    {
+      "path": "commands\\11-CG-003-CLEAN.command.json",
+      "sha256": "317a7dc204d8b44073d3d580130a06cf824d587a028aa99a54258d7eb95e89dc",
+      "label": "CG-003-CLEAN",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\12-CG-003-MISWIRE.command.json",
+      "sha256": "58a6079cc5f0b63f334ec37dd6c27d720965f02167ede044f830ce0493591c87",
+      "label": "CG-003-MISWIRE",
+      "exit_status": 2
+    },
+    {
+      "path": "commands\\13-ROLLBACK.command.json",
+      "sha256": "81ebe97c8377f1c803ad91279f89bcac7624d216d842dd21aa1db882bd986762",
+      "label": "ROLLBACK",
+      "exit_status": 0
+    },
+    {
+      "path": "commands\\14-installed-strict-bom-fingerprint.command.json",
+      "sha256": "43b119e7e2bcb506606abddb804f3ec17e1b47821a3ad989ea745544b9638a58",
+      "label": "installed-strict-bom-fingerprint",
+      "exit_status": 0
+    }
+  ],
+  "wall_seconds": 70.2985766999991,
+  "ended_at": "2026-12-10T21:26:17.904891+00:00"
+}

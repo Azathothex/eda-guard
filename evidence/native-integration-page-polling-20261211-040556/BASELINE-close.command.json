@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "BASELINE-close",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "session",
+    "close",
+    "--session",
+    "72cb456c-a4a9-4ddc-933b-9a5dc8e7176c",
+    "--destroy"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:06:47.703690+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"sessionId\":\"72cb456c-a4a9-4ddc-933b-9a5dc8e7176c\",\"status\":\"closed\",\"headless\":true},\"logs\":[],\"durationMs\":68}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "a8737c7f00daac238f44b6f32dab8040bb20c9b29c72a3e060151314a1cffcb5",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

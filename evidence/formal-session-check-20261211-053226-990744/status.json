@@ -1,0 +1,7 @@
+{
+  "event": "formal_sessions_observed",
+  "owned_sessions": 16,
+  "owned_active_sessions": 0,
+  "status": "PASS",
+  "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-session-check-20261211-053226-990744\\session-list.command.json"
+}

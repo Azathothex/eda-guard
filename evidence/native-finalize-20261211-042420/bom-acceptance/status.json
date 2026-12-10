@@ -1,0 +1,30 @@
+{
+  "schema": "eda_guard.native-bom-acceptance/v1",
+  "acceptance_status": "PASS",
+  "native_integration_status": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\status.json",
+  "cases": {
+    "BASELINE": {
+      "status": "PASS",
+      "expected_status": "PASS",
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\bom-acceptance\\BASELINE.bom-report.json",
+      "report_sha256": "32707135fd6c54889d9771b88c88b625d4acb96905c3fca32fa0908d844e4231"
+    },
+    "MODIFIED": {
+      "status": "REJECT",
+      "expected_status": "REJECT",
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\bom-acceptance\\MODIFIED.bom-report.json",
+      "report_sha256": "b03bdf8f4749cb798bd405d243360af77255e64a5e73731842b438e74840d28c"
+    },
+    "ROLLBACK": {
+      "status": "PASS",
+      "expected_status": "PASS",
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\bom-acceptance\\ROLLBACK.bom-report.json",
+      "report_sha256": "174218443d71fd9f2dc8521f0bcf73fd260a6399c4b9f5dfba98066f19d4f1aa"
+    }
+  },
+  "scope": "legacy Value-only fault; baseline declarations, not manufacturer/physical verification",
+  "native_integration_status_sha256": "82b10041f5b068fa54073c50995ab6e7f10ab24c9b80e49e57b1fc1708f073f7",
+  "constraint_source_netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+  "constraint_basis": "基线声明约束",
+  "native_exports_unchanged": true
+}

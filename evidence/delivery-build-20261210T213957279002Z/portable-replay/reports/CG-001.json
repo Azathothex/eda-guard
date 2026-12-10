@@ -1,0 +1,89 @@
+{
+  "authorized_changes": [],
+  "baseline_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N1": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1.0E+4",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "candidate_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N1": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1.0E+4",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "comparison": {
+    "changes": [],
+    "identity_basis": "explicit",
+    "unmatched_baseline": [],
+    "unmatched_candidate": []
+  },
+  "contracts": {
+    "baseline": {
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\controls\\baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+    },
+    "candidate": {
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\controls\\baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+    }
+  },
+  "exit_code": 0,
+  "findings": [],
+  "schema": "eda_guard.report/v1",
+  "scope": {
+    "native_eda_checks": false,
+    "physical_measurement": false,
+    "release_signoff": false,
+    "spice": false
+  },
+  "sources": {
+    "baseline": {
+      "format_version": "2.0",
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\exports\\BASELINE\\divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    },
+    "candidate": {
+      "format_version": "2.0",
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\exports\\BASELINE\\divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    }
+  },
+  "status": "PASS",
+  "unauthorized_changes": [],
+  "unused_authorizations": []
+}

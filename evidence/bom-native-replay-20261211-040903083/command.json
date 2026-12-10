@@ -1,0 +1,45 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "from dataclasses import asdict\nfrom pathlib import Path\nimport json\nfrom eda_guard import parse_netlist\nfrom eda_guard.bom import baseline_material_constraints, check_bom\ntransaction = Path('../transaction')\nbaseline = parse_netlist((transaction / 'BASELINE/divider.net').read_bytes(), source_name=str((transaction / 'BASELINE/divider.net').resolve()))\nconstraints = baseline_material_constraints(baseline, resistor_refs={'R1', 'R2'})\nreports = {}\nfor label in ('BASELINE', 'MODIFIED', 'ROLLBACK'):\n    folder = transaction / label\n    parsed = parse_netlist((folder / 'divider.net').read_bytes(), source_name=str((folder / 'divider.net').resolve()))\n    report = check_bom((folder / 'divider-bom.csv').read_bytes(), parsed, constraints, source_name=str((folder / 'divider-bom.csv').resolve()))\n    reports[label] = asdict(report)\nprint(json.dumps(reports, ensure_ascii=False, indent=2))\nassert reports['BASELINE']['status'] == 'PASS'\nassert reports['ROLLBACK']['status'] == 'PASS'\nassert reports['MODIFIED']['status'] == 'REJECT'\nassert {item['code'] for item in reports['MODIFIED']['findings']} == {'MATERIAL_VALUE_CONFLICT'}\nassert {item['designator'] for item in reports['MODIFIED']['findings']} == {'R2'}\n"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-11T04:09:04.075525+08:00",
+  "protected_hashes_before": {
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider-bom.csv": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider.net": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider-bom.csv": "d3dbd30ae4a6521dcfbef32dd9758511fff6707691c87f1800f129117d5eb1f4",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider.net": "d351b05c45b07dea897151470c1a7d14513937d4bb2196accc008b24ae86d1d8",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK\\divider-bom.csv": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK\\divider.net": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt": "c44bd843042124f34f660c6e4e343ab761af99857ecde017f55eb51bbe9b5804",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+  },
+  "exit_status": 0,
+  "stdout": "{\r\n  \"BASELINE\": {\r\n    \"status\": \"PASS\",\r\n    \"findings\": [],\r\n    \"checked_designators\": [\r\n      \"J1\",\r\n      \"R1\",\r\n      \"R2\"\r\n    ],\r\n    \"bom_sha256\": \"99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25\",\r\n    \"netlist_sha256\": \"d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133\",\r\n    \"material_constraint_source_sha256\": \"d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133\",\r\n    \"basis\": \"基线声明约束\",\r\n    \"manufacturer_spec_verified\": false,\r\n    \"physical_part_verified\": false\r\n  },\r\n  \"MODIFIED\": {\r\n    \"status\": \"REJECT\",\r\n    \"findings\": [\r\n      {\r\n        \"code\": \"MATERIAL_VALUE_CONFLICT\",\r\n        \"message\": \"Value conflicts with 基线声明约束 10000 ohm for ('UNI-ROYAL(厚声)', '0603WAF1002T5E', 'LCSC', 'C25804')\",\r\n        \"status\": \"REJECT\",\r\n        \"designator\": \"R2\",\r\n        \"source_line\": 4\r\n      }\r\n    ],\r\n    \"checked_designators\": [\r\n      \"J1\",\r\n      \"R1\",\r\n      \"R2\"\r\n    ],\r\n    \"bom_sha256\": \"d3dbd30ae4a6521dcfbef32dd9758511fff6707691c87f1800f129117d5eb1f4\",\r\n    \"netlist_sha256\": \"d351b05c45b07dea897151470c1a7d14513937d4bb2196accc008b24ae86d1d8\",\r\n    \"material_constraint_source_sha256\": \"d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133\",\r\n    \"basis\": \"基线声明约束\",\r\n    \"manufacturer_spec_verified\": false,\r\n    \"physical_part_verified\": false\r\n  },\r\n  \"ROLLBACK\": {\r\n    \"status\": \"PASS\",\r\n    \"findings\": [],\r\n    \"checked_designators\": [\r\n      \"J1\",\r\n      \"R1\",\r\n      \"R2\"\r\n    ],\r\n    \"bom_sha256\": \"99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25\",\r\n    \"netlist_sha256\": \"d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133\",\r\n    \"material_constraint_source_sha256\": \"d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133\",\r\n    \"basis\": \"基线声明约束\",\r\n    \"manufacturer_spec_verified\": false,\r\n    \"physical_part_verified\": false\r\n  }\r\n}\r\n",
+  "stderr": "",
+  "completed_at": "2026-12-11T04:09:05.222060+08:00",
+  "protected_hashes_after": {
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider-bom.csv": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider.net": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider-bom.csv": "d3dbd30ae4a6521dcfbef32dd9758511fff6707691c87f1800f129117d5eb1f4",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider.net": "d351b05c45b07dea897151470c1a7d14513937d4bb2196accc008b24ae86d1d8",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK\\divider-bom.csv": "99cbdf8b92deaf1f6f600c75efe3e79dd91ef41fac74bae26f55f20e14190d25",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK\\divider.net": "d74ac40ade1f4c30820aab42e5d2db3e53da81c55467df36b93ae5c4c0f2d133",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt": "c44bd843042124f34f660c6e4e343ab761af99857ecde017f55eb51bbe9b5804",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+  },
+  "protected_hashes_unchanged": true,
+  "module_sha256": "145de4502af73656a33c6345f89358c004afaff0d18a23a0bce81ff0635a8ea4",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\bom-native-replay-20261211-040903083\\stdout.txt",
+  "stdout_sha256": "d5043b23cc4f38c65de259f0533f55c64d3aff1f09097a8da104b9325ff3b171",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\bom-native-replay-20261211-040903083\\stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

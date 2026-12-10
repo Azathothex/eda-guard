@@ -1,0 +1,17 @@
+{
+  "previous_command": "../commands/02-extracted-source-regression.command.json",
+  "previous_exit_status": 1,
+  "previous_observed_error": "UnicodeDecodeError in UTF-8-reading test subprocess reader; Windows child default output encoding",
+  "environment_updates": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "corrected_exit_status": 0,
+  "stderr_tail": [
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 74 tests in 4.742s",
+    "",
+    "OK"
+  ]
+}

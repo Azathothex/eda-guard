@@ -1,0 +1,15 @@
+usage: 16_publication_preflight.py [-h] --bundle BUNDLE --video VIDEO --output
+                                   OUTPUT [--gh GH]
+
+Record the actual local artifacts, Git state and GitHub CLI authentication.
+This is a read-only publication preflight. It never creates a remote
+repository, changes Git configuration/remotes, uploads a file, or submits a
+contest entry. The only writes are inside the new --output evidence directory.
+
+options:
+  -h, --help       show this help message and exit
+  --bundle BUNDLE  actual final ZIP
+  --video VIDEO    actual nonempty MP4
+  --output OUTPUT  new evidence directory; never overwritten
+  --gh GH          optional GitHub CLI executable path, passed as a single
+                   argv element

@@ -1,0 +1,14 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "SYS_FileManager"
+  ],
+  "started_at": "2026-12-08T15:01:37.463331+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"系统 / 文件管理类\",\"visibility\":\"public\",\"methods\":[{\"name\":\"getProjectFile\",\"comment\":\"获取工程文件\",\"visibility\":\"public\"},{\"name\":\"getDocumentFile\",\"comment\":\"获取文档文件\",\"visibility\":\"public\"},{\"name\":\"getSchematicFile\",\"comment\":\"获取原理图文件\",\"visibility\":\"beta\"},{\"name\":\"getDocumentSource\",\"comment\":\"获取文档源码\",\"visibility\":\"beta\"},{\"name\":\"getDocumentFootprintSources\",\"comment\":\"获取文档封装源码\",\"visibility\":\"beta\"},{\"name\":\"setDocumentSource\",\"comment\":\"修改文档源码\",\"visibility\":\"beta\"},{\"name\":\"getProjectFileByProjectUuid\",\"comment\":\"使用工程 UUID 获取工程文件\",\"visibility\":\"beta\"},{\"name\":\"getDeviceFileByDeviceUuid\",\"comment\":\"使用器件 UUID 获取器件文件\",\"visibility\":\"public\"},{\"name\":\"getSymbolFileBySymbolUuid\",\"comment\":\"使用符号 UUID 获取符号文件\",\"visibility\":\"beta\"},{\"name\":\"getFootprintFileByFootprintUuid\",\"comment\":\"使用封装 UUID 获取封装文件\",\"visibility\":\"beta\"},{\"name\":\"getCbbFileByCbbUuid\",\"comment\":\"使用复用模块 UUID 获取复用模块文件\",\"visibility\":\"beta\"},{\"name\":\"getPanelLibraryFileByPanelLibraryUuid\",\"comment\":\"使用面板库 UUID 获取面板库文件\",\"visibility\":\"beta\"},{\"name\":\"importProjectByProjectFile\",\"comment\":\"使用工程文件导入工程\",\"visibility\":\"beta\"},{\"name\":\"extractProjectInfo\",\"comment\":\"提取文件内的工程配置信息\",\"visibility\":\"public\"},{\"name\":\"extractLibInfo\",\"comment\":\"提取文件内的库配置信息\",\"visibility\":\"public\"}],\"callPath\":\"sys_FileManager\"},\"logs\":[],\"durationMs\":734}\n",
+  "stderr": ""
+}

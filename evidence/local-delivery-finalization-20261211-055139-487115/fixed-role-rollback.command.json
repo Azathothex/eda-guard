@@ -1,0 +1,15 @@
+{
+  "event": "command_execution",
+  "label": "fixed-role-rollback",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\sh.exe",
+    "D:/Apps/codex++/projects/eda-proof-preflight/transaction/ROLLBACK.sh",
+    "D:/Apps/codex++/projects/eda-proof-preflight/evidence/local-delivery-finalization-20261211-055139-487115/rollback-copy.esch2"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "exit_status": 0,
+  "stdout": "restored pristine schematic bytes\n",
+  "stderr": "",
+  "stdout_sha256": "7410b55ea726c513d4b350f4ba99dff985db6b765b07d69e5d9b3d90d0b96c61",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

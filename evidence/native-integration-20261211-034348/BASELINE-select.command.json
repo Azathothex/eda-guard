@@ -1,0 +1,27 @@
+{
+  "event": "command_execution",
+  "label": "BASELINE-select",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "79e66807-566a-49f4-8fdd-367d62da1673",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "\nawait new Promise(resolve=>setTimeout(resolve,5000));\nconst opened=await eda.dmt_Project.openProject(__CLI__.args.projectUuid);\nlet project;\nfor(let i=0;i<40;i++) {\n  project=await eda.dmt_Project.getCurrentProjectInfo();\n  if(project?.uuid===__CLI__.args.projectUuid && project?.data?.length) break;\n  await new Promise(resolve=>setTimeout(resolve,500));\n}\nif(project?.uuid!==__CLI__.args.projectUuid || !project?.data?.length)\n  throw new Error('Requested CLI path did not produce the expected project identity');\nreturn {opened,project};\n",
+    "--timeout",
+    "70000",
+    "--args",
+    "{\"projectUuid\": \"dff06dfb0c25509b3834cce0c89778b044ac6ab577de7366431a01c90c35e2eb\"}"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T19:44:38.455817+00:00",
+  "exit_status": 1,
+  "stdout": "\r\n{\"ok\":false,\"error\":{\"code\":\"EXECUTION_ERROR\",\"message\":\"Requested CLI path did not produce the expected project identity\"}}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "EXECUTION_ERROR: Requested CLI path did not produce the expected project identity\n",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "a9345aa6997cd47d349cc5dccb067ae71d5957794068486fb5ce7a2b64eba9ff",
+  "stderr_sha256": "b98cb057e12e3b454d2a19a15d49b97c7df7de51e9b1e3d5fa74087c051fb23e"
+}

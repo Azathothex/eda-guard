@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "label": "runner",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\06_resume_native_export_integration.py",
+    "--run",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:12:02.731590+00:00",
+  "exit_status": 3,
+  "stdout": "{\"label\": \"doctor\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\\\\doctor.command.json\"}\r\n{\"event\": \"reused_verified_case\", \"case\": \"BASELINE\", \"status\": \"PASS\", \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\BASELINE\\\\gate.report.json\"}\r\n{\"label\": \"MODIFIED-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\\\\MODIFIED-open.command.json\"}\r\n{\"label\": \"MODIFIED-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\\\\MODIFIED-select.command.json\"}\r\n{\"label\": \"MODIFIED-export\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\\\\MODIFIED-export.command.json\"}\r\n{\"label\": \"MODIFIED-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\\\\MODIFIED-close.command.json\"}\r\n{\"label\": \"MODIFIED-gate\", \"exit_status\": 2, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\\\\MODIFIED-gate.command.json\"}\r\n{\"status\": \"BLOCKED\", \"run\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\", \"attempt\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-integration-page-polling-20261211-040556\\\\resumes\\\\20261211-041206-693001\"}\r\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "report.comparison.changes: expected [{'component': 'R2', 'field': 'Value', 'from_value': '10kΩ', 'to_value': '1kΩ', 'candidate_component': 'R2', 'kind': 'property', 'from_net_members': [], 'to_net_members': []}], observed [{'candidate_component': 'R2', 'component': 'R2', 'field': 'Name', 'from_net_members': [], 'from_value': '10kΩ', 'kind': 'property', 'to_net_members': [], 'to_value': '1kΩ'}, {'candidate_component': 'R2', 'component': 'R2', 'field': 'Value', 'from_net_members': [], 'from_value': '10kΩ', 'kind': 'property', 'to_net_members': [], 'to_value': '1kΩ'}]\r\n",
+  "stderr_encoding": "gb18030",
+  "stdout_sha256": "1753a6b027dbe24679f1d3e49d9a81cd520800e7c7ce21dcce00a3db012e85ec",
+  "stderr_sha256": "4447dc7dd84fddd8b0faafec6d392ad01a5aed8dd265e37ae1423a08f56e2a65"
+}

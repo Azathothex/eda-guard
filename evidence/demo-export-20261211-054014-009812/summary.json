@@ -1,0 +1,13 @@
+{
+  "schema": "eda_guard.demo-export/v1",
+  "status": "FAIL",
+  "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054014-009812",
+  "runner_sha256": "c2f3c2a7130241e2cab24484398a5170e58010733ecc88c9f3643a00ca0f4610",
+  "mode": "Real CLI record playback; no desktop recording or physical measurement",
+  "started_at": "2026-12-10T21:40:15.109726+00:00",
+  "error": {
+    "type": "ValueError",
+    "message": "Baseline PNG event has different netlist"
+  },
+  "ended_at": "2026-12-10T21:40:15.513613+00:00"
+}

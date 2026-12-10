@@ -1,0 +1,15 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--headless",
+    "true",
+    "--path",
+    "D:/Apps/codex++/projects/eda-proof-preflight/exercise/baseline/EdaProof-CLI-Exercise-20261208.eprj3"
+  ],
+  "started_at": "2026-12-08T15:06:17.802581+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"sessionId\":\"c59ec139-b64f-404f-b134-7df28e885027\",\"renderId\":9,\"path\":\"D:/Apps/codex++/projects/eda-proof-preflight/exercise/baseline/EdaProof-CLI-Exercise-20261208.eprj3\",\"headless\":true},\"logs\":[],\"durationMs\":3557}\n",
+  "stderr": ""
+}

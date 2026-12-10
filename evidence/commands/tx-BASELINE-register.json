@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "e748c710-5e62-4ff0-8b41-d3e2df993b0b",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "\nif (!eda.sys_Environment.isHalfOfflineMode()) throw new Error('Local exercise mode required');\nconst uuid=await eda.dmt_Project.createProject(__CLI__.args.name,__CLI__.args.name,\n  undefined,undefined,'Disposable native CLI verification copy; not a competition product.',\n  undefined,EDMT_ProjectFileFormat.EPRJ3);\nif (!uuid) throw new Error('Native local project registration failed');\nif (!await eda.dmt_Project.openProject(uuid)) throw new Error('Created project open failed');\nlet project;\nfor(let i=0;i<40;i++) {\n  project=await eda.dmt_Project.getCurrentProjectInfo();\n  if(project?.uuid===uuid) break;\n  await new Promise(resolve=>setTimeout(resolve,500));\n}\nif(project?.uuid!==uuid) throw new Error('Created project identity did not become observable');\nreturn {uuid,project};\n",
+    "--timeout",
+    "75000",
+    "--args",
+    "{\"name\": \"EdaProof-CLI-Gate-BASELINE-20261208\"}"
+  ],
+  "started_at": "2026-12-08T15:03:49.218379+00:00",
+  "exit_status": 1,
+  "stdout": "\n{\"ok\":false,\"error\":{\"code\":\"EXECUTION_ERROR\",\"message\":\"Created project open failed\"}}\n",
+  "stderr": "EXECUTION_ERROR: Created project open failed\n"
+}

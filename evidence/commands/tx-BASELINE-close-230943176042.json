@@ -1,0 +1,15 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "session",
+    "close",
+    "--session",
+    "98d76b11-f402-4bc5-8a49-93626acb492d",
+    "--destroy"
+  ],
+  "started_at": "2026-12-08T15:09:35.550791+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"sessionId\":\"98d76b11-f402-4bc5-8a49-93626acb492d\",\"status\":\"closed\",\"headless\":true},\"logs\":[],\"durationMs\":73}\n",
+  "stderr": ""
+}

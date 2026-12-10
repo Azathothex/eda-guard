@@ -1,0 +1,13 @@
+{
+  "kind": "explicit synthetic topology-miswire fixture",
+  "source_netlist": "../../../evidence/baseline-final/divider.net",
+  "operation": "Move only endpoint R2-1 from net $1N2 to net GND; preserve the exported terminal row text.",
+  "authorization": {
+    "component": "R2",
+    "field": "pin.1.net",
+    "from": "$1N2",
+    "to": "GND"
+  },
+  "expected_gate_status": "REJECT",
+  "expected_reason": "Exact pin move is authorized, but the divider contract's exact connectivity topology is violated."
+}

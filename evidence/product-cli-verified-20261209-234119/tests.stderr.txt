@@ -1,0 +1,23 @@
+test_bad_input_returns_distinct_input_error_without_fallback (test_cli.ReplayCliTests.test_bad_input_returns_distinct_input_error_without_fallback) ... ok
+test_malformed_contract_is_an_input_error_not_a_pass (test_cli.ReplayCliTests.test_malformed_contract_is_an_input_error_not_a_pass) ... ok
+test_real_baseline_replay_writes_hash_bound_pass_report (test_cli.ReplayCliTests.test_real_baseline_replay_writes_hash_bound_pass_report) ... ok
+test_synthetic_authorized_pin_move_is_rejected_by_topology_contract (test_cli.ReplayCliTests.test_synthetic_authorized_pin_move_is_rejected_by_topology_contract) ... ok
+test_synthetic_authorized_value_change_is_rejected_with_json_report (test_cli.ReplayCliTests.test_synthetic_authorized_value_change_is_rejected_with_json_report) ... ok
+test_duplicate_candidate_mapping_is_rejected_not_guessed (test_eda_guard.ExplicitIdentityTests.test_duplicate_candidate_mapping_is_rejected_not_guessed) ... ok
+test_explicit_one_to_one_map_and_unmatched_add_remove (test_eda_guard.ExplicitIdentityTests.test_explicit_one_to_one_map_and_unmatched_add_remove) ... ok
+test_unknown_mapping_endpoint_is_rejected (test_eda_guard.ExplicitIdentityTests.test_unknown_mapping_endpoint_is_rejected) ... ok
+test_duplicate_crlf_is_one_logical_line_and_empty_attributes_are_preserved (test_eda_guard.ProtelNativeFixtureTests.test_duplicate_crlf_is_one_logical_line_and_empty_attributes_are_preserved) ... ok
+test_network_signature_uses_endpoint_set_not_net_name_or_row_order (test_eda_guard.ProtelNativeFixtureTests.test_network_signature_uses_endpoint_set_not_net_name_or_row_order) ... ok
+test_real_baseline_netlist_parses_components_nets_and_provenance (test_eda_guard.ProtelNativeFixtureTests.test_real_baseline_netlist_parses_components_nets_and_provenance) ... ok
+test_authorized_r2_value_edit_is_rejected_by_electrical_contract (test_gate.DividerGateFixtureTests.test_authorized_r2_value_edit_is_rejected_by_electrical_contract) ... ok
+test_explicitly_authorized_pin_miswire_still_fails_topology (test_gate.DividerGateFixtureTests.test_explicitly_authorized_pin_miswire_still_fails_topology) ... ok
+test_missing_contract_and_non_ideal_source_are_blocked (test_gate.DividerGateFixtureTests.test_missing_contract_and_non_ideal_source_are_blocked) ... ok
+test_missing_identity_map_is_blocked (test_gate.DividerGateFixtureTests.test_missing_identity_map_is_blocked) ... ok
+test_net_label_only_rename_passes_without_pin_net_change (test_gate.DividerGateFixtureTests.test_net_label_only_rename_passes_without_pin_net_change) ... ok
+test_real_baseline_replay_passes_at_1_65_v (test_gate.DividerGateFixtureTests.test_real_baseline_replay_passes_at_1_65_v) ... ok
+test_resistance_unit_and_invalid_value_boundaries (test_gate.DividerGateFixtureTests.test_resistance_unit_and_invalid_value_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.101s
+
+OK

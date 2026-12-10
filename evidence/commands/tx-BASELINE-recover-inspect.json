@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "b79dfd3e-4e6f-493e-9474-4553084f895d",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "const before=await eda.dmt_Project.getCurrentProjectInfo();const listed=await eda.dmt_Project.getProjectInfo(__CLI__.args.uuid);const opened=await eda.dmt_Project.openProject(__CLI__.args.uuid);await new Promise(r=>setTimeout(r,4000));return {before,listed,opened,after:await eda.dmt_Project.getCurrentProjectInfo()};",
+    "--timeout",
+    "70000",
+    "--args",
+    "{\"uuid\": \"3ee41f13dfbf28bd5f917b32b0e8f9a422c8a834cc5a4183ce0c8abd69e9081c\"}"
+  ],
+  "started_at": "2026-12-08T15:05:03.580195+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"listed\":{\"itemType\":\"Project\",\"uuid\":\"3ee41f13dfbf28bd5f917b32b0e8f9a422c8a834cc5a4183ce0c8abd69e9081c\",\"friendlyName\":\"EdaProof-CLI-Gate-BASELINE-20261208\",\"teamUuid\":\"724540dd12d54fc39e536079e7a6d0ac\"},\"opened\":false},\"logs\":[],\"durationMs\":7186}\n",
+  "stderr": ""
+}

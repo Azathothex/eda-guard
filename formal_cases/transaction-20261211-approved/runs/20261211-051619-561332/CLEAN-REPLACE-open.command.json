@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "CLEAN-REPLACE-open",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--headless",
+    "true",
+    "--path",
+    "D:/Apps/codex++/projects/eda-proof-preflight/formal_cases/transaction-20261211-approved/AUTHORIZED_ECO/EdaProof-CLI-Exercise-20261208.eprj3"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:16:23.766354+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"sessionId\":\"ee541db4-6c1d-4829-b718-109601805e93\",\"renderId\":11,\"path\":\"D:/Apps/codex++/projects/eda-proof-preflight/formal_cases/transaction-20261211-approved/AUTHORIZED_ECO/EdaProof-CLI-Exercise-20261208.eprj3\",\"headless\":true},\"logs\":[],\"durationMs\":2537}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "1c2b2441fbd8b09a590b661bea67613f0be5e912471a0bd418fb3f0fd62a9ebe",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

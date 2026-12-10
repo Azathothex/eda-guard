@@ -1,0 +1,53 @@
+{
+  "schema": "eda_guard.delivery-reopened/v1",
+  "status": "PASS",
+  "builder": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\13_build_delivery.py",
+  "builder_sha256": "43e30c5f69dc0b93ea61da01f03ef8122ce46085dab19e9e08c66ba9bfc3c91f",
+  "bundle": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0",
+  "zip": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0.zip",
+  "zip_sha256": "f5ef678ff1185e1bc843d4b05d38e7ff15cc68b348c7efba8cff7d71ef169d8d",
+  "zip_size": 712372,
+  "manifest": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0\\MANIFEST.sha256.json",
+  "manifest_sha256": "2fd4c6f39ae4990ac91e480b03e26f12ee9462ca365581e7e51a2bfd310efd47",
+  "registered_file_count": 389,
+  "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0\\formal_cases\\transaction-20261211-approved\\REPORT.zh-CN.md",
+  "report_sha256": "aa35da1dd2bf45e423bf0bf258cb78fcdcaacdaa04ca4dd5b4a565ced4a94e37",
+  "report_relative_links_checked": 27,
+  "portable_summary": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\summary.json",
+  "portable_acceptance": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay\\installed-acceptance.json",
+  "case_exits": [
+    0,
+    2,
+    0,
+    2,
+    0
+  ],
+  "regression_exit": 0,
+  "regression_tail": [
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 74 tests in 7.323s",
+    "",
+    "OK"
+  ],
+  "relocation": {
+    "extracted_bundle": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\eda-guard-0.1.0",
+    "original_replay_output": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output",
+    "portable_replay_evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay",
+    "summary_sha256": "fe05e582ac480773097777987cb60096a7f19a42de727d1c4e26d3d3f3f76cf0",
+    "acceptance_sha256": "a786e7c2dd8eab65c2b625ff0dd06b92d9d824810e4532ec110b4b8352d8a268",
+    "case_exits": [
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    "strict_status": "PASS",
+    "strict_errors": [],
+    "regression_exit": 0,
+    "registered_files_unchanged_after_execution": true,
+    "scope": "Actual ZIP extraction into a new Unicode/space path; installed venv module replay; no native EDA"
+  },
+  "core_source_and_wheel_unchanged": true
+}

@@ -1,0 +1,32 @@
+{
+  "event": "command_execution",
+  "label": "DUAL_BASELINE",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "eda_guard",
+    "--baseline",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\BASELINE\\divider.net",
+    "--candidate",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\MODIFIED\\divider.net",
+    "--contract",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\candidate-contract.json",
+    "--identity",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\identity-baseline.json",
+    "--authorization",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\authorization.json",
+    "--pretty",
+    "--baseline-contract",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\divider_contract.json"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\baseline-product",
+  "started_utc": "2026-12-10T20:58:39.783072+00:00",
+  "exit_status": 2,
+  "stdout": "",
+  "stderr": "usage: __main__.py [-h] --baseline BASELINE --candidate CANDIDATE --contract\r\n                   CONTRACT --identity IDENTITY\r\n                   [--authorization AUTHORIZATION] [--output OUTPUT]\r\n                   [--pretty]\r\n__main__.py: error: unrecognized arguments: --baseline-contract D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\divider_contract.json\r\n",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\DUAL_BASELINE.stdout.txt",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\formal-contract-upgrade-20261211-045209235\\DUAL_BASELINE.stderr.txt",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "a83a964f4e1872755fe6cf99be94675308bd93578394b5d9f9642198997c4cf5"
+}

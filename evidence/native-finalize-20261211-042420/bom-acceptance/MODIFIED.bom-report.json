@@ -1,0 +1,29 @@
+{
+  "schema": "eda_guard.bom-report/v1",
+  "case": "MODIFIED",
+  "sources": {
+    "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-041206-693001\\MODIFIED\\divider.net",
+    "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-041206-693001\\MODIFIED\\divider-bom.csv"
+  },
+  "status": "REJECT",
+  "findings": [
+    {
+      "code": "MATERIAL_VALUE_CONFLICT",
+      "message": "Value conflicts with 基线声明约束 1.0E+4 ohm for ('UNI-ROYAL(厚声)', '0603WAF1002T5E', 'LCSC', 'C25804')",
+      "status": "REJECT",
+      "designator": "R2",
+      "source_line": 4
+    }
+  ],
+  "checked_designators": [
+    "J1",
+    "R1",
+    "R2"
+  ],
+  "bom_sha256": "572efbde427fed5774f88dd8b89935e0bb2f93d8edf6acaf7265b360e15e0272",
+  "netlist_sha256": "a078596b19f506724b4eaa66d68f1937f8caa9f1b9dc39878f1a07d069643b16",
+  "material_constraint_source_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+  "basis": "基线声明约束",
+  "manufacturer_spec_verified": false,
+  "physical_part_verified": false
+}

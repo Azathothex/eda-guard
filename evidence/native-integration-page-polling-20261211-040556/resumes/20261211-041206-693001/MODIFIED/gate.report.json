@@ -1,0 +1,144 @@
+{
+  "authorized_changes": [
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Value",
+      "from_net_members": [],
+      "from_value": "10kΩ",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ"
+    }
+  ],
+  "baseline_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N1": [
+        "R2-1",
+        "R1-2"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "J1-1",
+        "R1-1"
+      ]
+    },
+    "r1_ohm": "10000",
+    "r2_ohm": "10000",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "candidate_rules": {
+    "findings": [
+      {
+        "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+        "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+      },
+      {
+        "code": "WORST_CASE_OUT_OF_RANGE",
+        "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+      }
+    ],
+    "nominal_output_v": "0.3",
+    "observed_topology": {
+      "$1N1": [
+        "R2-1",
+        "R1-2"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "J1-1",
+        "R1-1"
+      ]
+    },
+    "r1_ohm": "10000",
+    "r2_ohm": "1000",
+    "status": "REJECT",
+    "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+    "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+  },
+  "comparison": {
+    "changes": [
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Name",
+        "from_net_members": [],
+        "from_value": "10kΩ",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Value",
+        "from_net_members": [],
+        "from_value": "10kΩ",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ"
+      }
+    ],
+    "identity_basis": "explicit",
+    "unmatched_baseline": [],
+    "unmatched_candidate": []
+  },
+  "exit_code": 2,
+  "findings": [
+    {
+      "code": "UNAUTHORIZED_CHANGE",
+      "message": "No exact authorization for ('R2', 'Name', '10kΩ', '1kΩ')."
+    },
+    {
+      "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+      "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+    },
+    {
+      "code": "WORST_CASE_OUT_OF_RANGE",
+      "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+    }
+  ],
+  "schema": "eda_guard.report/v1",
+  "scope": {
+    "native_eda_checks": false,
+    "physical_measurement": false,
+    "release_signoff": false,
+    "spice": false
+  },
+  "sources": {
+    "baseline": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    },
+    "candidate": {
+      "format_version": "2.0",
+      "name": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-041206-693001\\MODIFIED\\divider.net",
+      "sha256": "a078596b19f506724b4eaa66d68f1937f8caa9f1b9dc39878f1a07d069643b16"
+    }
+  },
+  "status": "REJECT",
+  "unauthorized_changes": [
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Name",
+      "from_net_members": [],
+      "from_value": "10kΩ",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ"
+    }
+  ],
+  "unused_authorizations": []
+}

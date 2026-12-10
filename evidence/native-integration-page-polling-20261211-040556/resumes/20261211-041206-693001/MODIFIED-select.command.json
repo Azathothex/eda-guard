@@ -1,0 +1,27 @@
+{
+  "event": "command_execution",
+  "label": "MODIFIED-select",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "62c4e3ae-408c-4731-bb56-0ca693a8e8be",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "\nawait new Promise(resolve => setTimeout(resolve, 5000));\nconst expected = __CLI__.args;\nconst opened = await eda.dmt_Project.openProject(expected.projectUuid);\nlet project = null;\nlet ready = false;\nlet polls = 0;\nfor (; polls < 100; polls++) {\n  project = await eda.dmt_Project.getCurrentProjectInfo();\n  ready = project?.uuid === expected.projectUuid &&\n    (project?.data || []).some(board =>\n      (board.schematic?.page || []).some(page => page.uuid === expected.pageUuid));\n  if (ready) break;\n  await new Promise(resolve => setTimeout(resolve, 500));\n}\nreturn {opened, ready, polls, project};\n",
+    "--timeout",
+    "70000",
+    "--args",
+    "{\"projectUuid\": \"80c4b54d235c4e7f468922f76f2a96061bddd2a114eaf1aa1b8a3aff27fa32b4\", \"pageUuid\": \"43429c2caed79260\"}"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:12:55.563124+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"opened\":true,\"ready\":true,\"polls\":0,\"project\":{\"itemType\":\"Project\",\"uuid\":\"80c4b54d235c4e7f468922f76f2a96061bddd2a114eaf1aa1b8a3aff27fa32b4\",\"friendlyName\":\"EdaProof-CLI-Exercise-20261208\",\"name\":\"/EdaProof-CLI-Exercise-20261208\",\"teamUuid\":\"724540dd12d54fc39e536079e7a6d0ac\",\"description\":\"Disposable CLI feasibility exercise: two-resistor divider; no physical measurements.\",\"data\":[{\"itemType\":\"Board\",\"name\":\"Board1\",\"schematic\":{\"itemType\":\"Schematic\",\"uuid\":\"ca5225d6567bb706\",\"name\":\"Schematic1\",\"page\":[{\"itemType\":\"Schematic Page\",\"uuid\":\"43429c2caed79260\",\"name\":\"P1\",\"parentSchematicUuid\":\"ca5225d6567bb706\",\"showTitleBlock\":true,\"titleBlockData\":{\"Symbol\":{\"showTitle\":false,\"showValue\":false,\"value\":\"Drawing-Symbol_A4\"},\"Company\":{\"showTitle\":false,\"showValue\":false,\"value\":\"嘉立创EDA\"},\"Drawed\":{\"showTitle\":false,\"showValue\":true,\"value\":\"\"},\"Reviewed\":{\"showTitle\":false,\"showValue\":true,\"value\":\"\"},\"Part Number\":{\"showTitle\":false,\"showValue\":true,\"value\":\"\"},\"Version\":{\"showTitle\":false,\"showValue\":false,\"value\":\"V1.0\"},\"Page Size\":{\"showTitle\":false,\"showValue\":false,\"value\":\"A4\"},\"@Project Name\":{\"showTitle\":false,\"showValue\":false,\"value\":\"EdaProof-CLI-Exercise-20261208\"},\"@Update Date\":{\"showTitle\":false,\"showValue\":false,\"value\":\"2026-12-08\"},\"@Create Date\":{\"showTitle\":false,\"showValue\":false,\"value\":\"2026-12-08\"},\"Device\":{\"showTitle\":null,\"showValue\":null,\"value\":\"Drawing-Symbol_A4\"},\"@Board Name\":{\"showTitle\":null,\"showValue\":null,\"value\":\"Board1\"},\"@Page Name\":{\"showTitle\":null,\"showValue\":null,\"value\":\"P1\"},\"@Create Time\":{\"showTitle\":null,\"showValue\":null,\"value\":\"22:42:14\"},\"@Page Count\":{\"showTitle\":null,\"showValue\":null,\"value\":1},\"@Page No\":{\"showTitle\":null,\"showValue\":null,\"value\":1},\"@Schematic Name\":{\"showTitle\":null,\"showValue\":null,\"value\":\"Schematic1\"},\"@Update Time\":{\"showTitle\":null,\"showValue\":null,\"value\":\"22:42:14\"},\"@Assembly Variant\":{\"showTitle\":null,\"showValue\":null,\"value\":\"Basic\"},\"Border\":{\"showTitle\":null,\"showValue\":null,\"value\":\"1\"},\"Title Block Position\":{\"showTitle\":null,\"showValue\":null,\"value\":\"3\"},\"Size\":{\"showTitle\":null,\"showValue\":null,\"value\":\"A4\"},\"Width\":{\"showTitle\":null,\"showValue\":null,\"value\":1170},\"Height\":{\"showTitle\":null,\"showValue\":null,\"value\":825},\"Region Start\":{\"showTitle\":null,\"showValue\":null,\"value\":\"1\"},\"X Region Count\":{\"showTitle\":null,\"showValue\":null,\"value\":6},\"Y Region Count\":{\"showTitle\":null,\"showValue\":null,\"value\":4},\"Blade Width\":{\"showTitle\":null,\"showValue\":null,\"value\":10},\"Color\":{\"showTitle\":null,\"showValue\":null,\"value\":\"\"},\"Title Block\":{\"showTitle\":null,\"showValue\":null,\"value\":\"1\"},\"Name\":{\"showTitle\":null,\"showValue\":null,\"value\":\"\"},\"Description\":{\"showTitle\":null,\"showValue\":null,\"value\":\"\"},\"ID\":{}}}],\"parentProjectUuid\":\"80c4b54d235c4e7f468922f76f2a96061bddd2a114eaf1aa1b8a3aff27fa32b4\",\"parentBoardName\":\"Board1\"},\"pcb\":{\"itemType\":\"PCB\",\"name\":\"PCB1\",\"uuid\":\"033ba45594fb5d11\",\"parentBoardName\":\"Board1\",\"parentProjectUuid\":\"80c4b54d235c4e7f468922f76f2a96061bddd2a114eaf1aa1b8a3aff27fa32b4\"},\"parentProjectUuid\":\"80c4b54d235c4e7f468922f76f2a96061bddd2a114eaf1aa1b8a3aff27fa32b4\"},{\"itemType\":\"Panel\",\"uuid\":\"62d9cea0c2993c0e\",\"name\":\"Panel1\",\"parentProjectUuid\":\"80c4b54d235c4e7f468922f76f2a96061bddd2a114eaf1aa1b8a3aff27fa32b4\"}]}},\"logs\":[],\"durationMs\":5115}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "dc745130112ca02e4493858e9d63125b1deb1a67fdf366041099fa4acb2b8466",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

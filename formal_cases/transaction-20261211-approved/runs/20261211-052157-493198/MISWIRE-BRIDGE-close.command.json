@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "MISWIRE-BRIDGE-close",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "session",
+    "close",
+    "--session",
+    "883f5542-51c8-421d-8f6c-65ac328136b4",
+    "--destroy"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:22:43.173647+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"sessionId\":\"883f5542-51c8-421d-8f6c-65ac328136b4\",\"status\":\"closed\",\"headless\":true},\"logs\":[],\"durationMs\":42}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "df89df702a21937c18eb7df1111b26278d679110246271959bbc80588bbb56bb",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

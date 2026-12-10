@@ -1,0 +1,82 @@
+{
+  "status": "LOCAL_DELIVERY_COMPLETE_EXTERNAL_AUTH_PENDING",
+  "project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "delivery": {
+    "zip": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0.zip",
+    "sha256": "f5ef678ff1185e1bc843d4b05d38e7ff15cc68b348c7efba8cff7d71ef169d8d",
+    "size": 712372,
+    "relocated_case_exits": [
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    "regression_exit": 0
+  },
+  "video": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\eda-guard-demo.zh-CN.mp4",
+    "sha256": "d64221178cdd08e15974c63a829ed0e7cd1447cfb34172a059883dc42f122ab6",
+    "bytes": 2212915,
+    "duration_seconds": 120.0,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "audio": false,
+    "previews": [
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\01-004s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\02-017s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\03-030s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\04-043s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\05-058s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\06-072s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\07-088s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\08-101s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\09-115s.jpg"
+    ]
+  },
+  "preflight": {
+    "status": "NEEDS_GITHUB_AUTH",
+    "runner_exit_status": 5,
+    "github_auth_exit": 1,
+    "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-20261211-055020-184706\\summary.json"
+  },
+  "roles": [
+    {
+      "role": "MODIFIED_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+      "bytes": 165896,
+      "sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+    },
+    {
+      "role": "DIFF_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+      "bytes": 2952,
+      "sha256": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280"
+    },
+    {
+      "role": "VERIFICATION.txt",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+      "bytes": 2990727,
+      "sha256": "4d77792665441f4d5758ce139c15c46a3937d5985c1bba1475d31dcc51f5e0ab"
+    },
+    {
+      "role": "ROLLBACK.sh",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh",
+      "bytes": 395,
+      "sha256": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+    }
+  ],
+  "newly_recorded_command_count": 62,
+  "preserved_failure_demo_runs": [
+    "20261211-054014-009812",
+    "20261211-054158-606608",
+    "20261211-054339-950972",
+    "20261211-054406-426228"
+  ],
+  "scope": "Theory and native export only; no SPICE or hardware measurement. No remote published and no contest work submitted.",
+  "public_scope_review": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\local-delivery-finalization-20261211-055139-487115\\public-scope-review.json",
+  "git_preparation_records": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\git-finalization-20261211"
+}

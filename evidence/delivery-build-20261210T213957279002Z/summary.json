@@ -1,0 +1,51 @@
+{
+  "schema": "eda_guard.delivery-build/v1",
+  "status": "PASS",
+  "source_replay": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0",
+  "zip": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0.zip",
+  "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z",
+  "started_at": "2026-12-10T21:39:57.280206+00:00",
+  "runner_sha256": "43e30c5f69dc0b93ea61da01f03ef8122ce46085dab19e9e08c66ba9bfc3c91f",
+  "file_count": 389,
+  "uncompressed_file_bytes": 2822915,
+  "manifest_sha256": "2fd4c6f39ae4990ac91e480b03e26f12ee9462ca365581e7e51a2bfd310efd47",
+  "report_included": true,
+  "zip_sha256": "f5ef678ff1185e1bc843d4b05d38e7ff15cc68b348c7efba8cff7d71ef169d8d",
+  "zip_size": 712372,
+  "relocation": {
+    "extracted_bundle": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\eda-guard-0.1.0",
+    "original_replay_output": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output",
+    "portable_replay_evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\delivery-build-20261210T213957279002Z\\portable-replay",
+    "summary_sha256": "fe05e582ac480773097777987cb60096a7f19a42de727d1c4e26d3d3f3f76cf0",
+    "acceptance_sha256": "a786e7c2dd8eab65c2b625ff0dd06b92d9d824810e4532ec110b4b8352d8a268",
+    "case_exits": [
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    "strict_status": "PASS",
+    "strict_errors": [],
+    "regression_exit": 0,
+    "registered_files_unchanged_after_execution": true,
+    "scope": "Actual ZIP extraction into a new Unicode/space path; installed venv module replay; no native EDA"
+  },
+  "commands": [
+    {
+      "path": "commands/01-extracted-portable-replay.command.json",
+      "sha256": "5d9d794b02b9c69bbbd9fec5a51a2d2619e03de9719ce029409a2f0f505b9294",
+      "label": "extracted-portable-replay",
+      "exit_status": 0
+    },
+    {
+      "path": "commands/02-extracted-source-regression.command.json",
+      "sha256": "be84b1e151ac784235d3d6a9b43b92fb6785c817257c5699845568a548fdfefd",
+      "label": "extracted-source-regression",
+      "exit_status": 0
+    }
+  ],
+  "wall_seconds": 44.787533700000495,
+  "ended_at": "2026-12-10T21:40:42.067953+00:00"
+}

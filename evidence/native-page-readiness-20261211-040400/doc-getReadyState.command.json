@@ -1,0 +1,22 @@
+{
+  "event": "command_execution",
+  "label": "doc-getReadyState",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "DMT_Project",
+    "--method-name",
+    "getReadyState"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T20:04:07.463641+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"title\":\"获取当前工程的就绪状态\",\"remarks\":\"返回工程的就绪阶段（未加载 / 加载中 / 就绪 / 失败），无需依赖业务数据推断\",\"visibility\":\"alpha\",\"params\":[],\"returns\":{\"type\":\"EDMT_ProjectReadyState\",\"description\":\"当前工程的就绪状态\"},\"isAsync\":true},\"logs\":[],\"durationMs\":850}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "b12aab6518c2c5a501924af9b63926fab22e30177e319ae3f54a79044d5b3b4b",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

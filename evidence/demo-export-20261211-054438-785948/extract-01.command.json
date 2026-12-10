@@ -1,0 +1,29 @@
+{
+  "event": "command_execution",
+  "label": "extract-01",
+  "argv": [
+    "E:\\DSH\\tools\\ffmpeg\\bin\\ffmpeg.EXE",
+    "-hide_banner",
+    "-nostdin",
+    "-loglevel",
+    "error",
+    "-n",
+    "-ss",
+    "4",
+    "-i",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\eda-guard-demo.zh-CN.mp4",
+    "-frames:v",
+    "1",
+    "-q:v",
+    "2",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\01-004s.jpg"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948",
+  "started_at": "2026-12-10T21:45:39.549135+00:00",
+  "exit_status": 0,
+  "wall_seconds": 1.2759642000019085,
+  "stdout": "",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr": "",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

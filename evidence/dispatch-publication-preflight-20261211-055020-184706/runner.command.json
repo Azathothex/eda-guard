@@ -1,0 +1,25 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\16_publication_preflight.py",
+    "--bundle",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\releases\\eda-guard-0.1.0.zip",
+    "--video",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\eda-guard-demo.zh-CN.mp4",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\publication-preflight-20261211-055020-184706",
+    "--gh",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\tools\\github-cli\\gh_2.106.1_windows_amd64\\bin\\gh.exe"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:50:20.185701+00:00",
+  "exit_status": 5,
+  "stdout": "{\"event\": \"command_finished\", \"label\": \"git-repository-root\", \"exit_status\": 0, \"launch_succeeded\": true}\r\n{\"event\": \"command_finished\", \"label\": \"git-head\", \"exit_status\": 0, \"launch_succeeded\": true}\r\n{\"event\": \"command_finished\", \"label\": \"git-worktree-status\", \"exit_status\": 0, \"launch_succeeded\": true}\r\n{\"event\": \"command_finished\", \"label\": \"github-auth-status\", \"exit_status\": 1, \"launch_succeeded\": true}\r\n{\"status\": \"NEEDS_GITHUB_AUTH\", \"runner_exit_status\": 5, \"summary\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\publication-preflight-20261211-055020-184706\\\\summary.json\"}\r\n",
+  "stderr": "",
+  "stdout_sha256": "afc221089e3f567d3a5256854bc96e1227695c99911cf17d5e514368f442c291",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

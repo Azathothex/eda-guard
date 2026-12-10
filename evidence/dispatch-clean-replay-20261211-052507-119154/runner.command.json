@@ -1,0 +1,22 @@
+{
+  "event": "command_execution",
+  "label": "runner",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\12_clean_replay.py",
+    "--transaction",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:25:07.120154+00:00",
+  "exit_status": 0,
+  "stdout": "{\"event\": \"command_finished\", \"label\": \"create-venv\", \"exit_status\": 0, \"wall_seconds\": 18.2066}\r\n{\"event\": \"command_finished\", \"label\": \"build-wheel-offline\", \"exit_status\": 2, \"wall_seconds\": 8.6075}\r\n{\"event\": \"command_finished\", \"label\": \"install-build-tools-in-venv\", \"exit_status\": 0, \"wall_seconds\": 16.329}\r\n{\"event\": \"command_finished\", \"label\": \"build-wheel-after-tools\", \"exit_status\": 0, \"wall_seconds\": 12.6371}\r\n{\"event\": \"command_finished\", \"label\": \"install-wheel-offline\", \"exit_status\": 0, \"wall_seconds\": 7.7404}\r\n{\"event\": \"command_finished\", \"label\": \"probe-installed-package\", \"exit_status\": 0, \"wall_seconds\": 0.71}\r\n{\"event\": \"command_finished\", \"label\": \"module-help\", \"exit_status\": 0, \"wall_seconds\": 0.5095}\r\n{\"event\": \"command_finished\", \"label\": \"console-help\", \"exit_status\": 0, \"wall_seconds\": 0.8148}\r\n{\"event\": \"command_finished\", \"label\": \"CG-001\", \"exit_status\": 0, \"wall_seconds\": 0.5767}\r\n{\"event\": \"command_finished\", \"label\": \"CG-002\", \"exit_status\": 2, \"wall_seconds\": 0.5528}\r\n{\"event\": \"command_finished\", \"label\": \"CG-003-CLEAN\", \"exit_status\": 0, \"wall_seconds\": 0.5687}\r\n{\"event\": \"command_finished\", \"label\": \"CG-003-MISWIRE\", \"exit_status\": 2, \"wall_seconds\": 0.5647}\r\n{\"event\": \"command_finished\", \"label\": \"ROLLBACK\", \"exit_status\": 0, \"wall_seconds\": 0.5933}\r\n{\"event\": \"command_finished\", \"label\": \"installed-strict-bom-fingerprint\", \"exit_status\": 0, \"wall_seconds\": 1.0821}\r\n{\"status\": \"PASS\", \"summary\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\clean-replay-20261211-052507-095728\\\\summary.json\"}\r\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "c8465c89ee25f72788a0a8e410128a69b3bd9a08a10d94428596d424c89d0b05",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

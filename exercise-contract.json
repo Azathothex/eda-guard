@@ -1,0 +1,12 @@
+{
+  "kind": "single-fixture-cli-smoke-test",
+  "voltage_V": 3.3,
+  "nominal_output_range_V": [1.64, 1.66],
+  "worst_case_output_range_V": [1.63, 1.67],
+  "resistor_tolerance_fraction": {"R1": 0.01, "R2": 0.01},
+  "input_net": "VIN_3V3",
+  "ground_net": "GND",
+  "expected_terminals": [["J1-1", "R1-1"], ["R1-2", "R2-1"], ["J1-2", "R2-2"]],
+  "assumptions": "Ideal 3.3 V input at J1; unloaded linear positive-resistor DC divider. Not SPICE or a physical measurement.",
+  "fault_injection": "Candidate changes only R2.Value from 10kΩ to 1kΩ; original 10k device identity/MPN is deliberately retained. This is not a valid production part replacement."
+}

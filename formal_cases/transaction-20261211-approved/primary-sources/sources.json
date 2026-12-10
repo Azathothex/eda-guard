@@ -1,0 +1,254 @@
+{
+  "schema": "eda_device_primary_sources/v1",
+  "created_at_utc": "2026-12-10T20:55:04.194795+00:00",
+  "selection_parameters": {
+    "manufacturer": "UNI-ROYAL",
+    "manufacturer_part_number": "0603WAF1001T5E",
+    "supplier": "LCSC / SZLCSC",
+    "supplier_part_number": "C21190",
+    "resistance_ohm": 1000,
+    "tolerance_percent": 1,
+    "package_imperial": "0603",
+    "nominal_body_mm": {
+      "length": 1.6,
+      "width": 0.8,
+      "height": 0.45
+    },
+    "rated_power_mW": 100,
+    "required_match": [
+      "UNI-ROYAL",
+      "0603WAF1001T5E",
+      "C21190",
+      "1000 ohm",
+      "1 percent tolerance",
+      "0603 imperial"
+    ],
+    "manufacturer_code_segments": [
+      "0603",
+      "WA",
+      "F",
+      "1001",
+      "T",
+      "5",
+      "E"
+    ],
+    "manufacturer_code_meanings": {
+      "0603": "package size",
+      "WA": "standard 0.100 W rated power",
+      "F": "1 percent tolerance",
+      "1001": "100 x 10^1 ohm = 1000 ohm",
+      "T": "tape and reel",
+      "5": "5000 pieces per reel",
+      "E": "standard product"
+    }
+  },
+  "evidence_scope": {
+    "source_declarations": true,
+    "physical_measurement": false,
+    "eda_verification": false,
+    "inventory_verified": false,
+    "project_modified": false
+  },
+  "sources": [
+    {
+      "role": "manufacturer_datasheet",
+      "source_url": "https://www.uni-royal.cn/en/images/userfile/file/1787191973c56505e6d9ab55c7.pdf",
+      "final_url": "https://www.uni-royal.cn/en/images/userfile/file/1787191973c56505e6d9ab55c7.pdf",
+      "fetch_started_at_utc": "2026-12-10T20:55:02.288763+00:00",
+      "fetched_at_utc": "2026-12-10T20:55:03.396783+00:00",
+      "http_status": 200,
+      "response_headers": {
+        "Server": "Tengine",
+        "Content-Type": "application/pdf",
+        "Content-Length": "736886",
+        "Connection": "close",
+        "Strict-Transport-Security": "max-age=5184000",
+        "Date": "Wed, 25 Nov 2026 10:40:05 GMT",
+        "Last-Modified": "Thu, 20 Aug 2026 02:12:53 GMT",
+        "ETag": "\"6a8662a5-b3e76\"",
+        "Accept-Ranges": "bytes",
+        "Via": "cache7.l2cn2605[0,25,200-0,H], cache58.l2cn2605[28,0], cache6.cn4475[147,183,200-0,M], cache6.cn4475[187,0]",
+        "Age": "1332898",
+        "Ali-Swift-Global-Savetime": "1795603205",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Thu, 10 Dec 2026 20:55:03 GMT",
+        "X-Swift-CacheTime": "29771102",
+        "Cache-Control": "max-age=31104000",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "dec0bb9a17969361028704379e"
+      },
+      "local_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-device-primary-20261210T205502Z\\manufacturer-thick-film-chip-v11.pdf",
+      "bytes": 736886,
+      "sha256": "d27e4cdcdf8fdb4c066ff6030cfc1f46b99efe2a38fe5673fa18a2ee4c7220d3",
+      "content_checks": {
+        "is_pdf": true
+      },
+      "verification": {
+        "reopened_at_utc": "2026-12-10T20:56:02.477494+00:00",
+        "sha256_matches": true,
+        "size_matches": true
+      },
+      "pdf_checks": {
+        "page_count": 12,
+        "contains_v11": true,
+        "contains_0603": true,
+        "contains_1001": false,
+        "contains_manufacturer": true,
+        "literal_full_mpn_present": false,
+        "resistance_code_note": "Manufacturer page 2 defines the <=1% four-digit E-96 rule; 1001 = 100 x 10^1 ohm is a derivation. The exact full MPN and supplier number are declared on the supplier product pages."
+      },
+      "document_observations": {
+        "title": "Thick Film Chip Resistors",
+        "version": "V.11",
+        "document_date": "2026-03-17",
+        "coding_rule_page_1_based": 2,
+        "dimensions_page_1_based": 4,
+        "ratings_page_1_based": 5,
+        "rated_voltage_rule_page_1_based": 6
+      }
+    },
+    {
+      "role": "supplier_product_page",
+      "source_url": "https://www.lcsc.com/product-detail/C21190.html",
+      "final_url": "https://www.lcsc.com/product-detail/C21190.html",
+      "fetch_started_at_utc": "2026-12-10T20:55:02.321198+00:00",
+      "fetched_at_utc": "2026-12-10T20:55:04.188430+00:00",
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "From": "spw",
+        "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+        "Cross-Origin-Embedder-Policy": "same-origin",
+        "x-device-type": "desktop",
+        "ETag": "\"vmnrq9ywuz95tu\"",
+        "J-Trace-ID": "1f3b9b32f0b7c8f0c5ddc7154974b896",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Vary": "Accept-Encoding",
+        "Date": "Thu, 10 Dec 2026 20:55:03 GMT",
+        "Transfer-Encoding": "chunked",
+        "Connection": "Transfer-Encoding",
+        "Alt-Svc": "h3=\":443\"; ma=93600",
+        "Akamai-Cache-Status": "Miss from child, Miss from parent",
+        "Akamai-GRN": "0.ce100217.1796936103.179c088",
+        "Strict-Transport-Security": "max-age=31536000 ; includeSubDomains ; preload"
+      },
+      "local_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-device-primary-20261210T205502Z\\lcsc-C21190.raw.html",
+      "bytes": 428446,
+      "sha256": "847f8d39599f3c04cdd38563ad5082bdb1f0dbdcfdfcd5dbc5d0e6abc7e0a5c8",
+      "content_checks": {
+        "is_html": true,
+        "contains_mpn": true,
+        "contains_supplier_part": true,
+        "contains_antibot_challenge": false
+      },
+      "omitted_response_headers": [
+        "Set-Cookie"
+      ],
+      "verification": {
+        "reopened_at_utc": "2026-12-10T20:56:02.480498+00:00",
+        "sha256_matches": true,
+        "size_matches": true
+      }
+    },
+    {
+      "role": "supplier_product_page",
+      "source_url": "https://item.szlcsc.com/21904.html",
+      "fetch_started_at_utc": "2026-12-10T20:55:32.908235+00:00",
+      "fetched_at_utc": "2026-12-10T20:55:33.697698+00:00",
+      "attempts": [
+        {
+          "fetch_started_at_utc": "2026-12-10T20:55:02.384452+00:00",
+          "fetched_at_utc": "2026-12-10T20:55:03.392786+00:00",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 405: Not Allowed",
+          "http_status": 405
+        },
+        {
+          "fetch_started_at_utc": "2026-12-10T20:55:32.908235+00:00",
+          "fetched_at_utc": "2026-12-10T20:55:33.697698+00:00",
+          "http_status": 200,
+          "final_url": "https://item.szlcsc.com/21904.html",
+          "response_headers": {
+            "Server": "Tengine",
+            "Content-Type": "text/html; charset=utf-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "close",
+            "Date": "Thu, 10 Dec 2026 20:55:33 GMT",
+            "Vary": "Accept-Encoding",
+            "from": "spg",
+            "Cross-Origin-Opener-Policy": "same-origin",
+            "Cross-Origin-Embedder-Policy": "same-origin",
+            "Cache-Control": "public, must-revalidate",
+            "X-Powered-By": "Next.js",
+            "ETag": "\"gbdh1n0omf30d5\"",
+            "J-Trace-ID": "2f808536ad69432f968a179d74a8d433",
+            "Via": "cache32.l2cn7478[279,279,200-0,M], cache33.l2cn7478[280,0], cache20.cn7150[349,348,200-0,M], cache10.cn7150[350,0]",
+            "Ali-Swift-Global-Savetime": "1796936133",
+            "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+            "X-Swift-SaveTime": "Thu, 10 Dec 2026 20:55:33 GMT",
+            "X-Swift-CacheTime": "600",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+            "Timing-Allow-Origin": "*",
+            "EagleId": "1bdd619e17969361330724942e"
+          },
+          "local_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-device-primary-20261210T205502Z\\szlcsc-21904.raw.html",
+          "bytes": 147530,
+          "sha256": "a8c011f68b7ff2cb1dda7d6532dab6497674265e0b16c1fc4e62ae1694ca9018",
+          "content_checks": {
+            "is_html": true,
+            "contains_mpn": true,
+            "contains_supplier_part": true
+          },
+          "omitted_response_headers": [
+            "Set-Cookie"
+          ]
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://item.szlcsc.com/21904.html",
+      "response_headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Date": "Thu, 10 Dec 2026 20:55:33 GMT",
+        "Vary": "Accept-Encoding",
+        "from": "spg",
+        "Cross-Origin-Opener-Policy": "same-origin",
+        "Cross-Origin-Embedder-Policy": "same-origin",
+        "Cache-Control": "public, must-revalidate",
+        "X-Powered-By": "Next.js",
+        "ETag": "\"gbdh1n0omf30d5\"",
+        "J-Trace-ID": "2f808536ad69432f968a179d74a8d433",
+        "Via": "cache32.l2cn7478[279,279,200-0,M], cache33.l2cn7478[280,0], cache20.cn7150[349,348,200-0,M], cache10.cn7150[350,0]",
+        "Ali-Swift-Global-Savetime": "1796936133",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Thu, 10 Dec 2026 20:55:33 GMT",
+        "X-Swift-CacheTime": "600",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "1bdd619e17969361330724942e"
+      },
+      "local_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-device-primary-20261210T205502Z\\szlcsc-21904.raw.html",
+      "bytes": 147530,
+      "sha256": "a8c011f68b7ff2cb1dda7d6532dab6497674265e0b16c1fc4e62ae1694ca9018",
+      "content_checks": {
+        "is_html": true,
+        "contains_mpn": true,
+        "contains_supplier_part": true
+      },
+      "omitted_response_headers": [
+        "Set-Cookie"
+      ],
+      "verification": {
+        "reopened_at_utc": "2026-12-10T20:56:02.696939+00:00",
+        "sha256_matches": true,
+        "size_matches": true
+      }
+    }
+  ],
+  "updated_at_utc": "2026-12-10T20:55:33.701465+00:00",
+  "raw_response_bodies_preserved": true,
+  "verified_at_utc": "2026-12-10T20:56:04.904705+00:00",
+  "finalized_at_utc": "2026-12-10T20:56:47.908218+00:00"
+}

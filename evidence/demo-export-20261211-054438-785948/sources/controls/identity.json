@@ -1,0 +1,7 @@
+{
+  "pairs": [
+    {"baseline_ref": "J1", "candidate_ref": "J1"},
+    {"baseline_ref": "R1", "candidate_ref": "R1"},
+    {"baseline_ref": "R2", "candidate_ref": "R2"}
+  ]
+}

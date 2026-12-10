@@ -1,0 +1,21 @@
+{
+  "event": "command_execution",
+  "label": "open",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--headless",
+    "true",
+    "--path",
+    "D:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-20261211-034348/inputs/BASELINE/EdaProof-CLI-Exercise-20261208.eprj3"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T19:47:21.734056+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"sessionId\":\"b69052cf-e5fb-4799-bc42-493f90d71432\",\"renderId\":2,\"path\":\"D:/Apps/codex++/projects/eda-proof-preflight/evidence/native-integration-20261211-034348/inputs/BASELINE/EdaProof-CLI-Exercise-20261208.eprj3\",\"headless\":true},\"logs\":[],\"durationMs\":4351}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "3f37f58705f985ea41616eac57cbb5b7a62a1a0024994ca49da2b706ca52036a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

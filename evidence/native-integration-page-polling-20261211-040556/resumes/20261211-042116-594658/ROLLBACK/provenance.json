@@ -1,0 +1,22 @@
+{
+  "copied_project": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\inputs\\ROLLBACK\\EdaProof-CLI-Exercise-20261208.eprj3",
+  "project_uuid": "8c9a3505d83e62c4cedf250e3d807c1ddb05b9c0a6ec16ed3bf7fef7d7a290ae",
+  "page_uuid": "43429c2caed79260",
+  "project_identity_verified": true,
+  "source_schematic_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-042116-594658\\ROLLBACK\\divider.net",
+  "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+  "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-042116-594658\\ROLLBACK\\divider-bom.csv",
+  "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+  "bom_designators": [
+    "J1",
+    "R1",
+    "R2"
+  ],
+  "native_drc": {
+    "passed": true,
+    "violationCount": 0,
+    "violations": []
+  },
+  "schematic_sha256_after_close": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0"
+}

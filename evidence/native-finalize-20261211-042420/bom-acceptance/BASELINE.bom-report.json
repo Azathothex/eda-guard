@@ -1,0 +1,21 @@
+{
+  "schema": "eda_guard.bom-report/v1",
+  "case": "BASELINE",
+  "sources": {
+    "netlist": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\divider.net",
+    "bom": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\divider-bom.csv"
+  },
+  "status": "PASS",
+  "findings": [],
+  "checked_designators": [
+    "J1",
+    "R1",
+    "R2"
+  ],
+  "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+  "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+  "material_constraint_source_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+  "basis": "基线声明约束",
+  "manufacturer_spec_verified": false,
+  "physical_part_verified": false
+}

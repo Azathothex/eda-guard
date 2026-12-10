@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "normalization": "Complete component attribute maps and physical-pin/pin-type nets; explicit net names preserved; generated $1N2/$1N1 aliases, attribute order and line endings normalized",
+  "normalized_sha256": "5406d293ede0a9abeb81570ce273fb9836a8d8ab86e1cf3c9ca64141696c3c44"
+}

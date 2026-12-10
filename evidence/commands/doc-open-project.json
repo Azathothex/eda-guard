@@ -1,0 +1,16 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "DMT_Project",
+    "--method-name",
+    "openProject"
+  ],
+  "started_at": "2026-12-08T14:52:29.880185+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"打开工程\",\"remarks\":\"本操作将会在 EDA 前端打开指定工程，如若原先已打开其它工程且有未保存的变更，执行本操作将直接丢失所有未保存的数据\",\"visibility\":\"public\",\"params\":[{\"name\":\"projectUuid\",\"type\":\"string\",\"description\":\"工程 UUID\",\"required\":true}],\"returns\":{\"type\":\"boolean\",\"description\":\"是否成功打开工程\"},\"example\":\"```javascript\\n// 1. 取当前工程 UUID（打开自身，避免切换到其它工程）\\nconst info = await eda.dmt_Project.getCurrentProjectInfo();\\nconst projectUuid = info.uuid;\\n\\n// 2. 打开该工程\\nconst opened = await eda.dmt_Project.openProject(projectUuid);\\n\\nconsole.log('opened:', opened);\\n```\",\"isAsync\":true},\"logs\":[],\"durationMs\":1193}\n",
+  "stderr": ""
+}

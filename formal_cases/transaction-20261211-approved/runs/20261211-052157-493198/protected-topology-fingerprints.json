@@ -1,0 +1,76 @@
+{
+  "BASELINE": {
+    "endpoint_partition": [
+      [
+        "J1-1",
+        "R1-1"
+      ],
+      [
+        "J1-2",
+        "R2-2"
+      ],
+      [
+        "R1-2",
+        "R2-1"
+      ]
+    ],
+    "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R2-2\"],[\"R1-2\",\"R2-1\"]]",
+    "sha256": "c84427b84e0c37d385ee19b4886bd44d43580a0b49cb28dfc863455bbc803774",
+    "profile": "All explicit fixture terminals; net labels excluded"
+  },
+  "AUTHORIZED_ECO": {
+    "endpoint_partition": [
+      [
+        "J1-1",
+        "R1-1"
+      ],
+      [
+        "J1-2",
+        "R2-2"
+      ],
+      [
+        "R1-2",
+        "R2-1"
+      ]
+    ],
+    "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R2-2\"],[\"R1-2\",\"R2-1\"]]",
+    "sha256": "c84427b84e0c37d385ee19b4886bd44d43580a0b49cb28dfc863455bbc803774",
+    "profile": "All explicit fixture terminals; net labels excluded"
+  },
+  "MISWIRE": {
+    "endpoint_partition": [
+      [
+        "J1-1",
+        "R1-1"
+      ],
+      [
+        "J1-2",
+        "R1-2",
+        "R2-1",
+        "R2-2"
+      ]
+    ],
+    "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R1-2\",\"R2-1\",\"R2-2\"]]",
+    "sha256": "4cf71c399eb6e130fb8d214bd2bfed1e5d8b33562918b3aae5fcbb324d22220e",
+    "profile": "All explicit fixture terminals; net labels excluded"
+  },
+  "ROLLBACK": {
+    "endpoint_partition": [
+      [
+        "J1-1",
+        "R1-1"
+      ],
+      [
+        "J1-2",
+        "R2-2"
+      ],
+      [
+        "R1-2",
+        "R2-1"
+      ]
+    ],
+    "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R2-2\"],[\"R1-2\",\"R2-1\"]]",
+    "sha256": "c84427b84e0c37d385ee19b4886bd44d43580a0b49cb28dfc863455bbc803774",
+    "profile": "All explicit fixture terminals; net labels excluded"
+  }
+}

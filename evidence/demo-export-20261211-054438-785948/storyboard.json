@@ -1,0 +1,1713 @@
+{
+  "schema": "eda_guard.demo-storyboard/v1",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "duration_seconds": 120,
+  "scenes": [
+    {
+      "index": 1,
+      "id": "purpose",
+      "duration_seconds": 10,
+      "start_seconds": 0,
+      "subtitle": "只改阻值也可能带来数值或连接问题。本片回放真实工程与命令记录。",
+      "image": "frames\\01-purpose.png",
+      "sha256": "6200318fc8f35ed81684e0af0cc1e9d6361263157219468209263550459f4426",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "电路护航：让每次改版可验收",
+          "bbox": [
+            96,
+            116,
+            902,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "AI 或人工改原理图之后，逐项核对真实变化和明确要求。",
+          "bbox": [
+            100,
+            205,
+            834,
+            234
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "01 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "只授权改一个阻值，",
+          "bbox": [
+            115,
+            314,
+            700,
+            379
+          ],
+          "size": 65
+        },
+        {
+          "text": "也要检查输出要求与引脚连接。",
+          "bbox": [
+            115,
+            401,
+            1025,
+            465
+          ],
+          "size": 65
+        },
+        {
+          "text": "真实输入",
+          "bbox": [
+            128,
+            611,
+            300,
+            653
+          ],
+          "size": 43
+        },
+        {
+          "text": "原生工程、网表与 BOM",
+          "bbox": [
+            128,
+            694,
+            492,
+            728
+          ],
+          "size": 34
+        },
+        {
+          "text": "确定性验收",
+          "bbox": [
+            713,
+            611,
+            928,
+            653
+          ],
+          "size": 43
+        },
+        {
+          "text": "属性授权 + 数值 + 拓扑",
+          "bbox": [
+            713,
+            694,
+            1075,
+            728
+          ],
+          "size": 34
+        },
+        {
+          "text": "可复查证据",
+          "bbox": [
+            1298,
+            611,
+            1513,
+            653
+          ],
+          "size": 43
+        },
+        {
+          "text": "命令、退出码与字节回滚",
+          "bbox": [
+            1298,
+            694,
+            1672,
+            728
+          ],
+          "size": 34
+        },
+        {
+          "text": "本片为真实 CLI 记录的视觉回放；非桌面实录，未进行硬件实测。",
+          "bbox": [
+            108,
+            886,
+            952,
+            915
+          ],
+          "size": 29
+        }
+      ],
+      "source_keys": [
+        "transaction-status.json"
+      ],
+      "native_image_crops": []
+    },
+    {
+      "index": 2,
+      "id": "baseline",
+      "duration_seconds": 14,
+      "start_seconds": 10,
+      "subtitle": "正确基线为10k/10k，精确3.3V输入，空载。理论输出1.65V，原要求通过。",
+      "image": "frames\\02-baseline.png",
+      "sha256": "d8ed013f6664dd95ae37d9b3e83cf1de41df31111a49582f85620501e9fe6354",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "CG-001：先证明正确基线通过",
+          "bbox": [
+            96,
+            116,
+            946,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "输入条件写进合约，端点拓扑与数值同时检查。",
+          "bbox": [
+            100,
+            204,
+            709,
+            234
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "02 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "PASS  /  exit 0",
+          "bbox": [
+            1183,
+            327,
+            1453,
+            352
+          ],
+          "size": 32
+        },
+        {
+          "text": "Vin = 3.3 V",
+          "bbox": [
+            1168,
+            421,
+            1360,
+            449
+          ],
+          "size": 36
+        },
+        {
+          "text": "R1 = R2 = 10 kΩ",
+          "bbox": [
+            1168,
+            470,
+            1458,
+            499
+          ],
+          "size": 36
+        },
+        {
+          "text": "电阻容差：各 ±1%",
+          "bbox": [
+            1168,
+            518,
+            1475,
+            554
+          ],
+          "size": 36
+        },
+        {
+          "text": "理想直流源 · 空载",
+          "bbox": [
+            1168,
+            568,
+            1451,
+            604
+          ],
+          "size": 36
+        },
+        {
+          "text": "理论输出 1.65 V",
+          "bbox": [
+            1168,
+            640,
+            1431,
+            674
+          ],
+          "size": 36
+        },
+        {
+          "text": "最坏区间",
+          "bbox": [
+            1168,
+            687,
+            1312,
+            722
+          ],
+          "size": 36
+        },
+        {
+          "text": "1.6335–1.6665 V",
+          "bbox": [
+            1168,
+            737,
+            1451,
+            765
+          ],
+          "size": 36
+        },
+        {
+          "text": "嘉立创 EDA 原生导出图（绘图区裁切）",
+          "bbox": [
+            120,
+            900,
+            612,
+            930
+          ],
+          "size": 28
+        }
+      ],
+      "source_keys": [
+        "reports/CG-001.json",
+        "controls/baseline-contract.json"
+      ],
+      "native_image_crops": [
+        {
+          "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\sources\\images\\BASELINE.png",
+          "crop_pixels": [
+            76,
+            181,
+            645,
+            601
+          ],
+          "display_box": [
+            98,
+            285,
+            1100,
+            875
+          ],
+          "note": "Actual native PNG, cropped to drawing; original retained under sources/images."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "real-material",
+      "duration_seconds": 12,
+      "start_seconds": 24,
+      "subtitle": "R2实际换成1k库器件C21190，身份与BOM同步。独立参考冻结11项属性授权，不授权引脚变化。",
+      "image": "frames\\03-real-material.png",
+      "sha256": "e67909b31555d560d396034f361984692b4d5f868de59f994e10cddfdd01cca5",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实换料：数值、MPN 与供应商身份一致",
+          "bbox": [
+            96,
+            116,
+            1264,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "独立材料参考先导出，再冻结逐字段授权，最后修改正式候选。",
+          "bbox": [
+            100,
+            203,
+            912,
+            234
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "03 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "R2.Value",
+          "bbox": [
+            1085,
+            319,
+            1245,
+            344
+          ],
+          "size": 37
+        },
+        {
+          "text": "10kΩ → 1kΩ",
+          "bbox": [
+            1085,
+            389,
+            1430,
+            434
+          ],
+          "size": 55
+        },
+        {
+          "text": "Manufacturer Part",
+          "bbox": [
+            1085,
+            470,
+            1357,
+            490
+          ],
+          "size": 29
+        },
+        {
+          "text": "0603WAF1002T5E",
+          "bbox": [
+            1085,
+            520,
+            1337,
+            541
+          ],
+          "size": 32
+        },
+        {
+          "text": "→ 0603WAF1001T5E",
+          "bbox": [
+            1085,
+            566,
+            1373,
+            587
+          ],
+          "size": 32
+        },
+        {
+          "text": "Supplier Part",
+          "bbox": [
+            1085,
+            632,
+            1293,
+            658
+          ],
+          "size": 29
+        },
+        {
+          "text": "C25804 → C21190",
+          "bbox": [
+            1085,
+            681,
+            1445,
+            709
+          ],
+          "size": 44
+        },
+        {
+          "text": "精确授权 11 项属性",
+          "bbox": [
+            1085,
+            775,
+            1356,
+            806
+          ],
+          "size": 31
+        },
+        {
+          "text": "没有授权任何引脚变化",
+          "bbox": [
+            1085,
+            816,
+            1395,
+            847
+          ],
+          "size": 31
+        },
+        {
+          "text": "原生库与 BOM 声明一致；未验证实物。",
+          "bbox": [
+            120,
+            901,
+            624,
+            930
+          ],
+          "size": 28
+        }
+      ],
+      "source_keys": [
+        "selected-device-detail.json",
+        "controls/authorization.json",
+        "commands/native-CG-002.json"
+      ],
+      "native_image_crops": [
+        {
+          "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\sources\\images\\AUTHORIZED_ECO.png",
+          "crop_pixels": [
+            76,
+            181,
+            645,
+            601
+          ],
+          "display_box": [
+            98,
+            285,
+            1020,
+            875
+          ],
+          "note": "Actual native PNG, cropped to drawing; original retained under sources/images."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "voltage-reject",
+      "duration_seconds": 14,
+      "start_seconds": 36,
+      "subtitle": "真实1k候选按原要求验收，0.3V超出原范围；精确命中名义与最坏容差两条电压规则。",
+      "image": "frames\\04-voltage-reject.png",
+      "sha256": "ea71dd00d51be2600bb544204a7a2e3da15f6e8a9dea7b0c6005787defda3f80",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "CG-002：真实换料仍要满足原电压要求",
+          "bbox": [
+            96,
+            116,
+            1194,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "同一份 1 kΩ 候选，继续使用原输出合约。",
+          "bbox": [
+            100,
+            204,
+            648,
+            234
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "04 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "REJECT  /  exit 2",
+          "bbox": [
+            151,
+            330,
+            457,
+            355
+          ],
+          "size": 32
+        },
+        {
+          "text": "0.3 V",
+          "bbox": [
+            140,
+            464,
+            423,
+            551
+          ],
+          "size": 112
+        },
+        {
+          "text": "原名义要求：1.64–1.66 V",
+          "bbox": [
+            142,
+            604,
+            521,
+            635
+          ],
+          "size": 33
+        },
+        {
+          "text": "容差区间约 0.294590–0.305500 V",
+          "bbox": [
+            142,
+            654,
+            650,
+            687
+          ],
+          "size": 33
+        },
+        {
+          "text": "仅两项电压规则拒绝",
+          "bbox": [
+            142,
+            752,
+            457,
+            787
+          ],
+          "size": 35
+        },
+        {
+          "text": "属性变化均已精确授权",
+          "bbox": [
+            142,
+            802,
+            492,
+            836
+          ],
+          "size": 35
+        },
+        {
+          "text": "真实命令参数节选",
+          "bbox": [
+            1102,
+            328,
+            1382,
+            363
+          ],
+          "size": 35
+        },
+        {
+          "text": "路径仅显示末级目录 / 文件名",
+          "bbox": [
+            1104,
+            385,
+            1416,
+            410
+          ],
+          "size": 24
+        },
+        {
+          "text": "python -I -m eda_guard",
+          "bbox": [
+            1104,
+            436,
+            1434,
+            460
+          ],
+          "size": 27
+        },
+        {
+          "text": "--baseline BASELINE/divider.net",
+          "bbox": [
+            1104,
+            478,
+            1569,
+            500
+          ],
+          "size": 27
+        },
+        {
+          "text": "--candidate AUTHORIZED_ECO/divider.net",
+          "bbox": [
+            1104,
+            520,
+            1674,
+            544
+          ],
+          "size": 27
+        },
+        {
+          "text": "--contract baseline-contract.json",
+          "bbox": [
+            1104,
+            562,
+            1599,
+            586
+          ],
+          "size": 27
+        },
+        {
+          "text": "--baseline-contract baseline-contract.json",
+          "bbox": [
+            1104,
+            604,
+            1734,
+            628
+          ],
+          "size": 27
+        },
+        {
+          "text": "--authorization authorization.json",
+          "bbox": [
+            1104,
+            646,
+            1614,
+            670
+          ],
+          "size": 27
+        },
+        {
+          "text": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+          "bbox": [
+            1104,
+            773,
+            1482,
+            794
+          ],
+          "size": 25
+        },
+        {
+          "text": "WORST_CASE_OUT_OF_RANGE",
+          "bbox": [
+            1104,
+            813,
+            1426,
+            834
+          ],
+          "size": 25
+        }
+      ],
+      "source_keys": [
+        "reports/CG-002.json",
+        "commands/installed-CG-002.json"
+      ],
+      "native_image_crops": []
+    },
+    {
+      "index": 5,
+      "id": "clean-eco",
+      "duration_seconds": 14,
+      "start_seconds": 50,
+      "subtitle": "明确将候选要求改为0.29到0.31V，旧基线仍用原要求。同一1k候选通过，所有变化都在授权内。",
+      "image": "frames\\05-clean-eco.png",
+      "sha256": "ee2fac4ca5d249bf5ef0071aa7a7d7cb6f33138d3642c6a1dded8bd24f601002",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "CG-003-CLEAN：新目标下，合法改版通过",
+          "bbox": [
+            96,
+            116,
+            1308,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "候选与换料授权不变，显式给出旧基线要求和新候选要求。",
+          "bbox": [
+            100,
+            205,
+            854,
+            234
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "05 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "PASS  /  exit 0",
+          "bbox": [
+            1139,
+            329,
+            1409,
+            354
+          ],
+          "size": 32
+        },
+        {
+          "text": "候选新要求",
+          "bbox": [
+            1122,
+            434,
+            1307,
+            470
+          ],
+          "size": 37
+        },
+        {
+          "text": "名义与最坏区间均在",
+          "bbox": [
+            1122,
+            485,
+            1455,
+            521
+          ],
+          "size": 37
+        },
+        {
+          "text": "0.29–0.31 V 内",
+          "bbox": [
+            1122,
+            537,
+            1376,
+            572
+          ],
+          "size": 37
+        },
+        {
+          "text": "理论输出 0.3 V",
+          "bbox": [
+            1122,
+            638,
+            1356,
+            673
+          ],
+          "size": 35
+        },
+        {
+          "text": "11 项授权全部匹配",
+          "bbox": [
+            1122,
+            689,
+            1419,
+            723
+          ],
+          "size": 35
+        },
+        {
+          "text": "越权变化：0",
+          "bbox": [
+            1122,
+            739,
+            1318,
+            773
+          ],
+          "size": 35
+        },
+        {
+          "text": "没有把“发生变化”一律当作错误。",
+          "bbox": [
+            116,
+            903,
+            596,
+            933
+          ],
+          "size": 30
+        }
+      ],
+      "source_keys": [
+        "reports/CG-003-CLEAN.json",
+        "controls/eco-contract.json"
+      ],
+      "native_image_crops": [
+        {
+          "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\sources\\images\\AUTHORIZED_ECO.png",
+          "crop_pixels": [
+            76,
+            181,
+            645,
+            601
+          ],
+          "display_box": [
+            98,
+            285,
+            1055,
+            875
+          ],
+          "note": "Actual native PNG, cropped to drawing; original retained under sources/images."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "miswire-reject",
+      "duration_seconds": 18,
+      "start_seconds": 64,
+      "subtitle": "实际导线把输出接到地。R1-2与R2-1越权并入GND，完整端点拓扑不符，因此拒绝。公式0.3V不是误接后的实际输出。",
+      "image": "frames\\06-miswire-reject.png",
+      "sha256": "3b2abdc671449a9f550a16624ff0895f463a70f90934f1a7865b4e1ba900af58",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "CG-003-MISWIRE：夹带输出接地，拒绝",
+          "bbox": [
+            96,
+            116,
+            1261,
+            176
+          ],
+          "size": 62
+        },
+        {
+          "text": "同一新要求、同一属性授权；实际新增跨接导线。",
+          "bbox": [
+            100,
+            205,
+            738,
+            234
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "06 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "真实原生误接图（绘图区裁切）",
+          "bbox": [
+            118,
+            823,
+            510,
+            852
+          ],
+          "size": 28
+        },
+        {
+          "text": "REJECT  /  exit 2",
+          "bbox": [
+            1128,
+            328,
+            1434,
+            353
+          ],
+          "size": 32
+        },
+        {
+          "text": "R1 · pin.2.net",
+          "bbox": [
+            1112,
+            424,
+            1364,
+            454
+          ],
+          "size": 33
+        },
+        {
+          "text": "$1N1 → GND",
+          "bbox": [
+            1112,
+            472,
+            1292,
+            499
+          ],
+          "size": 32
+        },
+        {
+          "text": "R2 · pin.1.net",
+          "bbox": [
+            1112,
+            535,
+            1364,
+            565
+          ],
+          "size": 33
+        },
+        {
+          "text": "$1N1 → GND",
+          "bbox": [
+            1112,
+            583,
+            1292,
+            610
+          ],
+          "size": 32
+        },
+        {
+          "text": "受保护输出端点并入 GND",
+          "bbox": [
+            1112,
+            688,
+            1472,
+            719
+          ],
+          "size": 31
+        },
+        {
+          "text": "完整端点分区发生合并",
+          "bbox": [
+            1112,
+            733,
+            1422,
+            764
+          ],
+          "size": 31
+        },
+        {
+          "text": "TOPOLOGY_MISMATCH",
+          "bbox": [
+            1112,
+            782,
+            1468,
+            814
+          ],
+          "size": 31
+        },
+        {
+          "text": "报告中的公式 0.3 V 仅是参数诊断，",
+          "bbox": [
+            112,
+            876,
+            558,
+            904
+          ],
+          "size": 28
+        },
+        {
+          "text": "不是误接电路的实际输出。",
+          "bbox": [
+            112,
+            911,
+            448,
+            940
+          ],
+          "size": 28
+        }
+      ],
+      "source_keys": [
+        "reports/CG-003-MISWIRE.json",
+        "topology.json"
+      ],
+      "native_image_crops": [
+        {
+          "source": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\sources\\images\\MISWIRE.png",
+          "crop_pixels": [
+            76,
+            181,
+            719,
+            601
+          ],
+          "display_box": [
+            98,
+            285,
+            1045,
+            800
+          ],
+          "note": "Actual native PNG, cropped to drawing; original retained under sources/images."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "rollback",
+      "duration_seconds": 13,
+      "start_seconds": 82,
+      "subtitle": "回滚在独立副本执行。原理图字节SHA-256恢复一致，原合约下重新通过1.65V，完整端点分区也恢复。",
+      "image": "frames\\07-rollback.png",
+      "sha256": "5c40162daed2251ea22cc5ae02144fabf8af2b700551104f0297c04e57bf328a",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "独立副本回滚：字节和电气行为同时恢复",
+          "bbox": [
+            96,
+            116,
+            1212,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "保留干净候选，另取副本执行已留存的 ROLLBACK.sh。",
+          "bbox": [
+            100,
+            204,
+            817,
+            233
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "07 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "PASS  /  exit 0",
+          "bbox": [
+            152,
+            330,
+            422,
+            355
+          ],
+          "size": 32
+        },
+        {
+          "text": "restored pristine schematic bytes",
+          "bbox": [
+            140,
+            435,
+            932,
+            474
+          ],
+          "size": 43
+        },
+        {
+          "text": "恢复后 SHA-256 = 原始页面 SHA-256",
+          "bbox": [
+            140,
+            545,
+            817,
+            581
+          ],
+          "size": 38
+        },
+        {
+          "text": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+          "bbox": [
+            140,
+            608,
+            1356,
+            633
+          ],
+          "size": 34
+        },
+        {
+          "text": "同原输出要求：1.65 V，PASS",
+          "bbox": [
+            140,
+            733,
+            650,
+            771
+          ],
+          "size": 38
+        },
+        {
+          "text": "完整端点分区也恢复，与基线一致。",
+          "bbox": [
+            140,
+            790,
+            748,
+            828
+          ],
+          "size": 38
+        }
+      ],
+      "source_keys": [
+        "commands/rollback-bytes.json",
+        "reports/ROLLBACK.json",
+        "topology.json"
+      ],
+      "native_image_crops": []
+    },
+    {
+      "index": 8,
+      "id": "installed-replay",
+      "duration_seconds": 13,
+      "start_seconds": 95,
+      "subtitle": "在不继承系统包的新venv安装wheel，五项退出码为0、2、0、2、0；严格报告、BOM与拓扑指纹验收通过。",
+      "image": "frames\\08-installed-replay.png",
+      "sha256": "2958533b4b505e8dfc1c44e75d9c7618feb4f3750cc51d618a8056c5f9ddab5a",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "安装后的包：独立 venv 复现五项结果",
+          "bbox": [
+            96,
+            116,
+            1148,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "安装位置、源文件哈希、报告、BOM 和端点指纹分别核对。",
+          "bbox": [
+            100,
+            203,
+            875,
+            234
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "08 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "eda-guard 0.1.0",
+          "bbox": [
+            135,
+            325,
+            525,
+            368
+          ],
+          "size": 48
+        },
+        {
+          "text": "实际 Python 3.12.9",
+          "bbox": [
+            137,
+            428,
+            437,
+            464
+          ],
+          "size": 34
+        },
+        {
+          "text": "不继承系统 site-packages",
+          "bbox": [
+            137,
+            481,
+            542,
+            518
+          ],
+          "size": 34
+        },
+        {
+          "text": "user-site：关闭",
+          "bbox": [
+            137,
+            536,
+            380,
+            568
+          ],
+          "size": 34
+        },
+        {
+          "text": "运行依赖：0",
+          "bbox": [
+            137,
+            589,
+            327,
+            623
+          ],
+          "size": 34
+        },
+        {
+          "text": "wheel SHA-256（前 24 位）",
+          "bbox": [
+            137,
+            682,
+            492,
+            709
+          ],
+          "size": 27
+        },
+        {
+          "text": "edaacd517a75fd714115063b",
+          "bbox": [
+            137,
+            724,
+            593,
+            749
+          ],
+          "size": 34
+        },
+        {
+          "text": "首次构建缺依赖的失败亦保留。",
+          "bbox": [
+            137,
+            833,
+            543,
+            862
+          ],
+          "size": 29
+        },
+        {
+          "text": "CG-001",
+          "bbox": [
+            967,
+            326,
+            1069,
+            346
+          ],
+          "size": 31
+        },
+        {
+          "text": "PASS / 0",
+          "bbox": [
+            1500,
+            325,
+            1636,
+            349
+          ],
+          "size": 31
+        },
+        {
+          "text": "CG-002",
+          "bbox": [
+            967,
+            408,
+            1069,
+            428
+          ],
+          "size": 31
+        },
+        {
+          "text": "REJECT / 2",
+          "bbox": [
+            1500,
+            407,
+            1670,
+            431
+          ],
+          "size": 31
+        },
+        {
+          "text": "CG-003-CLEAN",
+          "bbox": [
+            967,
+            490,
+            1171,
+            510
+          ],
+          "size": 31
+        },
+        {
+          "text": "PASS / 0",
+          "bbox": [
+            1500,
+            489,
+            1636,
+            513
+          ],
+          "size": 31
+        },
+        {
+          "text": "CG-003-MISWIRE",
+          "bbox": [
+            967,
+            572,
+            1205,
+            592
+          ],
+          "size": 31
+        },
+        {
+          "text": "REJECT / 2",
+          "bbox": [
+            1500,
+            571,
+            1670,
+            595
+          ],
+          "size": 31
+        },
+        {
+          "text": "ROLLBACK",
+          "bbox": [
+            967,
+            654,
+            1103,
+            674
+          ],
+          "size": 31
+        },
+        {
+          "text": "PASS / 0",
+          "bbox": [
+            1500,
+            653,
+            1636,
+            677
+          ],
+          "size": 31
+        },
+        {
+          "text": "严格报告 / BOM / 指纹：全部通过",
+          "bbox": [
+            967,
+            802,
+            1486,
+            835
+          ],
+          "size": 33
+        },
+        {
+          "text": "离线回放使用真实导出，没有重启 EDA。",
+          "bbox": [
+            967,
+            861,
+            1425,
+            887
+          ],
+          "size": 25
+        }
+      ],
+      "source_keys": [
+        "clean-summary.json",
+        "installation.json",
+        "installed-acceptance.json"
+      ],
+      "native_image_crops": []
+    },
+    {
+      "index": 9,
+      "id": "scope",
+      "duration_seconds": 12,
+      "start_seconds": 108,
+      "subtitle": "所有结论限定于公开案例和声明模型，没有SPICE或实测。本地演示不等于已公开、已发布或赛事作品已提交。",
+      "image": "frames\\09-scope.png",
+      "sha256": "d78f8adfdfe77abca7ba431316454dfca96bf65de5176cc45ad2ac787dd8e2e8",
+      "displayed_text_bounds": [
+        {
+          "text": "电路护航  /  EDA GUARD",
+          "bbox": [
+            96,
+            47,
+            426,
+            75
+          ],
+          "size": 28
+        },
+        {
+          "text": "真实 CLI 命令记录回放",
+          "bbox": [
+            1340,
+            46,
+            1621,
+            74
+          ],
+          "size": 28
+        },
+        {
+          "text": "范围明确，交付可复查",
+          "bbox": [
+            96,
+            116,
+            716,
+            177
+          ],
+          "size": 62
+        },
+        {
+          "text": "真实工程、确定性判断、失败保留与可逆改版。",
+          "bbox": [
+            100,
+            205,
+            709,
+            233
+          ],
+          "size": 29
+        },
+        {
+          "text": "字段节选与解释排版  ·  完整 argv / stdout / stderr / 哈希见随附证据",
+          "bbox": [
+            96,
+            988,
+            832,
+            1015
+          ],
+          "size": 24
+        },
+        {
+          "text": "09 / 09",
+          "bbox": [
+            1660,
+            982,
+            1765,
+            1004
+          ],
+          "size": 27
+        },
+        {
+          "text": "原生 EDA + 理论规则 + 证据链",
+          "bbox": [
+            142,
+            344,
+            1047,
+            408
+          ],
+          "size": 64
+        },
+        {
+          "text": "本次范围：理想直流源、空载、两只正线性电阻与显式容差。",
+          "bbox": [
+            146,
+            482,
+            1145,
+            518
+          ],
+          "size": 37
+        },
+        {
+          "text": "没有 SPICE、硬件实测或量产签核。",
+          "bbox": [
+            146,
+            543,
+            738,
+            580
+          ],
+          "size": 37
+        },
+        {
+          "text": "BOM 一致性不等于厂家全部规格或实物鉴定。",
+          "bbox": [
+            146,
+            603,
+            912,
+            641
+          ],
+          "size": 37
+        },
+        {
+          "text": "公开仓库、视频发布与赛事作品提交分别记录；本片尚未发布。",
+          "bbox": [
+            146,
+            706,
+            1042,
+            738
+          ],
+          "size": 32
+        },
+        {
+          "text": "#嘉立创EDA AI生态热身赛",
+          "bbox": [
+            146,
+            817,
+            693,
+            862
+          ],
+          "size": 45
+        }
+      ],
+      "source_keys": [
+        "transaction-status.json",
+        "installed-acceptance.json"
+      ],
+      "native_image_crops": []
+    }
+  ]
+}

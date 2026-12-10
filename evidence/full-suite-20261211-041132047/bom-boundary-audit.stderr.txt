@@ -1,0 +1,4 @@
+  File "<string>", line 22
+    csv.writer(stream, delimiter='	', lineterminator='
+                                                     ^
+SyntaxError: unterminated string literal (detected at line 22)

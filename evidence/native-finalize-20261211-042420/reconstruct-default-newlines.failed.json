@@ -1,0 +1,13 @@
+{
+  "event": "verification",
+  "label": "git-default-newline-hash-check",
+  "command_record": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\reconstruct-fixed-diff.command.json",
+  "git_exit_status": 0,
+  "verification_passed": false,
+  "actual_sha256": "e483d7217bbafc93e11d3c3bb7b9b7146260f1e8eb411fd4cda2c96ec453fe7a",
+  "expected_sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4",
+  "actual_bytes": 166282,
+  "expected_bytes": 165896,
+  "only_crlf_difference": true,
+  "correction": "Apply with core.autocrlf=false and core.eol=lf in this command only"
+}

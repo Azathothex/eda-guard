@@ -1,0 +1,17 @@
+{
+  "reviewer": "local_inventory read-only agent",
+  "candidate_paths_at_review": 1701,
+  "text_files_scanned": 1662,
+  "binary_files_stat_only": 38,
+  "credential_or_private_auth_outputs_read": false,
+  "common_secret_format_hits": 0,
+  "files_over_10000000_bytes": 0,
+  "generic_authorization_hits": 54,
+  "authorization_interpretation": "ECO control SHA fields, not authentication secrets; 52 match actual control file hashes, 2 are historical synthetic-case input digests.",
+  "scope_limit": "Pattern scan of current public candidates, not proof that no possible sensitive data exists.",
+  "private_records_removed_from_index_only": [
+    "evidence/browser-access-20261208.json",
+    "evidence/local-delivery-finalization-20261211-055139-487115/browser-tool-errors.json",
+    "evidence/local-delivery-finalization-20261211-055139-487115/before/checkpoint.json"
+  ]
+}

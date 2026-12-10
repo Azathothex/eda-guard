@@ -1,0 +1,17 @@
+{
+  "event": "command_execution",
+  "label": "doc-LIB_Device-searchByProperties",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "LIB_Device",
+    "--method-name",
+    "searchByProperties"
+  ],
+  "started_at": "2026-12-09T14:23:58.674572+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"使用属性精确搜索器件\",\"remarks\":\"该接口暂时不支持工程库的精确搜索\",\"visibility\":\"beta\",\"params\":[{\"name\":\"properties\",\"type\":\"ILIB_DevicePropertiesForSearch\",\"description\":\"属性\",\"required\":true},{\"name\":\"libraryUuid\",\"type\":\"string\",\"required\":false},{\"name\":\"classification\",\"type\":\"Array<string>\",\"description\":\"分类，默认为全部\\n\\nADD since EDA v4\",\"required\":false},{\"name\":\"symbolType\",\"type\":\"ELIB_SymbolType\",\"description\":\"符号类型，默认为全部\",\"required\":false},{\"name\":\"itemsOfPage\",\"type\":\"number\",\"description\":\"一页搜索结果的数量\",\"required\":false},{\"name\":\"page\",\"type\":\"number\",\"description\":\"页数\",\"required\":false}],\"returns\":{\"type\":\"Array<ILIB_DeviceSearchItem>\",\"description\":\"搜索到的器件属性的列表\"},\"example\":\"```javascript\\n// 1. 按立创 C 编号精确搜索，每页 5 条\\nconst results = await eda.lib_Device.searchByProperties(\\n  { supplierId: 'C1523' },\\n  undefined,\\n  undefined,\\n  undefined,\\n  5,\\n  1\\n);\\n\\n// 2. 输出搜索结果\\nconsole.log('count:', results.length);\\nresults.forEach((item, i) => {\\n  console.log('[' + i + '] name:', item.name, 'uuid:', item.uuid, 'supplierId:', item.supplierId);\\n});\\n```\",\"isAsync\":true},\"logs\":[],\"durationMs\":1494}\n",
+  "stderr": ""
+}

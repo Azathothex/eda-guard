@@ -1,0 +1,13 @@
+{
+  "schema": "eda_guard.demo-export/v1",
+  "status": "FAIL",
+  "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054158-606608",
+  "runner_sha256": "33f826987dd410b219409d5553418c2e79419753a2b6f2d3ccb9da1be9727552",
+  "mode": "Real CLI record playback; no desktop recording or physical measurement",
+  "started_at": "2026-12-10T21:41:59.480194+00:00",
+  "error": {
+    "type": "ValueError",
+    "message": "baseline-png-electrical-content failed; literal output retained"
+  },
+  "ended_at": "2026-12-10T21:42:00.816879+00:00"
+}

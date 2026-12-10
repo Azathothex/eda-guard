@@ -1,0 +1,32 @@
+{
+  "schema": "eda_guard.demo-export/v1",
+  "status": "PASS",
+  "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948",
+  "runner_sha256": "0a6da332b925e1774a82ed339ac33f9b5f6083095962d148fd34973c10548f7c",
+  "mode": "Real CLI record playback; no desktop recording or physical measurement",
+  "started_at": "2026-12-10T21:44:39.388018+00:00",
+  "video": {
+    "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\eda-guard-demo.zh-CN.mp4",
+    "sha256": "d64221178cdd08e15974c63a829ed0e7cd1447cfb34172a059883dc42f122ab6",
+    "bytes": 2212915,
+    "duration_seconds": 120.0,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "audio": false,
+    "previews": [
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\01-004s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\02-017s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\03-030s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\04-043s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\05-058s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\06-072s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\07-088s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\08-101s.jpg",
+      "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\demo-export-20261211-054438-785948\\previews\\09-115s.jpg"
+    ]
+  },
+  "ended_at": "2026-12-10T21:45:47.458777+00:00"
+}

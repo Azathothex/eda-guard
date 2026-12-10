@@ -1,0 +1,9 @@
+{"label": "AUTHORIZED_ECO-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-open.command.json"}
+{"label": "AUTHORIZED_ECO-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-select.command.json"}
+{"label": "AUTHORIZED_ECO-png", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-png.command.json"}
+{"label": "AUTHORIZED_ECO-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\AUTHORIZED_ECO-close.command.json"}
+{"label": "MISWIRE-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-open.command.json"}
+{"label": "MISWIRE-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-select.command.json"}
+{"label": "MISWIRE-png", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-png.command.json"}
+{"label": "MISWIRE-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\MISWIRE-close.command.json"}
+{"status": "PASS", "summary": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216\\summary.json"}

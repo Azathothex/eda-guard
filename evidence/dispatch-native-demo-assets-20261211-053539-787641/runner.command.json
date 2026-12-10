@@ -1,0 +1,22 @@
+{
+  "event": "command_execution",
+  "label": "runner",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-B",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\14_export_demo_assets.py",
+    "--transaction",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-demo-assets-20261211-053539-781216"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:35:39.788638+00:00",
+  "exit_status": 0,
+  "stdout": "{\"label\": \"AUTHORIZED_ECO-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\AUTHORIZED_ECO-open.command.json\"}\r\n{\"label\": \"AUTHORIZED_ECO-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\AUTHORIZED_ECO-select.command.json\"}\r\n{\"label\": \"AUTHORIZED_ECO-png\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\AUTHORIZED_ECO-png.command.json\"}\r\n{\"label\": \"AUTHORIZED_ECO-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\AUTHORIZED_ECO-close.command.json\"}\r\n{\"label\": \"MISWIRE-open\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\MISWIRE-open.command.json\"}\r\n{\"label\": \"MISWIRE-select\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\MISWIRE-select.command.json\"}\r\n{\"label\": \"MISWIRE-png\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\MISWIRE-png.command.json\"}\r\n{\"label\": \"MISWIRE-close\", \"exit_status\": 0, \"evidence\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\MISWIRE-close.command.json\"}\r\n{\"status\": \"PASS\", \"summary\": \"D:\\\\Apps\\\\codex++\\\\projects\\\\eda-proof-preflight\\\\evidence\\\\native-demo-assets-20261211-053539-781216\\\\summary.json\"}\r\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "b1dbfccf8c9eb22498dd868e271068f08fd3258b730d470dd4bf61ad49058dd6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

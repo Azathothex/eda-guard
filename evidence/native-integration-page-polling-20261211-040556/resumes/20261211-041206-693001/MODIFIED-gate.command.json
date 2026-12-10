@@ -1,0 +1,31 @@
+{
+  "event": "command_execution",
+  "label": "MODIFIED-gate",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "-m",
+    "eda_guard",
+    "--baseline",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\divider.net",
+    "--candidate",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-041206-693001\\MODIFIED\\divider.net",
+    "--contract",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\divider_contract.json",
+    "--identity",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft\\cases\\identity-baseline.json",
+    "--authorization",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\authorization.json",
+    "--pretty",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-041206-693001\\MODIFIED\\gate.report.json"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\product_draft",
+  "started_at": "2026-12-10T20:14:42.725738+00:00",
+  "exit_status": 2,
+  "stdout": "",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

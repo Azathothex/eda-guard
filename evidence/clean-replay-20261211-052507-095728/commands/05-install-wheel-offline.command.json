@@ -1,0 +1,30 @@
+{
+  "event": "command_execution",
+  "label": "install-wheel-offline",
+  "argv": [
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+    "-I",
+    "-X",
+    "utf8",
+    "-m",
+    "pip",
+    "--isolated",
+    "--disable-pip-version-check",
+    "install",
+    "--no-index",
+    "--no-deps",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\wheels\\eda_guard-0.1.0-py3-none-any.whl"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728",
+  "started_at": "2026-12-10T21:26:03.910109+00:00",
+  "exit_status": 0,
+  "wall_seconds": 7.740413700004865,
+  "stdout": "Processing d:\\apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\wheels\\eda_guard-0.1.0-py3-none-any.whl\r\nInstalling collected packages: eda-guard\r\nSuccessfully installed eda-guard-0.1.0\r\n",
+  "stdout_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stdout_sha256": "aec4a2fdbc9a280f514e475a504140a0b5d3ca61c6c9c46d590ce2ce72ce52d9",
+  "stdout_raw": "commands\\05-install-wheel-offline.stdout.bin",
+  "stderr": "",
+  "stderr_encoding": "utf-8; invalid bytes are backslash-escaped; raw bytes retained",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_raw": "commands\\05-install-wheel-offline.stderr.bin"
+}

@@ -1,0 +1,216 @@
+{
+  "schema": "eda_guard.installed-replay-acceptance/v1",
+  "cases": {
+    "CG-001": {
+      "strict_acceptance_passed": true,
+      "report_sha256": "9d4f4f43bb6da2f23f5cfae57b11a12797ab5f2c6376bad61c7dde8d646d168b",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "CG-002": {
+      "strict_acceptance_passed": true,
+      "report_sha256": "76a658a9f46fe775d8ffef4b28f909d131cae72497b9c45fb3c4b6575aba5aab",
+      "status": "REJECT",
+      "exit_code": 2
+    },
+    "CG-003-CLEAN": {
+      "strict_acceptance_passed": true,
+      "report_sha256": "5e9b9c7972f956392c85f080ac57fa53e131f2fc3ba1b905a1ba754ad4800bec",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "CG-003-MISWIRE": {
+      "strict_acceptance_passed": true,
+      "report_sha256": "1740aa2e972af5305eb740c9e784edcd59349d668ebcf56b9a029ed21e5be4ad",
+      "status": "REJECT",
+      "exit_code": 2
+    },
+    "ROLLBACK": {
+      "strict_acceptance_passed": true,
+      "report_sha256": "875bbe6de33fc306f4b82c9529524c74e089061ebefb2b9fcb5490144a74ca96",
+      "status": "PASS",
+      "exit_code": 0
+    }
+  },
+  "bom": {
+    "BASELINE": {
+      "status": "PASS",
+      "findings": [],
+      "checked_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "material_constraint_source_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "basis": "\u57fa\u7ebf\u58f0\u660e\u7ea6\u675f",
+      "manufacturer_spec_verified": false,
+      "physical_part_verified": false
+    },
+    "MATERIAL_REFERENCE": {
+      "status": "PASS",
+      "findings": [],
+      "checked_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "material_constraint_source_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "basis": "\u57fa\u7ebf\u58f0\u660e\u7ea6\u675f",
+      "manufacturer_spec_verified": false,
+      "physical_part_verified": false
+    },
+    "AUTHORIZED_ECO": {
+      "status": "PASS",
+      "findings": [],
+      "checked_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "netlist_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "material_constraint_source_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "basis": "\u57fa\u7ebf\u58f0\u660e\u7ea6\u675f",
+      "manufacturer_spec_verified": false,
+      "physical_part_verified": false
+    },
+    "MISWIRE": {
+      "status": "PASS",
+      "findings": [],
+      "checked_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "bom_sha256": "f6cd68a803f02a90ce68f6ee883b3f7d2574d7082bd0da41d33cc906dcbe5f44",
+      "netlist_sha256": "b3fd01a2accf0b219a06762f04d317b4574b501a9ed0d034d2a371f17d74c582",
+      "material_constraint_source_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "basis": "\u57fa\u7ebf\u58f0\u660e\u7ea6\u675f",
+      "manufacturer_spec_verified": false,
+      "physical_part_verified": false
+    },
+    "ROLLBACK": {
+      "status": "PASS",
+      "findings": [],
+      "checked_designators": [
+        "J1",
+        "R1",
+        "R2"
+      ],
+      "bom_sha256": "a693aee7fa4495bfc3b36f769444cb0fb1af9623e45fc524baed9af9b6cd10dc",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505",
+      "material_constraint_source_sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933",
+      "basis": "\u57fa\u7ebf\u58f0\u660e\u7ea6\u675f",
+      "manufacturer_spec_verified": false,
+      "physical_part_verified": false
+    }
+  },
+  "fingerprints": {
+    "BASELINE": {
+      "endpoint_partition": [
+        [
+          "J1-1",
+          "R1-1"
+        ],
+        [
+          "J1-2",
+          "R2-2"
+        ],
+        [
+          "R1-2",
+          "R2-1"
+        ]
+      ],
+      "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R2-2\"],[\"R1-2\",\"R2-1\"]]",
+      "sha256": "c84427b84e0c37d385ee19b4886bd44d43580a0b49cb28dfc863455bbc803774",
+      "profile": "All explicit fixture terminals; net labels excluded"
+    },
+    "MATERIAL_REFERENCE": {
+      "endpoint_partition": [
+        [
+          "J1-1",
+          "R1-1"
+        ],
+        [
+          "J1-2",
+          "R2-2"
+        ],
+        [
+          "R1-2",
+          "R2-1"
+        ]
+      ],
+      "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R2-2\"],[\"R1-2\",\"R2-1\"]]",
+      "sha256": "c84427b84e0c37d385ee19b4886bd44d43580a0b49cb28dfc863455bbc803774",
+      "profile": "All explicit fixture terminals; net labels excluded"
+    },
+    "AUTHORIZED_ECO": {
+      "endpoint_partition": [
+        [
+          "J1-1",
+          "R1-1"
+        ],
+        [
+          "J1-2",
+          "R2-2"
+        ],
+        [
+          "R1-2",
+          "R2-1"
+        ]
+      ],
+      "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R2-2\"],[\"R1-2\",\"R2-1\"]]",
+      "sha256": "c84427b84e0c37d385ee19b4886bd44d43580a0b49cb28dfc863455bbc803774",
+      "profile": "All explicit fixture terminals; net labels excluded"
+    },
+    "MISWIRE": {
+      "endpoint_partition": [
+        [
+          "J1-1",
+          "R1-1"
+        ],
+        [
+          "J1-2",
+          "R1-2",
+          "R2-1",
+          "R2-2"
+        ]
+      ],
+      "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R1-2\",\"R2-1\",\"R2-2\"]]",
+      "sha256": "4cf71c399eb6e130fb8d214bd2bfed1e5d8b33562918b3aae5fcbb324d22220e",
+      "profile": "All explicit fixture terminals; net labels excluded"
+    },
+    "ROLLBACK": {
+      "endpoint_partition": [
+        [
+          "J1-1",
+          "R1-1"
+        ],
+        [
+          "J1-2",
+          "R2-2"
+        ],
+        [
+          "R1-2",
+          "R2-1"
+        ]
+      ],
+      "canonical_utf8_json": "[[\"J1-1\",\"R1-1\"],[\"J1-2\",\"R2-2\"],[\"R1-2\",\"R2-1\"]]",
+      "sha256": "c84427b84e0c37d385ee19b4886bd44d43580a0b49cb28dfc863455bbc803774",
+      "profile": "All explicit fixture terminals; net labels excluded"
+    }
+  },
+  "errors": [],
+  "status": "PASS",
+  "installed_distribution_version": "0.1.0",
+  "scope": {
+    "native_eda_rerun": false,
+    "spice": false,
+    "physical_measurement": false,
+    "release_signoff": false
+  }
+}

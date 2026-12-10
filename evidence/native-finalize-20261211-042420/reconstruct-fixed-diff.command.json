@@ -1,0 +1,19 @@
+{
+  "event": "command_execution",
+  "label": "reconstruct-fixed-diff",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\git.exe",
+    "apply",
+    "--whitespace=nowarn",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-finalize-20261211-042420\\patch-rollback-proof",
+  "started_at": "2026-12-10T20:26:25.939257+00:00",
+  "exit_status": 0,
+  "stdout": "",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

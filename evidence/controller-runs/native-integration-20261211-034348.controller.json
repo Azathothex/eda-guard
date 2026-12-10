@@ -1,0 +1,15 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\05_native_export_integration.py",
+    "--output",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-20261211-034348"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T19:43:48.7401894+00:00",
+  "stdout_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\controller-runs\\native-integration-20261211-034348.stdout.txt",
+  "stderr_path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\controller-runs\\native-integration-20261211-034348.stderr.txt",
+  "run_root": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-20261211-034348",
+  "exit_status": 3
+}

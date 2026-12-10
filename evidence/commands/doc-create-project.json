@@ -1,0 +1,16 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doc",
+    "api",
+    "--class-name",
+    "DMT_Project",
+    "--method-name",
+    "createProject"
+  ],
+  "started_at": "2026-12-08T14:31:31.737188+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"title\":\"创建工程\",\"visibility\":\"beta\",\"params\":[{\"name\":\"projectFriendlyName\",\"type\":\"string\",\"description\":\"工程友好名称\",\"required\":true},{\"name\":\"projectName\",\"type\":\"string\",\"description\":\"工程名称，不可重复，仅支持字母 `a-zA-Z`、数字 `0-9`、中划线 `-`，如若不指定，则根据工程友好名称自动生成\",\"required\":false},{\"name\":\"teamUuid\",\"type\":\"string\",\"description\":\"团队 UUID，如若不指定，则默认为个人；在不存在个人工程的环境下必须指定团队 UUID\",\"required\":false},{\"name\":\"folderUuid\",\"type\":\"string\",\"description\":\"文件夹 UUID，如若不指定，则为根文件夹\",\"required\":false},{\"name\":\"description\",\"type\":\"string\",\"description\":\"工程描述\",\"required\":false},{\"name\":\"collaborationMode\",\"type\":\"EDMT_ProjectCollaborationMode\",\"description\":\"工程协作模式，如若团队权限无需工程设置协作模式，则该参数将被忽略\",\"required\":false},{\"name\":\"fileFormat\",\"type\":\"EDMT_ProjectFileFormat\",\"description\":\"工程文件格式，默认为 `EPRJ3`；仅在客户端半离线 / 全离线模式生效，在线环境将忽略该参数\",\"required\":false}],\"returns\":{\"type\":\"string | undefined\",\"description\":\"工程 UUID，如若为 `undefined` 则创建失败\"},\"example\":\"```javascript\\n// 1. 创建测试工程（友好名带时间戳避免重名，名称与团队留空走默认）\\nconst projectUuid = await eda.dmt_Project.createProject(\\n  '嘉立创示例_工程 ' + Date.now(),\\n  undefined,\\n  undefined,\\n  undefined,\\n  '嘉立创示例：工程创建演示',\\n);\\n\\n// 2. 等待工作区同步后回读，确认工程已落地\\nawait new Promise(r => setTimeout(r, 1500));\\nconst brief = await eda.dmt_Project.getProjectInfo(projectUuid);\\n\\nconst folderLabel = !brief?.folderUuid ? '(根目录)' : brief.folderUuid;\\n\\nconsole.log('projectUuid:', projectUuid);\\nconsole.log('friendlyName:', brief?.friendlyName);\\nconsole.log('folderUuid:', folderLabel);\\n```\",\"isAsync\":true},\"logs\":[],\"durationMs\":2782}\n",
+  "stderr": ""
+}

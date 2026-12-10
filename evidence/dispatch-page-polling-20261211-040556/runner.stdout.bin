@@ -1,0 +1,12 @@
+{"label": "doctor", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\doctor.command.json"}
+{"label": "rollback-bytes", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\rollback-bytes.command.json"}
+{"label": "BASELINE-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE-open.command.json"}
+{"label": "BASELINE-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE-select.command.json"}
+{"label": "BASELINE-export", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE-export.command.json"}
+{"label": "BASELINE-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE-close.command.json"}
+{"label": "BASELINE-gate", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE-gate.command.json"}
+{"case": "BASELINE", "gate_status": "PASS", "nominal_output_v": "1.65"}
+{"label": "MODIFIED-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\MODIFIED-open.command.json"}
+{"label": "MODIFIED-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\MODIFIED-select.command.json"}
+{"label": "MODIFIED-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\MODIFIED-close.command.json"}
+{"status": "BLOCKED", "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556"}

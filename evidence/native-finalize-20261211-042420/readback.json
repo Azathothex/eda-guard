@@ -1,0 +1,56 @@
+{
+  "bound_object": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "all_four_roles_reopened": true,
+  "roles": [
+    {
+      "role": "MODIFIED_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\exercise\\modified\\sch\\Schematic1\\P1.esch2",
+      "bytes": 165896,
+      "sha256": "0f40ca82244cab3c1e6287ad5d936a5b3beadc38b431aa36159de1c42020dae4"
+    },
+    {
+      "role": "DIFF_FILE",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\DIFF_FILE.patch",
+      "bytes": 2952,
+      "sha256": "10bb49fd25ab07c68f4b7a19695916ba192a5b9b04c2836ba26fb0b1496fa280"
+    },
+    {
+      "role": "VERIFICATION.txt",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\VERIFICATION.txt",
+      "bytes": 271650,
+      "sha256": "28c14ddc69620b63f5479714d90b64a715ce718b0209169895ede5da4b3923c7"
+    },
+    {
+      "role": "ROLLBACK.sh",
+      "path": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\transaction\\ROLLBACK.sh",
+      "bytes": 395,
+      "sha256": "c8d8cf8a55a71187a981fa9039e73e536913ae779b48a1244a529ab7a198484e"
+    }
+  ],
+  "original_sha256": "b0801156a88e702de552ab8f3f117a4b71622197c87e4452c53794ca7573f8b0",
+  "commands_appended": 50,
+  "next_candidate": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved",
+  "observed_cases": {
+    "BASELINE": {
+      "status": "PASS",
+      "exit_status": 0,
+      "nominal_output_v": "1.65",
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\BASELINE\\gate.report.json",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    },
+    "MODIFIED": {
+      "status": "REJECT",
+      "exit_status": 2,
+      "nominal_output_v": "0.3",
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-041206-693001\\MODIFIED\\gate.report.json",
+      "netlist_sha256": "a078596b19f506724b4eaa66d68f1937f8caa9f1b9dc39878f1a07d069643b16"
+    },
+    "ROLLBACK": {
+      "status": "PASS",
+      "exit_status": 0,
+      "nominal_output_v": "1.65",
+      "report": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-page-polling-20261211-040556\\resumes\\20261211-042116-594658\\ROLLBACK\\gate.report.json",
+      "netlist_sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    }
+  }
+}

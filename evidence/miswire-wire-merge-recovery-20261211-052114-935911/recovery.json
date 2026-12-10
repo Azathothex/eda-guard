@@ -1,0 +1,11 @@
+{
+  "event": "preserved_failed_mutation",
+  "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\miswire-wire-merge-recovery-20261211-052114-935911",
+  "failed_command": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-051619-561332\\MISWIRE-BRIDGE-mutate.command.json",
+  "command_exit_status": 1,
+  "reason": "Native save merged the new bridge and original ground wire into output wire; old wire IDs are not a geometric invariant.",
+  "script_before_sha256": "f0dedd075126333846e1fc7024b634076a9bf68cf1a6a78673779e719dd232b9",
+  "saved_failed_candidate_sha256": "13fc9fa820f071b5f6cdc71ed1b1329a786e402d96654b772adc1c544ac9fdc8",
+  "restored_to_recorded_clean_sha256": "81df47548c96c32cf5e3e6fc619ab3e898cad3e5caa330d77d788663c120312c",
+  "script_after_sha256": "a81e02f9e5ecdeb4d4e7e351036a75d0f9eb3cdc696e405299aab4568aeb9d16"
+}

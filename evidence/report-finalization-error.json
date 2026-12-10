@@ -1,0 +1,17 @@
+{
+  "event": "observed_execution_error",
+  "source_tool_session": 94295,
+  "exit_status": 1,
+  "argv": [
+    "C:\\Users\\Lenovo\\.codex\\tools\\ic-student\\python\\Scripts\\python.exe",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\run_exercise_transaction.py"
+  ],
+  "source_file": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\scripts\\run_exercise_transaction.py",
+  "source_line": 260,
+  "error_type": "TypeError",
+  "error_message": "argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'",
+  "cause": "ROLLBACK artifact path key collided with the completed ROLLBACK result object.",
+  "repair": "Use ROLLBACK_FILE for the artifact path; retain the completed ROLLBACK result and resume report finalization.",
+  "subsequent_success_evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\controller-runs\\transaction-finalize-20261208-231223.json",
+  "extends_role": "VERIFICATION.txt"
+}

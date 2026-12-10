@@ -1,0 +1,13 @@
+{
+  "event": "command_execution",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "open",
+    "--headless",
+    "true"
+  ],
+  "started_at": "2026-12-08T15:04:59.010790+00:00",
+  "exit_status": 0,
+  "stdout": "\n{\"ok\":true,\"value\":{\"sessionId\":\"b79dfd3e-4e6f-493e-9474-4553084f895d\",\"renderId\":8,\"path\":\"\",\"headless\":true},\"logs\":[],\"durationMs\":1632}\n",
+  "stderr": ""
+}

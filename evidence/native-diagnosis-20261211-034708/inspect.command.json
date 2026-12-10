@@ -1,0 +1,25 @@
+{
+  "event": "command_execution",
+  "label": "inspect",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "invoke",
+    "--session",
+    "b69052cf-e5fb-4799-bc42-493f90d71432",
+    "--ext-uuid",
+    "eda",
+    "--code",
+    "await new Promise(resolve=>setTimeout(resolve,4000)); const project=await eda.dmt_Project.getCurrentProjectInfo(); return {version:eda.sys_Environment.getEditorCurrentVersion(),halfOffline:eda.sys_Environment.isHalfOfflineMode(),project:project||null,paths:await eda.sys_FileSystem.getProjectsPaths()};",
+    "--timeout",
+    "45000"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T19:47:34.172689+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"version\":\"4.1.78\",\"halfOffline\":true,\"project\":null,\"paths\":[]},\"logs\":[],\"durationMs\":8638}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "10b0418e8604aeb1933e6c034778298eba3f38f5c018c0567e2a8feb5d367c29",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

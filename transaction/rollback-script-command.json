@@ -1,0 +1,14 @@
+{
+  "event": "command_execution",
+  "label": "rollback-script",
+  "argv": [
+    "E:\\Gitee\\Git\\bin\\sh.exe",
+    "D:/Apps/codex++/projects/eda-proof-preflight/transaction/ROLLBACK.sh",
+    "D:/Apps/codex++/projects/eda-proof-preflight/exercise/rollback/sch/Schematic1/P1.esch2"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-08T15:10:33.077108+00:00",
+  "exit_status": 0,
+  "stdout": "restored pristine schematic bytes\n",
+  "stderr": ""
+}

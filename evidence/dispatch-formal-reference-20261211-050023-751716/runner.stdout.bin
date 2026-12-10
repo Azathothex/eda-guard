@@ -1,0 +1,5 @@
+{"label": "doctor", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050024-720389\\doctor.command.json"}
+{"label": "BASELINE-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050024-720389\\BASELINE-open.command.json"}
+{"label": "BASELINE-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050024-720389\\BASELINE-select.command.json"}
+{"label": "BASELINE-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050024-720389\\BASELINE-close.command.json"}
+{"event": "formal_stage_result", "stage": "reference", "status": "INCOMPLETE", "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\formal_cases\\transaction-20261211-approved\\runs\\20261211-050024-720389"}

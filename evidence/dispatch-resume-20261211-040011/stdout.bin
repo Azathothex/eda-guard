@@ -1,0 +1,6 @@
+{"label": "doctor", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011\\doctor.command.json"}
+{"label": "rollback-bytes", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011\\rollback-bytes.command.json"}
+{"label": "BASELINE-open", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011\\BASELINE-open.command.json"}
+{"label": "BASELINE-select", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011\\BASELINE-select.command.json"}
+{"label": "BASELINE-close", "exit_status": 0, "evidence": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011\\BASELINE-close.command.json"}
+{"status": "BLOCKED", "output": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\native-integration-resume-20261211-040011"}

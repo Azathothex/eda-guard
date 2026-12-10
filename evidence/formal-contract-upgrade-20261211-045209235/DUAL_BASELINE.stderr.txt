@@ -1,0 +1,5 @@
+usage: __main__.py [-h] --baseline BASELINE --candidate CANDIDATE --contract
+                   CONTRACT --identity IDENTITY
+                   [--authorization AUTHORIZATION] [--output OUTPUT]
+                   [--pretty]
+__main__.py: error: unrecognized arguments: --baseline-contract D:\Apps\codex++\projects\eda-proof-preflight\product_draft\cases\divider_contract.json

@@ -1,0 +1,20 @@
+{
+  "python": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Scripts\\python.exe",
+  "version": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+  "prefix": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv",
+  "base_prefix": "E:\\Python",
+  "module": "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages\\eda_guard\\__init__.py",
+  "sys_path": [
+    "E:\\Python\\python312.zip",
+    "E:\\Python\\DLLs",
+    "E:\\Python\\Lib",
+    "E:\\Python",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv",
+    "D:\\Apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\\Lib\\site-packages"
+  ],
+  "user_site_enabled": false,
+  "version_installed": "0.1.0",
+  "requires_dist": [],
+  "console_entry": "eda_guard.cli:main",
+  "pyvenv_cfg": "home = e:\\python\ninclude-system-site-packages = false\nversion = 3.12.9\nexecutable = c:\\users\\lenovo\\.codex\\tools\\ic-student\\python\\scripts\\python.exe\ncommand = c:\\users\\lenovo\\.codex\\tools\\ic-student\\python\\scripts\\python.exe -m venv d:\\apps\\codex++\\projects\\eda-proof-preflight\\evidence\\clean-replay-20261211-052507-095728\\venv\n"
+}

@@ -1,0 +1,17 @@
+{
+  "event": "command_execution",
+  "label": "doctor",
+  "argv": [
+    "F:\\嘉立创\\lceda-pro\\lceda-pro.exe",
+    "doctor"
+  ],
+  "cwd": "D:\\Apps\\codex++\\projects\\eda-proof-preflight",
+  "started_at": "2026-12-10T21:21:57.615141+00:00",
+  "exit_status": 0,
+  "stdout": "\r\n{\"ok\":true,\"value\":{\"endpoint\":\"JLCEDAPro56135276\",\"connected\":true,\"bridgeVersion\":\"4.1.78.34f5b8d9\",\"versionMatch\":true,\"resultChannel\":null},\"logs\":[],\"durationMs\":779}\n",
+  "stdout_encoding": "utf-8-sig",
+  "stderr": "",
+  "stderr_encoding": "utf-8-sig",
+  "stdout_sha256": "f66180784854749d2f43dffdfb884370ce5778a4aaf1678f48b4d713151e2a03",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

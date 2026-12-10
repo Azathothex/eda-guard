@@ -1,0 +1,329 @@
+{
+  "authorized_changes": [
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "DESCRIPTION",
+      "from_net_members": [],
+      "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Datasheet",
+      "from_net_members": [],
+      "from_value": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Description",
+      "from_net_members": [],
+      "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Device",
+      "from_net_members": [],
+      "from_value": "0603WAF1002T5E",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "LCSC Part Name",
+      "from_net_members": [],
+      "from_value": "厚膜电阻 10kΩ ±1% 100mW",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ ±1% 100mW 厚膜电阻"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Manufacturer Part",
+      "from_net_members": [],
+      "from_value": "0603WAF1002T5E",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Name",
+      "from_net_members": [],
+      "from_value": "10kΩ",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "PARTTYPE",
+      "from_net_members": [],
+      "from_value": "0603WAF1002T5E",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Supplier Part",
+      "from_net_members": [],
+      "from_value": "C25804",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "C21190"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Symbol",
+      "from_net_members": [],
+      "from_value": "0603WAF1002T5E",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "0603WAF1001T5E"
+    },
+    {
+      "candidate_component": "R2",
+      "component": "R2",
+      "field": "Value",
+      "from_net_members": [],
+      "from_value": "10kΩ",
+      "kind": "property",
+      "to_net_members": [],
+      "to_value": "1kΩ"
+    }
+  ],
+  "baseline_rules": {
+    "findings": [],
+    "nominal_output_v": "1.65",
+    "observed_topology": {
+      "$1N1": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "J1-2",
+        "R2-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1.0E+4",
+    "status": "PASS",
+    "worst_case_max_v": "1.6665",
+    "worst_case_min_v": "1.6335"
+  },
+  "candidate_rules": {
+    "findings": [
+      {
+        "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+        "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+      },
+      {
+        "code": "WORST_CASE_OUT_OF_RANGE",
+        "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+      }
+    ],
+    "nominal_output_v": "0.3",
+    "observed_topology": {
+      "$1N1": [
+        "R1-2",
+        "R2-1"
+      ],
+      "GND": [
+        "R2-2",
+        "J1-2"
+      ],
+      "VIN_3V3": [
+        "R1-1",
+        "J1-1"
+      ]
+    },
+    "r1_ohm": "1.0E+4",
+    "r2_ohm": "1E+3",
+    "status": "REJECT",
+    "worst_case_max_v": "0.30549954170485792850595783684692942254812098991751",
+    "worst_case_min_v": "0.29458972046889089269612263300270513976555455365194"
+  },
+  "comparison": {
+    "changes": [
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "DESCRIPTION",
+        "from_net_members": [],
+        "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Datasheet",
+        "from_net_members": [],
+        "from_value": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Description",
+        "from_net_members": [],
+        "from_value": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Device",
+        "from_net_members": [],
+        "from_value": "0603WAF1002T5E",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "0603WAF1001T5E"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "LCSC Part Name",
+        "from_net_members": [],
+        "from_value": "厚膜电阻 10kΩ ±1% 100mW",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ ±1% 100mW 厚膜电阻"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Manufacturer Part",
+        "from_net_members": [],
+        "from_value": "0603WAF1002T5E",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "0603WAF1001T5E"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Name",
+        "from_net_members": [],
+        "from_value": "10kΩ",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "PARTTYPE",
+        "from_net_members": [],
+        "from_value": "0603WAF1002T5E",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "0603WAF1001T5E"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Supplier Part",
+        "from_net_members": [],
+        "from_value": "C25804",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "C21190"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Symbol",
+        "from_net_members": [],
+        "from_value": "0603WAF1002T5E",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "0603WAF1001T5E"
+      },
+      {
+        "candidate_component": "R2",
+        "component": "R2",
+        "field": "Value",
+        "from_net_members": [],
+        "from_value": "10kΩ",
+        "kind": "property",
+        "to_net_members": [],
+        "to_value": "1kΩ"
+      }
+    ],
+    "identity_basis": "explicit",
+    "unmatched_baseline": [],
+    "unmatched_candidate": []
+  },
+  "contracts": {
+    "baseline": {
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\controls\\baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+    },
+    "candidate": {
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\controls\\baseline-contract.json",
+      "sha256": "bc3454b76808bb3145596893d10724a6a3ea2f37c3b529c95edf2c2ddc414b3b"
+    }
+  },
+  "exit_code": 2,
+  "findings": [
+    {
+      "code": "NOMINAL_OUTPUT_OUT_OF_RANGE",
+      "message": "Nominal output 0.3 V is outside [1.64, 1.66] V."
+    },
+    {
+      "code": "WORST_CASE_OUT_OF_RANGE",
+      "message": "Worst-case output [0.29458972046889089269612263300270513976555455365194, 0.30549954170485792850595783684692942254812098991751] V is outside [1.63, 1.67] V."
+    }
+  ],
+  "schema": "eda_guard.report/v1",
+  "scope": {
+    "native_eda_checks": false,
+    "physical_measurement": false,
+    "release_signoff": false,
+    "spice": false
+  },
+  "sources": {
+    "baseline": {
+      "format_version": "2.0",
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\exports\\BASELINE\\divider.net",
+      "sha256": "22cc6122ad73034602f6eff6bdf37af96d65c415ed415cba603524b8dc92e505"
+    },
+    "candidate": {
+      "format_version": "2.0",
+      "name": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\eda-guard portable 中文 ymloiz4m\\独立回放 output\\inputs\\exports\\AUTHORIZED_ECO\\divider.net",
+      "sha256": "5729f6e0eba2bf91d113ef44d8e8b4833e5847c675b2fefa660f0bedbe7ae933"
+    }
+  },
+  "status": "REJECT",
+  "unauthorized_changes": [],
+  "unused_authorizations": []
+}

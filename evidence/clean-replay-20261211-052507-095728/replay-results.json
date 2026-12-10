@@ -1,0 +1,31 @@
+{
+  "cases": {
+    "CG-001": {
+      "exit_status": 0,
+      "expected_exit": 0,
+      "matches_expected": true
+    },
+    "CG-002": {
+      "exit_status": 2,
+      "expected_exit": 2,
+      "matches_expected": true
+    },
+    "CG-003-CLEAN": {
+      "exit_status": 0,
+      "expected_exit": 0,
+      "matches_expected": true
+    },
+    "CG-003-MISWIRE": {
+      "exit_status": 2,
+      "expected_exit": 2,
+      "matches_expected": true
+    },
+    "ROLLBACK": {
+      "exit_status": 0,
+      "expected_exit": 0,
+      "matches_expected": true
+    }
+  },
+  "installed_acceptance_exit": 0,
+  "worker_sha256": "2cc5027e0ede5135b97ee44f8bc8c0001ea800365ac9862324c1e1f950ee6eb2"
+}
